@@ -2263,7 +2263,7 @@
       document.getElementById('platformStats').innerHTML = p.stats.map(s => `
         <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 text-center">
           <div class="text-aero-muted text-[10px] uppercase">${s.label}</div>
-          <div class="${s.color} font-bold text-sm mt-1">${s.val}</div>
+          <div class="${s.color} font-bold text-sm mt-1" style="overflow-wrap: break-word;${Math.max(...s.val.split(/[\s-]+/).map(w => w.length)) >= 9 ? " font-size: min(0.875rem, 2vw);" : ""}">${s.val}</div>
         </div>
       `).join('');
 
