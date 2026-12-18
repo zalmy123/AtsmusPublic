@@ -1289,6 +1289,7 @@
         <a href="/flight-heritage/" data-section="trials" class="hover:text-white transition-colors">Flight Heritage</a>
         <a href="/leadership/" data-section="leadership" class="hover:text-white transition-colors">Leadership</a>
         <a href="/contact/" data-section="contact" class="hover:text-white transition-colors">Contact</a>
+        <a href="/technology/" class="hover:text-white transition-colors">Technology</a>
       </div>
 
       <!-- Contact & Copyright -->
@@ -1434,10 +1435,31 @@
       setTimeout(() => {
         headlineEl.innerText = rotatingStates[currentRotation].text;
         headlineEl.style.color = rotatingStates[currentRotation].color;
+        fitHeadline();
         headlineEl.style.opacity = '1';
         headlineEl.style.transform = 'translateY(0)';
       }, 200);
     }, 3600);
+
+    // Keep each headline on one line inside its fixed-height box: only a line
+    // too long for the screen is set slightly smaller, so nothing is clipped.
+    function fitHeadline() {
+      const keep = headlineEl.style.transition;
+      headlineEl.style.transition = 'none';
+      headlineEl.style.fontSize = '';
+      headlineEl.style.whiteSpace = 'nowrap';
+      const box = headlineEl.parentElement.clientWidth;
+      let size = parseFloat(getComputedStyle(headlineEl).fontSize);
+      while (headlineEl.scrollWidth > box && size > 14) {
+        size -= 1;
+        headlineEl.style.fontSize = size + 'px';
+      }
+      void headlineEl.offsetWidth;
+      headlineEl.style.transition = keep;
+    }
+    fitHeadline();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeadline);
+    window.addEventListener('resize', fitHeadline);
 
     // -------------------------------------------------------------
     // 2. 3D DEFENSE DRONE & CELL MAST VISUALIZATION (HERO)
