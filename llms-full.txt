@@ -527,7 +527,7 @@ Simplified comparison of approach categories, from ATSMUS engineering review.
 
 URL: https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/
 
-Last updated: [date]. Status: The FAA proposed Part 108 in August 2025. The final rule has been under White House (OIRA) review since 10 July 2026 and had not been published as of [date]. This page describes the proposal and is updated the day the final rule is published.
+Last updated: December 30, 2026. Status: The FAA proposed Part 108 in August 2025. White House (OIRA) review of the final rule concluded on December 22, 2026. The final rule had not been published as of December 24, 2026. This page describes the proposal and is updated the day the final rule is published.
 
 ### What the proposal asks
 
@@ -557,7 +557,7 @@ Tower antennas tilt down toward streets and phones. At drone height, a drone rid
 
 ### Questions
 
-- Is Part 108 in force? Not yet, as of [date]. See the status line above.
+- Is Part 108 in force? Not yet, as of December 24, 2026. See the status line above.
 - Does Part 108 require a backup to GPS? The proposal asks operators not to lose control when an outside signal like GPS degrades; how an operator shows this will depend on the final rule.
 - Does this help outside the US? Yes: SORA 2.5 OSO #13 asks operators to identify outside services such as GNSS and monitor them in flight.
 
@@ -700,3 +700,31 @@ Built on AIRT: GridMapper is a separate tool that uses AIRT. It reverse-engineer
 | GNSS-denied navigation | Ray-tracing predictions that fill in for missing geometry in Assisted-TDOA | How it works |
 | Drone delivery | 3D coverage maps at flight altitude, before you fly | Free hub coverage study |
 | Passive drone detection | Predicted 3D coverage: where to place each PDDR node | Passive Drone Detection Radar |
+
+---
+
+## SENTINEL: perimeter detection of rogue cellular base stations
+
+URL: https://atsmus.com/imsi-catcher-detection/
+
+ATSMUS SENTINEL provides automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers, also called Stingrays) and electronic-warfare spoofing devices that target military installations and tactical command links.
+
+| At a glance |  |
+|---|---|
+| What it finds | Rogue cellular base stations (IMSI-catchers) and electronic-warfare spoofing devices |
+| What it does | Detects, geolocates and alerts, automatically |
+| Where it is used | The perimeter of military installations; tactical command links |
+
+### What is an IMSI-catcher?
+
+An IMSI-catcher is a rogue cellular base station that imitates a real tower. Phones and other cellular devices nearby can connect to it as if it were the real network. That can expose who is present and where they are. Near a base, that is a security problem for people, units and command links.
+
+### What SENTINEL does
+
+- Detect: find rogue base stations and spoofing devices operating around the perimeter.
+- Geolocate: show where the rogue transmitter is.
+- Alert: notify security teams automatically, so they can decide how to respond.
+
+### Part of the ATSMUS platform family
+
+ATSMUS works with the cellular signals already on the air. ATSMUS AIR uses them to navigate when GPS is jammed or spoofed. PDDR uses them to detect drones. SENTINEL looks for the transmitters that do not belong.

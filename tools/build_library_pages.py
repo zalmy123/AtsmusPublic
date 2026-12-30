@@ -20,6 +20,10 @@ import build_section_pages as sec  # noqa: E402
 SITE = sec.SITE
 UPDATED = "2026-12-18"
 UPDATED_TEXT = "December 18, 2026"
+# Pages changed after launch: page id -> (ISO date, text shown)
+REVISED = {"part-108-sora-requirements": ("2026-12-30", "December 30, 2026"),
+           "imsi-catcher-detection": ("2026-12-30", "December 30, 2026")}
+FIRST = {"imsi-catcher-detection": "2026-12-30"}  # launch date, if later than UPDATED
 AUTHOR = "Dr. Moshe Levin"
 AUTHOR_ROLE = "CTO"
 
@@ -33,7 +37,7 @@ EYEBROW = {
     "passive-drone-detection-radar": "PDDR · Counter-UAS",
 }
 # Pages referenced in the copy that are not published as library pages.
-EXTERNAL = {"imsi-catcher-detection": "/platforms/"}
+EXTERNAL = {}
 DROP = {"news"}
 
 esc = lambda s: html.escape(str(s or ""), quote=True)
@@ -124,8 +128,8 @@ def page_ld(p):
             "about": {"@id": f"{SITE}/#organization"},
             "publisher": {"@id": f"{SITE}/#organization"},
             "breadcrumb": {"@id": url + "#breadcrumb"},
-            "datePublished": UPDATED,
-            "dateModified": UPDATED,
+            "datePublished": FIRST.get(p["id"], UPDATED),
+            "dateModified": REVISED.get(p["id"], (UPDATED,))[0],
         },
         {
             "@type": "BreadcrumbList",
@@ -136,7 +140,9 @@ def page_ld(p):
             ],
         },
     ]
-    if p["id"] != "technology":
+    if p.get("byline") is False:  # no named author: the company is the author
+        graph[0]["author"] = {"@id": f"{SITE}/#organization"}
+    elif p["id"] != "technology":
         graph[0]["author"] = {"@type": "Person", "name": AUTHOR, "jobTitle": AUTHOR_ROLE,
                               "worksFor": {"@id": f"{SITE}/#organization"}}
     if p["id"] == "glossary":
@@ -237,8 +243,10 @@ def main():
         crumb_html = '<span aria-hidden="true">›</span>'.join(
             (f'<a href="{u}">{esc(n)}</a>' if i < len(crumbs(p)) - 1 else f'<span aria-current="page">{esc(n)}</span>')
             for i, (n, u) in enumerate(crumbs(p)))
+        upd, upd_text = REVISED.get(p["id"], (UPDATED, UPDATED_TEXT))
         byline = (f'Updated <time datetime="{UPDATED}">{UPDATED_TEXT}</time>' if p["id"] == "technology"
-                  else f'By <b>{AUTHOR}, {AUTHOR_ROLE}</b> · Updated <time datetime="{UPDATED}">{UPDATED_TEXT}</time>')
+                  else f'Updated <time datetime="{upd}">{upd_text}</time>' if p.get("byline") is False
+                  else f'By <b>{AUTHOR}, {AUTHOR_ROLE}</b> · Updated <time datetime="{upd}">{upd_text}</time>')
         nxt, rel = link_list(p.get("next")), link_list(p.get("related"))
         side = ""
         if nxt:

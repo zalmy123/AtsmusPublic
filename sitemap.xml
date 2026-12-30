@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://atsmus.com/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://atsmus.com/platforms/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://atsmus.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://atsmus.com/platforms/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://atsmus.com/missions/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://atsmus.com/flight-heritage/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://atsmus.com/leadership/</loc><lastmod>2026-11-24</lastmod></url>
@@ -17,10 +17,11 @@
   <url><loc>https://atsmus.com/glossary/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://atsmus.com/gps-denied-navigation/non-cooperative-networks/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://atsmus.com/gps-denied-navigation/contested-pnt-comparison/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://atsmus.com/drone-delivery-navigation/hub-coverage-study/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://atsmus.com/passive-drone-detection-radar/airport-drone-detection/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://atsmus.com/technology/airt-ray-tracing/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://atsmus.com/imsi-catcher-detection/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

@@ -32,6 +32,7 @@
         "logo": "https://atsmus.com/favicon-192.png",
         "image": "https://atsmus.com/atsmus-share-logo.png",
         "email": "info@atsmus.com",
+        "sameAs": ["https://www.linkedin.com/company/atsmus"],
         "slogan": "Where there's a signal, there's a way.",
         "description": "ATSMUS AeroTech turns ambient cellular signals of opportunity into GPS-denied navigation, independent of GPS and every GNSS, for drones and autonomous vehicles, and into silent, zero-emission passive radar for counter-UAS drone detection.",
         "identifier": {
@@ -78,7 +79,7 @@
             "@type": "Thing",
             "name": "ATSMUS SENTINEL",
             "description": "Automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers / Stingrays) and electronic-warfare spoofing devices targeting military installations.",
-            "url": "https://atsmus.com/platforms/"
+            "url": "https://atsmus.com/imsi-catcher-detection/"
           },
           {
             "@type": "Thing",
@@ -688,13 +689,25 @@
             DEFENSE ARCHITECTURE • MOSA COMPLIANT
           </div>
           
-          <h3 class="font-display text-4xl sm:text-5xl text-white font-light" id="platformTitle">
-            ATSMUS AIR™
-          </h3>
+          <div data-platform-panel="0" class="space-y-6">
+            <h3 class="font-display text-4xl sm:text-5xl text-white font-light">ATSMUS AIR™</h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Plug-and-play tactical positioning payload providing continuous, GNSS-grade navigation for autonomous air and ground vehicles using ambient cellular signals of opportunity (SoP) when GNSS is jammed, spoofed, or denied. Fully compatible with MAVLink, ROS 2, and ATAK ecosystems.</p>
+          </div>
 
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg" id="platformDesc">
-            Plug-and-play positioning payload that provides immediate, GNSS-grade navigation for tactical UAVs using ambient cellular signals of opportunity (SoP) when GNSS is denied, jammed, or spoofed.
-          </p>
+          <div data-platform-panel="1" class="space-y-6" hidden>
+            <h3 class="font-display text-4xl sm:text-5xl text-white font-light">ATSMUS PDDR™</h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">100% passive bistatic radar sensor that detects, tracks, and classifies incoming rogue drones by monitoring environmental reflections from existing LTE/5G base stations. Emits zero RF energy, making it immune to anti-radiation missiles.</p>
+          </div>
+
+          <div data-platform-panel="2" class="space-y-6" hidden>
+            <h3 class="font-display text-4xl sm:text-5xl text-white font-light">ATSMUS SENTINEL™</h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers / Stingrays) and electronic warfare spoofing devices targeting military installations and tactical command links.</p>
+          </div>
+
+          <div data-platform-panel="3" class="space-y-6" hidden>
+            <h3 class="font-display text-4xl sm:text-5xl text-white font-light">AIRT™ ENGINE</h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">AI-accelerated 3D electromagnetic propagation digital twin modeling true radio coverage across rugged terrain and high-rise urban canyons from 0 to 500m+ altitudes to plan assured-signal UAV ingress paths before launch.</p>
+          </div>
 
           <!-- Spec Badges -->
           <div class="grid grid-cols-3 gap-3 font-mono text-xs pt-2" id="platformStats">
@@ -1299,6 +1312,8 @@
       <!-- Contact & Copyright -->
       <div class="flex items-center space-x-4 text-[11px] text-slate-500">
         <a href="mailto:info@atsmus.com" class="hover:text-aero-cyan transition-colors">info@atsmus.com</a>
+        <span>&bull;</span>
+        <a href="https://www.linkedin.com/company/atsmus" rel="me noopener" class="hover:text-aero-cyan transition-colors">LinkedIn</a>
         <span>&bull;</span>
         <span>&copy; 2026 Atsmus. All rights reserved.</span>
       </div>
@@ -2205,8 +2220,6 @@
         id: "air",
         badge: "DEFENSE ARCHITECTURE • MOSA COMPLIANT",
         badgeColor: "text-aero-orange",
-        title: "ATSMUS AIR™",
-        desc: "Plug-and-play tactical positioning payload providing continuous, GNSS-grade navigation for autonomous air and ground vehicles using ambient cellular signals of opportunity (SoP) when GNSS is jammed, spoofed, or denied. Fully compatible with MAVLink, ROS 2, and ATAK ecosystems.",
         stats: [
           { label: "RF EMISSION", val: "0.00 W (Silent)", color: "text-white" },
           { label: "ACCURACY FIX", val: "Tactical GNSS-Grade", color: "text-aero-emerald" },
@@ -2220,8 +2233,6 @@
         id: "pddr",
         badge: "COVERT AIR DEFENSE • ZERO SPECTRUM PERMITS",
         badgeColor: "text-aero-cyan",
-        title: "ATSMUS PDDR™",
-        desc: "100% passive bistatic radar sensor that detects, tracks, and classifies incoming rogue drones by monitoring environmental reflections from existing LTE/5G base stations. Emits zero RF energy, making it immune to anti-radiation missiles.",
         stats: [
           { label: "RADAR TYPE", val: "Passive Bistatic", color: "text-white" },
           { label: "RF SIGNATURE", val: "Undetectable", color: "text-aero-orange" },
@@ -2235,8 +2246,6 @@
         id: "sentinel",
         badge: "PERIMETER EW SHIELD • BASE COUNTER-SURVEILLANCE",
         badgeColor: "text-aero-emerald",
-        title: "ATSMUS SENTINEL™",
-        desc: "Automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers / Stingrays) and electronic warfare spoofing devices targeting military installations and tactical command links.",
         stats: [
           { label: "INTERCEPT", val: "Hostile IMSI Cells", color: "text-white" },
           { label: "PERIMETER", val: "Multi-km Shield", color: "text-aero-emerald" },
@@ -2250,8 +2259,6 @@
         id: "airt",
         badge: "MISSION PLANNING • 0 TO 500m+ AGL",
         badgeColor: "text-blue-400",
-        title: "AIRT™ ENGINE",
-        desc: "AI-accelerated 3D electromagnetic propagation digital twin modeling true radio coverage across rugged terrain and high-rise urban canyons from 0 to 500m+ altitudes to plan assured-signal UAV ingress paths before launch.",
         stats: [
           { label: "ALTITUDE", val: "0 to 500m+ AGL", color: "text-white" },
           { label: "TERRAIN", val: "3D DTM & Polygons", color: "text-aero-cyan" },
@@ -2284,8 +2291,7 @@
       const p = platforms[idx];
       document.getElementById('platformBadge').innerText = p.badge;
       document.getElementById('platformBadge').className = `inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono font-semibold uppercase tracking-wider ${p.badgeColor}`;
-      document.getElementById('platformTitle').innerText = p.title;
-      document.getElementById('platformDesc').innerText = p.desc;
+      document.querySelectorAll('[data-platform-panel]').forEach((panel, i) => { panel.hidden = i !== idx; });
       document.getElementById('canvasStatus').innerHTML = `
         <span class="w-2 h-2 rounded-full mr-1.5 animate-pulse" style="background-color: ${p.accent}"></span>
         <span class="text-white font-medium">${p.status}</span>

@@ -1750,7 +1750,7 @@
   "blocks": [
    {
     "t": "p",
-    "h": "<strong>Last updated:</strong> [date]. <strong>Status:</strong> The FAA proposed Part 108 in August 2025. The final rule has been under White House (OIRA) review since 10 July 2026 and had not been published as of [date]. This page describes the proposal and is updated the day the final rule is published."
+    "h": "<strong>Last updated:</strong> December 30, 2026. <strong>Status:</strong> The FAA proposed Part 108 in August 2025. White House (OIRA) review of the final rule concluded on December 22, 2026. The final rule had not been published as of December 24, 2026. This page describes the proposal and is updated the day the final rule is published."
    },
    {
     "t": "h3",
@@ -1838,7 +1838,7 @@
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Is Part 108 in force?</strong> Not yet, as of [date]. See the status line above.",
+      "h": "<strong>Is Part 108 in force?</strong> Not yet, as of December 24, 2026. See the status line above.",
       "sub": []
      },
      {
@@ -2294,5 +2294,85 @@
   "next": "",
   "related": "",
   "cta": "Request a coverage model of your area"
+ },
+ {
+  "n": 18,
+  "id": "imsi-catcher-detection",
+  "short": "SENTINEL",
+  "parent": "technology",
+  "wave": 3,
+  "url": "/imsi-catcher-detection/",
+  "source": "Website text",
+  "byline": false,
+  "title": "IMSI-Catcher Detection for Military Bases | ATSMUS SENTINEL",
+  "meta": "ATSMUS SENTINEL detects, geolocates and alerts on rogue cellular base stations (IMSI-catchers or Stingrays) around military installations.",
+  "h1": "SENTINEL: perimeter detection of rogue cellular base stations",
+  "blocks": [
+   {
+    "t": "lead",
+    "h": "ATSMUS SENTINEL provides automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers, also called Stingrays) and electronic-warfare spoofing devices that target military installations and tactical command links."
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "At a glance",
+      ""
+     ],
+     [
+      "What it finds",
+      "Rogue cellular base stations (IMSI-catchers) and electronic-warfare spoofing devices"
+     ],
+     [
+      "What it does",
+      "Detects, geolocates and alerts, automatically"
+     ],
+     [
+      "Where it is used",
+      "The perimeter of military installations; tactical command links"
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "What is an IMSI-catcher?"
+   },
+   {
+    "t": "p",
+    "h": "An IMSI-catcher is a rogue cellular base station that imitates a real tower. Phones and other cellular devices nearby can connect to it as if it were the real network. That can expose who is present and where they are. Near a base, that is a security problem for people, units and command links."
+   },
+   {
+    "t": "h3",
+    "h": "What SENTINEL does"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Detect:</strong> find rogue base stations and spoofing devices operating around the perimeter.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Geolocate:</strong> show where the rogue transmitter is.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Alert:</strong> notify security teams automatically, so they can decide how to respond.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Part of the ATSMUS platform family"
+   },
+   {
+    "t": "p",
+    "h": "ATSMUS works with the cellular signals already on the air. <a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> uses them to navigate when GPS is jammed or spoofed. <a href=\"#passive-drone-detection-radar\" data-pl>PDDR</a> uses them to detect drones. SENTINEL looks for the transmitters that do not belong."
+   }
+  ],
+  "next": "Passive Drone Detection Radar",
+  "related": "GNSS-denied navigation, AIRT ray tracing, Glossary",
+  "cta": "Request a SENTINEL briefing"
  }
 ]
