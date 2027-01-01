@@ -14,7 +14,7 @@ ATSMUS AIR gives a drone a second source of position from the cellular signals a
 ## Where it is used
 
 - [Missions](https://atsmus.com/missions/): Drone operations, border and public safety, airfields and critical infrastructure, and flights where cameras cannot see.
-- [Flight heritage](https://atsmus.com/flight-heritage/): Flight-tested on helicopter and long-range routes.
+- [Flight test results](https://atsmus.com/flight-heritage/): One-hour rotary-wing flight with GNSS-grade positioning computed independently of GNSS; continuous waypoint navigation along a 400 km high-altitude alpine corridor at 4,000 m; anchorless navigation that works without knowing cell-tower positions or network topology.
 
 ## Guides
 
