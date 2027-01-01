@@ -55,6 +55,7 @@ ATSMUS keeps UAVs and autonomous vehicles on course when GPS is jammed, spoofed 
 - Absolute position. It says where the drone is on the map, so errors do not keep growing with distance.
 - No need to see the ground. Most GPS-free navigation relies on cameras. ATSMUS takes position from signals around you.
 - Works in poor visibility. It backs up camera-based navigation in fog, smoke, dust and darkness.
+- Works indoors. Satellite signals rarely get inside a building. Cellular signals often do, so ATSMUS AIR can keep giving a position where they reach. It needs no light, no map of the building and no beacons on the walls.
 - Receive-only. The unit transmits nothing, so it adds no radio emissions. It needs no SIM card.
 - Onboard add-on. A compact card mounted on the drone, prepared for the platform where needed.
 - Compatible. It works with leading autopilots.
@@ -69,6 +70,7 @@ GPS signals are weak by the time they reach the ground. Buildings and trees can 
 - Long routes where small errors would add up
 - Flights at night or in bad weather
 - Cities, where buildings block and bounce satellite signals
+- Indoors, and when a drone flies from outside to inside, where GPS drops out
 - Areas where GPS interference is common
 - Operators who have to show what happens when GPS fails
 
@@ -81,6 +83,7 @@ It complements GPS, cameras and inertial sensors instead of replacing them. See 
 - Does it need a SIM card or a contract with a mobile operator? No.
 - Which autopilots does it work with? It works with leading autopilots, such as PX4 and ArduPilot.
 - Does it replace GPS? No. It is a second, independent source. The drone can compare the two and carry on when GPS cannot be trusted.
+- Does it work indoors? Yes, where cellular signals reach. Deep basements and tunnels often have none. Results depend on the building, so test it in yours.
 - Where does it work? Where cellular signals can be received at flight height, by day or night.
 - Can we test it on our drone? Yes. Evaluation units and technical material are provided under NDA to qualified organizations. Request access (https://atsmus.com/contact/).
 
@@ -117,12 +120,13 @@ If GPS and the second source disagree, something is wrong. That comparison is ho
 
 ### What ATSMUS AIR does
 
-ATSMUS AIR (https://atsmus.com/gps-denied-navigation/) is that second source. It listens to the cellular signals already around the drone and gives the autopilot an absolute position. It transmits nothing, needs no SIM card, and works at night and in fog.
+ATSMUS AIR (https://atsmus.com/gps-denied-navigation/) is that second source. It listens to the cellular signals already around the drone and gives the autopilot an absolute position. It transmits nothing, needs no SIM card, and works at night, in fog, and indoors where cellular signals reach.
 
 ### Common questions
 
 - How long can a drone fly on motion sensors alone? It depends on the sensors and on how much error you accept. For small drones it is usually a short time.
 - Is a camera enough? Often, in daylight over ground with visible detail. At night, in fog or over water it may not be.
+- Does GPS work indoors? Rarely. Roofs and walls block most satellite signals, which are weak to begin with. Cellular signals are much stronger and often get inside.
 - Do we need to change our autopilot? ATSMUS AIR is an add-on that works with leading autopilots.
 - Can we see technical details? Yes, under NDA. Request access (https://atsmus.com/contact/).
 
@@ -198,6 +202,7 @@ It is receive-only and needs no SIM card. It works alongside GPS and cameras, an
 
 - Does it replace GPS? No. It checks GPS and takes over when GPS fails.
 - Does it need a data plan? No. It has no SIM card.
+- Does it work inside a warehouse or hub? Yes, where cellular signals reach. That helps when a drone starts or ends its flight indoors.
 - Do we have to change the drone to try it? No. In the first two steps, nothing about how the drone flies changes.
 - Does it help with the rules? It helps you show what happens when GPS fails. See Part 108 and SORA (https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/).
 
@@ -347,7 +352,7 @@ PDDR (https://atsmus.com/passive-drone-detection-radar/) detects small, low-flyi
 URL: https://atsmus.com/glossary/
 Updated: January 1, 2027
 
-54 terms in plain words, from A to Z.
+55 terms in plain words, from A to Z.
 
 | Term | What it means | Read more |
 | --- | --- | --- |
@@ -375,6 +380,7 @@ Updated: January 1, 2027
 | Group 3 UAS | A US size class for mid-size drones: under 1,320 pounds, flying below 18,000 feet and slower than 250 knots. Groups 1 and 2 are smaller, 4 and 5 larger. |  |
 | IMSI-catcher | A fake cell tower that imitates a real one so that phones connect to it. Also called a Stingray. | SENTINEL (https://atsmus.com/imsi-catcher-detection/) |
 | IMU | Inertial measurement unit: the motion sensors that measure acceleration and rotation. | How it works (https://atsmus.com/gps-denied-navigation/how-it-works/) |
+| Indoor navigation | Finding position inside a building, where satellite signals rarely reach. Common sources are cameras, laser scanners, motion sensors and cellular signals. | GPS alternatives compared (https://atsmus.com/gps-denied-navigation/contested-pnt-comparison/) |
 | INS | Inertial navigation system: works out position from motion sensors alone. Its error grows with time. | GPS alternatives compared (https://atsmus.com/gps-denied-navigation/contested-pnt-comparison/) |
 | Integrity monitoring | Checking all the time whether a source of position can be trusted, and warning when it cannot. | GPS spoofing (https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/) |
 | ISR | Intelligence, surveillance and reconnaissance: gathering information about an area, often with cameras on drones. |  |
@@ -483,7 +489,7 @@ A long flight without GPS needs an absolute source somewhere in the design. With
 
 4. Terrain and image matching. The drone compares what it sees, or the height of the ground below, with a map it already carries. This gives an absolute position. It needs an up-to-date map and ground with recognizable features.
 
-5. Cellular signals. Cell towers already cover most of the places where people live and work. A drone can use their signals as a position source that has nothing to do with satellites. It gives an absolute position, by day or night and in fog or smoke. It depends on having cellular signals along the route.
+5. Cellular signals. Cell towers already cover most of the places where people live and work. A drone can use their signals as a position source that has nothing to do with satellites. It gives an absolute position, by day or night and in fog or smoke. Unlike satellite signals, cellular signals often reach indoors too. It depends on having cellular signals along the route.
 
 6. Anti-jam antennas (CRPA). These special antennas reduce noise from the direction of a jammer so the GPS receiver can keep working. They protect GPS and do not replace it. They need a view of the sky, and they add size, power and cost.
 
@@ -495,17 +501,17 @@ A long flight without GPS needs an absolute source somewhere in the design. With
 
 ### All nine compared
 
-| Method | Position | Night | Fog or smoke | Does GPS jamming stop it? | Error grows with distance? | Main limit |
-| --- | --- | --- | --- | --- | --- | --- |
-| Inertial (INS) | Relative | Yes | Yes | No | Yes | Drift |
-| Cameras (VIO) | Relative | Limited | Poor | No | Yes | Needs light and visible detail |
-| SLAM | Relative, local map | Laser: yes | Weaker | No | Less when it revisits places | Needs structure around it |
-| Terrain matching | Absolute | Depends on sensor | Depends on sensor | No | No | Needs a map and varied ground |
-| Cellular signals | Absolute | Yes | Yes | No | No | Needs cellular signals on the route |
-| Anti-jam antenna | Absolute, from GPS | Yes | Yes | Resists it, up to a point | No | Still depends on GPS; size and cost |
-| Low-orbit satellites | Absolute | Yes | Yes | Harder to jam | No | Still being deployed |
-| Magnetic | Absolute, with a map | Yes | Yes | No | No | Maps and motor noise |
-| Stars | Direction, position with other sensors | Clear sky | No | No | No | Clouds and daylight |
+| Method | Position | Night | Fog or smoke | Indoors | Does GPS jamming stop it? | Error grows with distance? | Main limit |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Inertial (INS) | Relative | Yes | Yes | Yes | No | Yes | Drift |
+| Cameras (VIO) | Relative | Limited | Poor | Yes, with light | No | Yes | Needs light and visible detail |
+| SLAM | Relative, local map | Laser: yes | Weaker | Yes, a strong point | No | Less when it revisits places | Needs structure around it |
+| Terrain matching | Absolute | Depends on sensor | Depends on sensor | No | No | No | Needs a map and varied ground |
+| Cellular signals | Absolute | Yes | Yes | Yes, where signals reach | No | No | Needs cellular signals on the route |
+| Anti-jam antenna | Absolute, from GPS | Yes | Yes | No | Resists it, up to a point | No | Still depends on GPS; size and cost |
+| Low-orbit satellites | Absolute | Yes | Yes | Limited | Harder to jam | No | Still being deployed |
+| Magnetic | Absolute, with a map | Yes | Yes | Needs an indoor magnetic map | No | No | Maps and motor noise |
+| Stars | Direction, position with other sensors | Clear sky | No | No | No | No | Clouds and daylight |
 
 This is a simplified comparison of types of technology, not of specific products. Real results depend on the equipment, the route and the way the parts are combined.
 
@@ -518,7 +524,7 @@ This is a simplified comparison of types of technology, not of specific products
 | Borders and coastlines | Long distances, darkness, and water with nothing to look at | Inertial with an absolute source that does not need light |
 | Airfields and critical sites | Interference has to be noticed at once | GPS with an independent position that raises an alarm when they disagree |
 | Emergency response | Smoke, dust and darkness | Inertial and laser close in, cellular for position in the wider area |
-| Inside buildings and tunnels | No satellites, and weak outside signals | SLAM with inertial |
+| Inside buildings and tunnels | Almost no satellite signal; other signals vary by building | SLAM with inertial, plus cellular where the signal reaches |
 
 For delivery, see navigation for drone delivery (https://atsmus.com/drone-delivery-navigation/). For the rules, see Part 108 and SORA (https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/).
 
@@ -528,7 +534,7 @@ Ask these questions of any supplier, including us:
 
 1. Does it give an absolute position, a relative one, or both?
 2. What does it depend on, and what happens when that is missing?
-3. Does it work at night, in fog, in smoke and over water?
+3. Does it work at night, in fog, in smoke, indoors and over water?
 4. How does it tell the autopilot that its own position is getting worse?
 5. How does it notice spoofing, and what does the drone do next?
 6. Does it transmit anything?
@@ -549,11 +555,12 @@ Ask these questions of any supplier, including us:
 
 ### Where ATSMUS AIR fits
 
-ATSMUS AIR is a compact onboard add-on that gives a drone an absolute position from cellular signals. It is receive-only: it transmits nothing and needs no SIM card. It works at night and in fog, smoke and dust, and it works with leading autopilots. It complements cameras and inertial sensors instead of replacing them. It has been flight-tested on helicopter and long-range routes. See ATSMUS AIR (https://atsmus.com/gps-denied-navigation/).
+ATSMUS AIR is a compact onboard add-on that gives a drone an absolute position from cellular signals. It is receive-only: it transmits nothing and needs no SIM card. It works at night, in fog, smoke and dust, and indoors where cellular signals reach, and it works with leading autopilots. It complements cameras and inertial sensors instead of replacing them. It has been flight-tested on helicopter and long-range routes. See ATSMUS AIR (https://atsmus.com/gps-denied-navigation/).
 
 ### Common questions
 
 - Can a drone fly without GPS? Yes. It needs another source of position, such as inertial sensors, cameras, maps or cellular signals. Longer flights need at least one absolute source.
+- How can a drone navigate indoors without GPS? Satellite signals rarely get inside. Cameras and laser scanners work well close to walls and objects, but cameras need light. Motion sensors help for a short time. Cellular signals often reach inside and give a position on the map. Many designs combine them.
 - What is the best alternative to GPS for drones? It depends on the job. Cameras are good for landing and close work. Inertial sensors keep flight smooth. Cellular signals and terrain matching give a true position over distance. Most good designs combine two or more.
 - What is the difference between jamming and spoofing? Jamming blocks the signal, so the receiver loses its position. Spoofing sends a false signal, so the receiver reports a wrong position as if it were right.
 - Does another satellite system fix the problem? Not usually. Galileo, GLONASS and BeiDou use similar weak signals on nearby frequencies, so one jammer can affect several systems.
