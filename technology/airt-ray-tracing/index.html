@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>AIRT: AI Ray Tracing &amp; 4D Cellular Coverage Database</title>
-  <meta name="description" content="AIRT, ATSMUS&#x27;s AI ray-tracing RF model: 3D propagation over terrain and buildings, ~25 cardinal rays from ~30,000, and a 4D coverage database." />
-  <meta property="og:title" content="AIRT: AI Ray Tracing &amp; 4D Cellular Coverage Database" />
-  <meta property="og:description" content="AIRT, ATSMUS&#x27;s AI ray-tracing RF model: 3D propagation over terrain and buildings, ~25 cardinal rays from ~30,000, and a 4D coverage database." />
+  <title>Cellular Coverage Planning for Drone Flights | ATSMUS AIRT</title>
+  <meta name="description" content="Cellular coverage in the air is not the same as on the street. Why it differs, what to check before a drone flight and how ATSMUS AIRT helps you plan." />
+  <meta property="og:title" content="Cellular Coverage Planning for Drone Flights | ATSMUS AIRT" />
+  <meta property="og:description" content="Cellular coverage in the air is not the same as on the street. Why it differs, what to check before a drone flight and how ATSMUS AIRT helps you plan." />
   <link rel="canonical" href="https://atsmus.com/technology/airt-ray-tracing/" />
   <meta property="og:url" content="https://atsmus.com/technology/airt-ray-tracing/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/technology/airt-ray-tracing/",
         "url": "https://atsmus.com/technology/airt-ray-tracing/",
-        "headline": "AIRT ray tracing and the 4D coverage database",
-        "description": "AIRT, ATSMUS's AI ray-tracing RF model: 3D propagation over terrain and buildings, ~25 cardinal rays from ~30,000, and a 4D coverage database.",
+        "headline": "Coverage planning for drone flights",
+        "description": "Cellular coverage in the air is not the same as on the street. Why it differs, what to check before a drone flight and how ATSMUS AIRT helps you plan.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/technology/airt-ray-tracing/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -70,7 +70,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "AIRT ray tracing",
+            "name": "Coverage planning",
             "item": "https://atsmus.com/technology/airt-ray-tracing/"
           }
         ]
@@ -287,6 +287,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -353,18 +355,18 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><span aria-current="page">AIRT ray tracing</span></nav>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><span aria-current="page">Coverage planning</span></nav>
     <div class="lib-eb">Technology library</div>
-    <h1>AIRT ray tracing and the 4D coverage database</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <h1>Coverage planning for drone flights</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">AIRT (Atsmus AI Ray Tracing) is ATSMUS's own RF propagation model, computed over terrain and 3D building outlines and heights. It feeds a self-correcting 4D coverage database used for navigation, hub coverage studies and radar node placement, and maps coverage in 3D at any altitude before you fly.</p><h2>Three parts</h2><ul><li><strong>Physical 3D model:</strong> our own RF propagation model, computed over terrain and 3D building outlines and heights.</li><li><strong>AI ray selection:</strong> an AI module keeps the ~25 cardinal rays that carry most of the energy out of ~30,000 candidates.</li><li><strong>4D coverage database:</strong> every {X, Y, Z, cell} entry is its own Kalman filter, blending predictions with live measurements; a consistency analyzer corrects network-database errors.</li></ul><p><strong>Built on AIRT:</strong> GridMapper is a separate tool that uses AIRT. It reverse-engineers the network's planning to seed unknown tower positions for MAP-SLAM. → <a href="/gps-denied-navigation/non-cooperative-networks/" class="lib-link">Non-cooperative networks</a></p><h2>One model, three uses</h2><div class="lib-table"><table><thead><tr><th scope="col">Use</th><th scope="col">What AIRT provides</th><th scope="col">Page</th></tr></thead><tbody><tr><th scope="row"><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></th><td>Ray-tracing predictions that fill in for missing geometry in Assisted-TDOA</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">Drone delivery</th><td>3D coverage maps at flight altitude, before you fly</td><td><a href="/drone-delivery-navigation/hub-coverage-study/" class="lib-link">Free hub coverage study</a></td></tr><tr><th scope="row">Passive drone detection</th><td>Predicted 3D coverage: where to place each PDDR node</td><td><a href="/passive-drone-detection-radar/" class="lib-link">Passive Drone Detection Radar</a></td></tr></tbody></table></div>
+      <p class="lib-lead">AIRT is the ATSMUS planning tool. It shows where cellular coverage is strong or weak at flight height, so routes can be planned before take-off.</p><h2>Why coverage in the air is different</h2><ul><li><strong>Antennas point down.</strong> Towers are aimed at streets and homes, not at the sky.</li><li><strong>Drones see farther.</strong> With no buildings in the way, a drone can hear many towers at once, and they can interfere with each other.</li><li><strong>Height changes everything.</strong> Coverage at rooftop height can differ from coverage a little higher.</li><li><strong>Hills and buildings cast shadows.</strong> A valley or a tall block can leave a gap.</li></ul><h2>What to check before a flight</h2><ol><li>Coverage along the whole route, not only at each end</li><li>The lowest and highest parts of the flight</li><li>Take-off and landing areas</li><li>Gaps, and how long the drone will be inside them</li><li>What the drone will do in a gap</li></ol><h2>Three uses</h2><ul><li><strong>Navigation.</strong> See where <a href="/gps-denied-navigation/" class="lib-link">ATSMUS AIR</a> can back up GPS.</li><li><strong>Control link.</strong> Check the connection along the route. The proposed US rule asks for this: <a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a>.</li><li><strong>Drone detection.</strong> Choose good places for <a href="/passive-drone-detection-radar/" class="lib-link">PDDR</a> units.</li></ul><h2>Common questions</h2><ul><li><strong>Can we use the operator's public coverage map?</strong> It is a start, but it is made for phones on the ground.</li><li><strong>Can you map our area?</strong> Yes. Delivery operators can start with a <a href="/drone-delivery-navigation/hub-coverage-study/" class="lib-link">free coverage study</a>.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/drone-delivery-navigation/hub-coverage-study/">Free coverage study</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/gps-denied-navigation/non-cooperative-networks/">Uncooperative networks</a><a href="/drone-delivery-navigation/part-108-sora-requirements/">Part 108 and SORA</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Request a coverage model of your area</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Request a coverage map of your area</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

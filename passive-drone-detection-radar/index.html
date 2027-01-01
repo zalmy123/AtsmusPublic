@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Passive Drone Detection Radar (LTE/5G) | ATSMUS PDDR</title>
-  <meta name="description" content="PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and catches drones RF detectors miss, like fiber-optic drones." />
-  <meta property="og:title" content="Passive Drone Detection Radar (LTE/5G) | ATSMUS PDDR" />
-  <meta property="og:description" content="PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and catches drones RF detectors miss, like fiber-optic drones." />
+  <title>Passive Drone Detection Radar | ATSMUS PDDR</title>
+  <meta name="description" content="ATSMUS PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing. For airports, substations and borders." />
+  <meta property="og:title" content="Passive Drone Detection Radar | ATSMUS PDDR" />
+  <meta property="og:description" content="ATSMUS PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing. For airports, substations and borders." />
   <link rel="canonical" href="https://atsmus.com/passive-drone-detection-radar/" />
   <meta property="og:url" content="https://atsmus.com/passive-drone-detection-radar/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/passive-drone-detection-radar/",
         "url": "https://atsmus.com/passive-drone-detection-radar/",
-        "headline": "Passive Drone Detection Radar: detects the drones RF detectors miss",
-        "description": "PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and catches drones RF detectors miss, like fiber-optic drones.",
+        "headline": "Passive drone detection radar",
+        "description": "ATSMUS PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing. For airports, substations and borders.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/passive-drone-detection-radar/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -70,7 +70,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Passive Drone Detection Radar",
+            "name": "Drone detection radar",
             "item": "https://atsmus.com/passive-drone-detection-radar/"
           }
         ]
@@ -287,6 +287,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -353,18 +355,18 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><span aria-current="page">Passive Drone Detection Radar</span></nav>
-    <div class="lib-eb">PDDR · Counter-UAS</div>
-    <h1>Passive Drone Detection Radar: detects the drones RF detectors miss</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><span aria-current="page">Drone detection radar</span></nav>
+    <div class="lib-eb">PDDR · Drone detection</div>
+    <h1>Passive drone detection radar</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and detects drones that RF detectors miss, including fiber-optic and autonomous drones that send no radio signal. POSITION / DETECT / PROTECT.</p><div class="lib-table lib-spec"><table><thead><tr><th scope="col">At a glance</th><th scope="col"></th></tr></thead><tbody><tr><th scope="row">RF emissions</th><td>None: receive-only</td></tr><tr><th scope="row">Signals used</th><td>Ordinary commercial cellular tower signals</td></tr><tr><th scope="row">Detection</th><td>Range-Doppler map (cross-ambiguity function) and adaptive threshold</td></tr><tr><th scope="row">Classification</th><td>Micro-Doppler classifier: drone, bird, vehicle (drone-vs-bird classification is a Phase 2 milestone)</td></tr><tr><th scope="row">Form factors</th><td>Fence node (fixed), soldier kit (portable); battery-powered</td></tr><tr><th scope="row">Mission</th><td>Detection-only</td></tr><tr><th scope="row">Status</th><td>Phase 1: 2-channel X310 demonstrator</td></tr></tbody></table></div><h2>What a defender needs, in seconds</h2><ul><li><strong>Detect early:</strong> find small, low-flying drones that broadcast no ID or flight plan, before they reach protected airspace.</li><li><strong>Track continuously:</strong> hold the target through clutter, darkness, smoke, weather and urban terrain.</li><li><strong>Respond decisively:</strong> give operators real-time position, heading, confidence and a classification cue.</li></ul><h2>The catch: an active radar sees silent drones, and gives itself away</h2><p>Radar is the track backbone that cues cameras, classification and response. But a radar that transmits can be found and targeted. Loitering munitions have destroyed Western radars in Ukraine, including an IRIS-T battery's radar. A radar-homing seeker found on a downed Shahed drone in March 2026 cost $3,200: cheap enough to send at any radar that transmits.  PDDR makes that backbone silent, battery-powered and mobile.</p><h2>What if the radar didn't need a transmitter?</h2><p>Cell towers light up the sky all the time. PDDR listens to the tower directly and to the faint echo off a drone, then compares the two to get distance and speed. Nothing transmitted. No radar beam. It sees the drone, not its radio. → <a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></p><h2>Why passive SDR radar</h2><ul><li><strong>Passive operation:</strong> no transmitter, low power draw, runs on batteries, nothing to home on.</li><li><strong>Existing infrastructure:</strong> cellular base stations already cover the places where people, bases and fences are.</li><li><strong>Modular SDR platform:</strong> waveform, antennas, cancellation and tracking evolve in software, not by redesigning RF hardware.</li><li><strong>Grows with the mission:</strong> start with one receiver. Add antennas for direction, towers for accuracy, nodes for wider coverage.</li></ul><h2>Two ways to deploy</h2><div class="lib-table"><table><thead><tr><th scope="col">Form factor</th><th scope="col">Where</th><th scope="col">For</th></tr></thead><tbody><tr><th scope="row">Fence node (fixed)</th><td>On fences, masts and rooftops. Many low-cost nodes network into one picture of the perimeter.</td><td>Borders, bases, substations, airports</td></tr><tr><th scope="row">Soldier kit (portable)</th><td>Backpack or tripod, battery-powered, set up in minutes. Emits nothing, so it draws no fire.</td><td>Outposts, squads, special forces</td></tr></tbody></table></div><p>Runs on batteries. No power outlet, no generator, no cables. Working in minutes.</p><h2>Status and roadmap</h2><p>PDDR is in Phase 1: a 2-channel X310 demonstrator, building its measured detection dataset now.</p><div class="lib-table"><table><thead><tr><th scope="col">Phase</th><th scope="col">What it delivers</th></tr></thead><tbody><tr><th scope="row">Phase 1, now</th><td>2-channel X310 demonstrator: several cellular towers at once, measured PD/PFA dataset, direct-path cancellation (4 methods), micro-Doppler characterization</td></tr><tr><th scope="row">Phase 2, next</th><td>4-channel array + field pilot: bearing from the antenna array, perimeter pilot on a real fence line, drone vs bird classification</td></tr><tr><th scope="row">Phase 3, then</th><td>Networked low-SWaP product: multi-site node network, fence and backpack versions</td></tr></tbody></table></div><h2>Let's start with one perimeter</h2><ol><li><strong>Joint demonstration:</strong> PDDR on live cellular signals at your site, against your drones.</li><li><strong>Perimeter pilot:</strong> networked fence nodes on a real perimeter, compared side by side with your existing sensors.</li><li><strong>Deploy:</strong> fence networks and portable soldier kits on low-SWaP hardware.</li></ol><p>We are looking for pilot partners, test sites and investors to move fast together.</p><h2>Questions</h2><ul><li><strong>Does PDDR jam or take down drones?</strong> No. It is detection-only: it senses and alerts, with nothing that touches the drone or the airspace.</li><li><strong>Which signals does it use?</strong> Ordinary commercial cellular carriers, several towers at once, not a design built around one special network like LTE450.</li><li><strong>What if towers go dark in a war zone?</strong> PDDR can use towers across the border, several bands, and AIRT planning.</li><li><strong>Can it tell a drone from a bird?</strong> A micro-Doppler classifier separates drone, bird and vehicle; drone-vs-bird classification is a Phase 2 milestone.</li></ul>
+      <p class="lib-lead">ATSMUS PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing.</p><h2>The problem</h2><p>A small drone is hard to see and hard to hear. Many detectors listen for its radio, but some drones send no signal at all. Others fly a stored route by themselves. For those, you need to notice the drone, not its radio.</p><h2>What PDDR gives you</h2><ul><li><strong>Finds quiet drones.</strong> It does not depend on the drone sending a radio signal.</li><li><strong>Transmits nothing.</strong> It adds no signal to busy areas such as airports.</li><li><strong>Day and night.</strong> It does not rely on light.</li><li><strong>Detection only.</strong> It does not jam, touch or take over a drone.</li><li><strong>Fits beside what you have.</strong> It can cue the cameras and people already on site.</li></ul><h2>Where it is used</h2><ul><li><strong>Airports.</strong> Watching approaches without adding radio signals. <a href="/passive-drone-detection-radar/airport-drone-detection/" class="lib-link">More</a>.</li><li><strong>Substations and power plants.</strong> Large sites with long fences.</li><li><strong>Borders.</strong> Long distances and few people.</li><li><strong>Public sites.</strong> Places where many people gather.</li></ul><h2>Common questions</h2><ul><li><strong>Does PDDR jam or take down drones?</strong> No. It only detects and alerts.</li><li><strong>Can it find a drone that sends no radio signal?</strong> That is what it is for. See <a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">fiber-optic drones</a>.</li><li><strong>How does it compare with other detectors?</strong> See <a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">seven methods compared</a>.</li><li><strong>Can we see it at our site?</strong> <a class="lib-link" href="/contact/">Contact us</a> to discuss a demonstration.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/">Fiber-optic drone detection</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/passive-drone-detection-radar/airport-drone-detection/">Airport drone detection</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/technology/airt-ray-tracing/">AIRT ray tracing</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/passive-drone-detection-radar/how-passive-radar-works/">Ways to detect drones</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/passive-drone-detection-radar/airport-drone-detection/">Airport drone detection</a><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/">Fiber-optic drones</a><a href="/gps-denied-navigation/">GPS-denied navigation</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Request a joint demonstration at your site</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Talk to us about your site</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

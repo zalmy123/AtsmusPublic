@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>GNSS-Denied PNT &amp; Passive Radar Glossary | ATSMUS</title>
-  <meta name="description" content="Plain definitions for GNSS-denied navigation and passive drone detection: TDOA, Assisted-TDOA, MAP-SLAM, CIR, EMCON, bistatic radar, micro-Doppler." />
-  <meta property="og:title" content="GNSS-Denied PNT &amp; Passive Radar Glossary | ATSMUS" />
-  <meta property="og:description" content="Plain definitions for GNSS-denied navigation and passive drone detection: TDOA, Assisted-TDOA, MAP-SLAM, CIR, EMCON, bistatic radar, micro-Doppler." />
+  <title>Drone Navigation and Drone Detection Glossary | ATSMUS</title>
+  <meta name="description" content="54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more." />
+  <meta property="og:title" content="Drone Navigation and Drone Detection Glossary | ATSMUS" />
+  <meta property="og:description" content="54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more." />
   <link rel="canonical" href="https://atsmus.com/glossary/" />
   <meta property="og:url" content="https://atsmus.com/glossary/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/glossary/",
         "url": "https://atsmus.com/glossary/",
-        "headline": "Glossary: GNSS-denied navigation and passive drone detection",
-        "description": "Plain definitions for GNSS-denied navigation and passive drone detection: TDOA, Assisted-TDOA, MAP-SLAM, CIR, EMCON, bistatic radar, micro-Doppler.",
+        "headline": "Glossary: drone navigation and drone detection",
+        "description": "54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/glossary/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -78,203 +78,278 @@
       {
         "@type": "DefinedTermSet",
         "@id": "https://atsmus.com/glossary/#terms",
-        "name": "Glossary: GNSS-denied navigation and passive drone detection",
+        "name": "Glossary: drone navigation and drone detection",
         "hasDefinedTerm": [
           {
             "@type": "DefinedTerm",
-            "name": "GNSS",
-            "description": "Global navigation satellite systems, including GPS, Galileo, GLONASS and BeiDou. Signals reach the ground at about −130 dBm, weaker than background noise."
+            "name": "Absolute position",
+            "description": "A position on the map, such as latitude and longitude, that does not depend on where the drone started."
           },
           {
             "@type": "DefinedTerm",
-            "name": "PNT; A-PNT; alt-PNT",
-            "description": "Positioning, navigation and timing; assured PNT keeps it trustworthy when GNSS is degraded; alternative PNT uses sources other than GNSS."
+            "name": "Acoustic detection",
+            "description": "Finding drones by the sound of their propellers."
           },
           {
             "@type": "DefinedTerm",
-            "name": "GNSS-denied",
-            "description": "Airspace where GNSS is jammed, spoofed or blocked.",
-            "alternateName": "GPS-denied"
+            "name": "Assured PNT (A-PNT)",
+            "description": "Positioning, navigation and timing that stay trustworthy even when satellite signals are attacked or lost."
           },
           {
             "@type": "DefinedTerm",
-            "name": "GPS-denied",
-            "description": "Common US and DoD term for GNSS-denied. GPS is the US constellation; GNSS covers all of them. The two are used interchangeably in solicitations and requirements."
+            "name": "Autopilot",
+            "description": "The onboard computer that keeps a drone steady and on its route. PX4 and ArduPilot are common open-source examples."
           },
           {
             "@type": "DefinedTerm",
-            "name": "Jamming",
-            "description": "Overpowering GNSS signals so the receiver loses position."
+            "name": "Blue UAS",
+            "description": "A US government list of drones and parts that have been checked and approved for government buyers. It was started by the Defense Innovation Unit."
           },
           {
             "@type": "DefinedTerm",
-            "name": "Spoofing",
-            "description": "Fake signals that pull a receiver off course with no alarm: it simply believes the wrong position."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Signals of opportunity (SoP)",
-            "description": "Signals transmitted for another purpose, such as cellular broadcasts, used for positioning."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "SDR",
-            "description": "Software-defined radio: a radio whose signal processing runs in software. ATSMUS AIR is a receive-only SDR."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "TDOA",
-            "description": "Time difference of arrival: locks onto cellular sync signals and measures time differences of arrival. A 3D fix needs four or more separated cells."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "RF fingerprinting",
-            "description": "Matches measured signal levels against a precomputed coverage database."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Assisted-TDOA",
-            "description": "ATSMUS's proprietary method: wide coverage from RF fingerprinting, high accuracy from CIR-based TDOA timing, and AIRT predictions that fill in for missing geometry, keeping TDOA accuracy with fewer cells."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "MAP-SLAM-TDOA",
-            "description": "Simultaneously positioning the drone and mapping unknown cell sites, enhanced by MAP estimation."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Non-cooperative network",
-            "description": "A cellular network used with no host-nation agreement, SIM card or verified tower list."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "PSS / SSS",
-            "description": "LTE primary and secondary synchronization signals, used to detect cells and their Cell-ID."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "CRS",
-            "description": "LTE cell-specific reference signals, used for channel estimation."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "CIR",
-            "description": "Channel impulse response: how a signal arrives over its direct and reflected paths; CIR-based timing picks the direct path out of the reflections."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "AIRT",
-            "description": "Atsmus AI Ray Tracing: ATSMUS's own RF propagation model over terrain and 3D buildings."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "4D coverage database",
-            "description": "Every {X, Y, Z, cell} entry is its own Kalman filter, blending predictions with live measurements."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Kalman filter",
-            "description": "An estimator that blends predictions with measurements over time."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "EMCON",
-            "description": "Emission control: limiting electronic emissions. Receive-only sensors add no electronic signature."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "CRPA",
-            "description": "Controlled reception pattern antenna: an anti-jam GNSS antenna that nulls up to N-1 interferers."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "INS / IMU",
-            "description": "Inertial navigation system / inertial measurement unit; inertial error grows over time."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "VIO / optical flow",
-            "description": "Visual-inertial odometry: position from cameras and inertial sensors; error grows with distance."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "SWaP",
-            "description": "Size, weight and power."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "TRL",
-            "description": "Technology readiness level, from 1 to 9."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "C2 link",
-            "description": "The command-and-control link between drone and operator."
+            "name": "Bonded cellular",
+            "description": "Joining several cellular connections into one, so video and commands keep flowing if one of them drops."
           },
           {
             "@type": "DefinedTerm",
             "name": "BVLOS",
-            "description": "Beyond visual line of sight."
+            "description": "Beyond visual line of sight: flying a drone farther than the pilot can see it."
           },
           {
             "@type": "DefinedTerm",
-            "name": "Part 108",
-            "description": "The FAA's proposed rule for beyond-visual-line-of-sight drone operations."
+            "name": "C2 link",
+            "description": "Command and control link: the connection a pilot uses to steer and monitor a drone."
           },
           {
             "@type": "DefinedTerm",
-            "name": "SORA / OSO #13",
-            "description": "EASA's Specific Operations Risk Assessment; OSO #13 asks operators to identify outside services such as GNSS and monitor them in flight."
+            "name": "Counter-UAS (C-UAS)",
+            "description": "Systems that detect, track or stop unwanted drones."
           },
           {
             "@type": "DefinedTerm",
-            "name": "Integrity monitoring",
-            "description": "Continuously checking whether a navigation source can be trusted."
+            "name": "CRPA",
+            "description": "Controlled reception pattern antenna: an anti-jam GPS antenna that reduces signals from the direction of a jammer."
           },
           {
             "@type": "DefinedTerm",
-            "name": "C-UAS / counter-UAS",
-            "description": "Systems that detect, track, classify or defeat unmanned aircraft."
+            "name": "Dead reckoning",
+            "description": "Estimating position from a known starting point using speed, direction and time. Errors grow as you go."
           },
           {
             "@type": "DefinedTerm",
-            "name": "Passive radar / passive bistatic radar",
-            "description": "Radar that uses existing transmitters, such as cell towers, instead of its own; transmitter and receiver are in different places."
+            "name": "Drift",
+            "description": "The slow growth of position error when a system only measures movement."
           },
           {
             "@type": "DefinedTerm",
-            "name": "Range-Doppler map",
-            "description": "A map of echoes by distance and speed."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Cross-ambiguity function",
-            "description": "The computation that compares the direct signal with its echoes to build the range-Doppler map."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Direct-path cancellation",
-            "description": "Removing the very strong direct cellular signal while keeping the far weaker drone echo."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "Micro-Doppler",
-            "description": "Small Doppler shifts from moving parts such as propellers, used to classify drone, bird and vehicle."
-          },
-          {
-            "@type": "DefinedTerm",
-            "name": "PD / PFA",
-            "description": "Probability of detection / probability of false alarm."
+            "name": "eLoran",
+            "description": "A ground-based radio navigation system that uses strong, low-frequency signals. It can serve as a backup to GPS where stations exist."
           },
           {
             "@type": "DefinedTerm",
             "name": "Fiber-optic drone",
-            "description": "An FPV drone steered through a hair-thin glass cable instead of a radio link."
+            "description": "A drone steered through a thin glass cable instead of a radio link."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "FPV drone",
+            "description": "First-person-view drone: the pilot flies by watching live video from the drone."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Geofencing",
+            "description": "A virtual boundary that a drone is programmed not to cross."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "GNSS",
+            "description": "Global navigation satellite system: the general name for GPS, Galileo, GLONASS and BeiDou."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "GNSS-denied",
+            "description": "A place or time where satellite navigation is blocked, jammed or cannot be trusted. Also called GPS-denied.",
+            "alternateName": "GPS-denied"
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "GPS",
+            "description": "Global Positioning System: the satellite navigation system run by the United States."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "GPS-denied",
+            "description": "The everyday term for GNSS-denied. GPS is one of several satellite systems, and all of them can be affected at once."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Ground control station",
+            "description": "The computer, tablet or console used to plan and supervise a drone flight."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Group 3 UAS",
+            "description": "A US size class for mid-size drones: under 1,320 pounds, flying below 18,000 feet and slower than 250 knots. Groups 1 and 2 are smaller, 4 and 5 larger."
           },
           {
             "@type": "DefinedTerm",
             "name": "IMSI-catcher",
-            "description": "A rogue cellular base station that imitates a real tower (also called a Stingray)."
+            "description": "A fake cell tower that imitates a real one so that phones connect to it. Also called a Stingray."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "IMU",
+            "description": "Inertial measurement unit: the motion sensors that measure acceleration and rotation."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "INS",
+            "description": "Inertial navigation system: works out position from motion sensors alone. Its error grows with time."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Integrity monitoring",
+            "description": "Checking all the time whether a source of position can be trusted, and warning when it cannot."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "ISR",
+            "description": "Intelligence, surveillance and reconnaissance: gathering information about an area, often with cameras on drones."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Jamming",
+            "description": "Radio noise that drowns out a signal, so the receiver loses it."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "LEO PNT",
+            "description": "Navigation signals from satellites in low Earth orbit. They fly closer than GPS satellites, so their signals arrive stronger."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "LiDAR",
+            "description": "A sensor that measures distance with laser light and builds a 3D picture of what is around it."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Magnetic navigation",
+            "description": "Finding position by matching small differences in the Earth's magnetic field to a map."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "MANET",
+            "description": "Mobile ad hoc network: radios that connect directly to each other and pass messages along, with no fixed towers."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Multipath",
+            "description": "When a signal bounces off buildings or ground and arrives by more than one path, which confuses the receiver."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "NDAA-compliant",
+            "description": "A drone or part that meets US defense purchasing law, which restricts key components from certain countries, including China."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Optical flow",
+            "description": "Estimating movement by watching how the ground shifts in a downward-facing camera."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Part 108",
+            "description": "The US aviation rule, proposed by the FAA in August 2025, for flying drones beyond visual line of sight."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Passive radar",
+            "description": "Radar that detects objects without transmitting its own signal."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "PNT",
+            "description": "Positioning, navigation and timing: where you are, how to get where you are going, and what time it is."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Receive-only",
+            "description": "A device that listens but never transmits."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Relative position",
+            "description": "A position measured from the starting point. It drifts unless something corrects it."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Remote ID",
+            "description": "A kind of digital license plate: the drone broadcasts its identity and location while it flies. The FAA requires it for most registered drones in the US."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "RF detector",
+            "description": "A sensor that finds drones by listening for their radio signals."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "RTK",
+            "description": "Real-time kinematic: a method that uses a nearby reference station to make satellite positions accurate to a few centimeters. It still needs satellites."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "SATCOM",
+            "description": "Satellite communication: sending commands, video or data through satellites. It is a data link, not a source of position."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Sensor fusion",
+            "description": "Blending several sensors so that each covers the weak points of the others."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "SLAM",
+            "description": "Simultaneous localization and mapping: building a map and finding your place in it at the same time."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "SORA",
+            "description": "Specific Operations Risk Assessment: the method European authorities use to judge the risk of a drone operation."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Spoofing",
+            "description": "False signals that make a receiver report the wrong position, often with no warning."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "SWaP",
+            "description": "Size, weight and power: what a piece of equipment costs a drone in space, load and battery."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Terrain-relative navigation",
+            "description": "Finding position by matching the ground below to a stored map."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "UAV, UAS and drone",
+            "description": "A UAV is the aircraft. A UAS is the whole system: aircraft, controller and links. \"Drone\" is the everyday word for either."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "UGV",
+            "description": "Unmanned ground vehicle: a robot vehicle that drives on land."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "USV",
+            "description": "Unmanned surface vessel: a robot boat."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Visual-inertial odometry (VIO)",
+            "description": "Working out movement by combining a camera with motion sensors."
           }
         ]
       }
@@ -490,6 +565,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -558,16 +635,16 @@
   <section class="lib-hero"><div class="lib-wrap py-10">
     <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><span aria-current="page">Glossary</span></nav>
     <div class="lib-eb">Technology library</div>
-    <h1>Glossary: GNSS-denied navigation and passive drone detection</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <h1>Glossary: drone navigation and drone detection</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">Plain definitions of the terms behind GPS-denied (GNSS-denied) navigation, cellular positioning and passive drone detection. Each term links to the page that explains it.</p><div class="lib-table"><table><thead><tr><th scope="col">Term</th><th scope="col">Definition</th><th scope="col">Links to</th></tr></thead><tbody><tr><th scope="row">GNSS</th><td>Global navigation satellite systems, including GPS, Galileo, GLONASS and BeiDou. Signals reach the ground at about −130 dBm, weaker than background noise.</td><td><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></td></tr><tr><th scope="row">PNT; A-PNT; alt-PNT</th><td>Positioning, navigation and timing; assured PNT keeps it trustworthy when GNSS is degraded; alternative PNT uses sources other than GNSS.</td><td><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></td></tr><tr><th scope="row">GNSS-denied</th><td>Airspace where GNSS is jammed, spoofed or blocked.</td><td><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></td></tr><tr><th scope="row">GPS-denied</th><td>Common US and DoD term for GNSS-denied. GPS is the US constellation; GNSS covers all of them. The two are used interchangeably in solicitations and requirements.</td><td><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></td></tr><tr><th scope="row">Jamming</th><td>Overpowering GNSS signals so the receiver loses position.</td><td><a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing detection</a></td></tr><tr><th scope="row">Spoofing</th><td>Fake signals that pull a receiver off course with no alarm: it simply believes the wrong position.</td><td><a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing detection</a></td></tr><tr><th scope="row">Signals of opportunity (SoP)</th><td>Signals transmitted for another purpose, such as cellular broadcasts, used for positioning.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">SDR</th><td>Software-defined radio: a radio whose signal processing runs in software. ATSMUS AIR is a receive-only SDR.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">TDOA</th><td>Time difference of arrival: locks onto cellular sync signals and measures time differences of arrival. A 3D fix needs four or more separated cells.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">RF fingerprinting</th><td>Matches measured signal levels against a precomputed coverage database.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">Assisted-TDOA</th><td>ATSMUS's proprietary method: wide coverage from RF fingerprinting, high accuracy from CIR-based TDOA timing, and AIRT predictions that fill in for missing geometry, keeping TDOA accuracy with fewer cells.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">MAP-SLAM-TDOA</th><td>Simultaneously positioning the drone and mapping unknown cell sites, enhanced by MAP estimation.</td><td><a href="/gps-denied-navigation/non-cooperative-networks/" class="lib-link">Non-cooperative networks</a></td></tr><tr><th scope="row">Non-cooperative network</th><td>A cellular network used with no host-nation agreement, SIM card or verified tower list.</td><td><a href="/gps-denied-navigation/non-cooperative-networks/" class="lib-link">Non-cooperative networks</a></td></tr><tr><th scope="row">PSS / SSS</th><td>LTE primary and secondary synchronization signals, used to detect cells and their Cell-ID.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">CRS</th><td>LTE cell-specific reference signals, used for channel estimation.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">CIR</th><td>Channel impulse response: how a signal arrives over its direct and reflected paths; CIR-based timing picks the direct path out of the reflections.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">AIRT</th><td>Atsmus AI Ray Tracing: ATSMUS's own RF propagation model over terrain and 3D buildings.</td><td><a href="/technology/airt-ray-tracing/" class="lib-link">AIRT ray tracing</a></td></tr><tr><th scope="row">4D coverage database</th><td>Every {X, Y, Z, cell} entry is its own Kalman filter, blending predictions with live measurements.</td><td><a href="/technology/airt-ray-tracing/" class="lib-link">AIRT ray tracing</a></td></tr><tr><th scope="row">Kalman filter</th><td>An estimator that blends predictions with measurements over time.</td><td><a href="/technology/airt-ray-tracing/" class="lib-link">AIRT ray tracing</a></td></tr><tr><th scope="row">EMCON</th><td>Emission control: limiting electronic emissions. Receive-only sensors add no electronic signature.</td><td><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></td></tr><tr><th scope="row">CRPA</th><td>Controlled reception pattern antenna: an anti-jam GNSS antenna that nulls up to N-1 interferers.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">Contested PNT comparison</a></td></tr><tr><th scope="row">INS / IMU</th><td>Inertial navigation system / inertial measurement unit; inertial error grows over time.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">Contested PNT comparison</a></td></tr><tr><th scope="row">VIO / optical flow</th><td>Visual-inertial odometry: position from cameras and inertial sensors; error grows with distance.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">Contested PNT comparison</a></td></tr><tr><th scope="row">SWaP</th><td>Size, weight and power.</td><td><a href="/gps-denied-navigation/" class="lib-link">GNSS-denied navigation</a></td></tr><tr><th scope="row">TRL</th><td>Technology readiness level, from 1 to 9.</td><td><a href="/gps-denied-navigation/flight-test-results/" class="lib-link">Flight test results</a></td></tr><tr><th scope="row">C2 link</th><td>The command-and-control link between drone and operator.</td><td><a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">C2 modem vs cellular receiver</a></td></tr><tr><th scope="row">BVLOS</th><td>Beyond visual line of sight.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">Part 108</th><td>The FAA's proposed rule for beyond-visual-line-of-sight drone operations.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">SORA / OSO #13</th><td>EASA's Specific Operations Risk Assessment; OSO #13 asks operators to identify outside services such as GNSS and monitor them in flight.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">Integrity monitoring</th><td>Continuously checking whether a navigation source can be trusted.</td><td>Drone delivery hub</td></tr><tr><th scope="row">C-UAS / counter-UAS</th><td>Systems that detect, track, classify or defeat unmanned aircraft.</td><td><a href="/passive-drone-detection-radar/" class="lib-link">Passive Drone Detection Radar</a></td></tr><tr><th scope="row">Passive radar / passive bistatic radar</th><td>Radar that uses existing transmitters, such as cell towers, instead of its own; transmitter and receiver are in different places.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></td></tr><tr><th scope="row">Range-Doppler map</th><td>A map of echoes by distance and speed.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></td></tr><tr><th scope="row">Cross-ambiguity function</th><td>The computation that compares the direct signal with its echoes to build the range-Doppler map.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></td></tr><tr><th scope="row">Direct-path cancellation</th><td>Removing the very strong direct cellular signal while keeping the far weaker drone echo.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></td></tr><tr><th scope="row">Micro-Doppler</th><td>Small Doppler shifts from moving parts such as propellers, used to classify drone, bird and vehicle.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></td></tr><tr><th scope="row">PD / PFA</th><td>Probability of detection / probability of false alarm.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a></td></tr><tr><th scope="row">Fiber-optic drone</th><td>An FPV drone steered through a hair-thin glass cable instead of a radio link.</td><td><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">Fiber-optic drone detection</a></td></tr><tr><th scope="row">IMSI-catcher</th><td>A rogue cellular base station that imitates a real tower (also called a Stingray).</td><td><a href="/imsi-catcher-detection/" class="lib-link">SENTINEL</a></td></tr></tbody></table></div>
+      <p class="lib-lead">54 terms in plain words, from A to Z.</p><div class="lib-table"><table><thead><tr><th scope="col">Term</th><th scope="col">What it means</th><th scope="col">Read more</th></tr></thead><tbody><tr><th scope="row">Absolute position</th><td>A position on the map, such as latitude and longitude, that does not depend on where the drone started.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Acoustic detection</th><td>Finding drones by the sound of their propellers.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">Ways to detect drones</a></td></tr><tr><th scope="row">Assured PNT (A-PNT)</th><td>Positioning, navigation and timing that stay trustworthy even when satellite signals are attacked or lost.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Autopilot</th><td>The onboard computer that keeps a drone steady and on its route. PX4 and ArduPilot are common open-source examples.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">Blue UAS</th><td>A US government list of drones and parts that have been checked and approved for government buyers. It was started by the <a class="lib-link" href="https://www.diu.mil/blue-uas" rel="noopener">Defense Innovation Unit</a>.</td><td>&nbsp;</td></tr><tr><th scope="row">Bonded cellular</th><td>Joining several cellular connections into one, so video and commands keep flowing if one of them drops.</td><td><a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">Modem or receiver</a></td></tr><tr><th scope="row">BVLOS</th><td>Beyond visual line of sight: flying a drone farther than the pilot can see it.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">C2 link</th><td>Command and control link: the connection a pilot uses to steer and monitor a drone.</td><td><a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">Modem or receiver</a></td></tr><tr><th scope="row">Counter-UAS (C-UAS)</th><td>Systems that detect, track or stop unwanted drones.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">Ways to detect drones</a></td></tr><tr><th scope="row">CRPA</th><td>Controlled reception pattern antenna: an anti-jam GPS antenna that reduces signals from the direction of a jammer.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Dead reckoning</th><td>Estimating position from a known starting point using speed, direction and time. Errors grow as you go.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">Drift</th><td>The slow growth of position error when a system only measures movement.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">eLoran</th><td>A ground-based radio navigation system that uses strong, low-frequency signals. It can serve as a backup to GPS where stations exist.</td><td>&nbsp;</td></tr><tr><th scope="row">Fiber-optic drone</th><td>A drone steered through a thin glass cable instead of a radio link.</td><td><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">Fiber-optic drones</a></td></tr><tr><th scope="row">FPV drone</th><td>First-person-view drone: the pilot flies by watching live video from the drone.</td><td><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">Fiber-optic drones</a></td></tr><tr><th scope="row">Geofencing</th><td>A virtual boundary that a drone is programmed not to cross.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">GNSS</th><td>Global navigation satellite system: the general name for GPS, Galileo, GLONASS and BeiDou.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">GNSS-denied</th><td>A place or time where satellite navigation is blocked, jammed or cannot be trusted. Also called GPS-denied.</td><td><a href="/gps-denied-navigation/" class="lib-link">GPS-denied navigation</a></td></tr><tr><th scope="row">GPS</th><td>Global Positioning System: the satellite navigation system run by the United States.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">GPS-denied</th><td>The everyday term for GNSS-denied. GPS is one of several satellite systems, and all of them can be affected at once.</td><td><a href="/gps-denied-navigation/" class="lib-link">GPS-denied navigation</a></td></tr><tr><th scope="row">Ground control station</th><td>The computer, tablet or console used to plan and supervise a drone flight.</td><td>&nbsp;</td></tr><tr><th scope="row">Group 3 UAS</th><td>A US size class for mid-size drones: under 1,320 pounds, flying below 18,000 feet and slower than 250 knots. Groups 1 and 2 are smaller, 4 and 5 larger.</td><td>&nbsp;</td></tr><tr><th scope="row">IMSI-catcher</th><td>A fake cell tower that imitates a real one so that phones connect to it. Also called a Stingray.</td><td><a href="/imsi-catcher-detection/" class="lib-link">SENTINEL</a></td></tr><tr><th scope="row">IMU</th><td>Inertial measurement unit: the motion sensors that measure acceleration and rotation.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">INS</th><td>Inertial navigation system: works out position from motion sensors alone. Its error grows with time.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Integrity monitoring</th><td>Checking all the time whether a source of position can be trusted, and warning when it cannot.</td><td><a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing</a></td></tr><tr><th scope="row">ISR</th><td>Intelligence, surveillance and reconnaissance: gathering information about an area, often with cameras on drones.</td><td>&nbsp;</td></tr><tr><th scope="row">Jamming</th><td>Radio noise that drowns out a signal, so the receiver loses it.</td><td><a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing</a></td></tr><tr><th scope="row">LEO PNT</th><td>Navigation signals from satellites in low Earth orbit. They fly closer than GPS satellites, so their signals arrive stronger.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">LiDAR</th><td>A sensor that measures distance with laser light and builds a 3D picture of what is around it.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Magnetic navigation</th><td>Finding position by matching small differences in the Earth's magnetic field to a map.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">MANET</th><td>Mobile ad hoc network: radios that connect directly to each other and pass messages along, with no fixed towers.</td><td>&nbsp;</td></tr><tr><th scope="row">Multipath</th><td>When a signal bounces off buildings or ground and arrives by more than one path, which confuses the receiver.</td><td><a href="/drone-delivery-navigation/" class="lib-link">Drone delivery</a></td></tr><tr><th scope="row">NDAA-compliant</th><td>A drone or part that meets US defense purchasing law, which restricts key components from certain countries, including China.</td><td>&nbsp;</td></tr><tr><th scope="row">Optical flow</th><td>Estimating movement by watching how the ground shifts in a downward-facing camera.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Part 108</th><td>The US aviation rule, proposed by the FAA in August 2025, for flying drones beyond visual line of sight.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">Passive radar</th><td>Radar that detects objects without transmitting its own signal.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">Ways to detect drones</a></td></tr><tr><th scope="row">PNT</th><td>Positioning, navigation and timing: where you are, how to get where you are going, and what time it is.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Receive-only</th><td>A device that listens but never transmits.</td><td><a href="/gps-denied-navigation/" class="lib-link">GPS-denied navigation</a></td></tr><tr><th scope="row">Relative position</th><td>A position measured from the starting point. It drifts unless something corrects it.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">Remote ID</th><td>A kind of digital license plate: the drone broadcasts its identity and location while it flies. <a class="lib-link" href="https://www.faa.gov/uas/getting_started/remote_id" rel="noopener">The FAA requires it</a> for most registered drones in the US.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">Ways to detect drones</a></td></tr><tr><th scope="row">RF detector</th><td>A sensor that finds drones by listening for their radio signals.</td><td><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">Ways to detect drones</a></td></tr><tr><th scope="row">RTK</th><td>Real-time kinematic: a method that uses a nearby reference station to make satellite positions accurate to a few centimeters. It still needs satellites.</td><td>&nbsp;</td></tr><tr><th scope="row">SATCOM</th><td>Satellite communication: sending commands, video or data through satellites. It is a data link, not a source of position.</td><td>&nbsp;</td></tr><tr><th scope="row">Sensor fusion</th><td>Blending several sensors so that each covers the weak points of the others.</td><td><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></td></tr><tr><th scope="row">SLAM</th><td>Simultaneous localization and mapping: building a map and finding your place in it at the same time.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">SORA</th><td>Specific Operations Risk Assessment: the method European authorities use to judge the risk of a drone operation.</td><td><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a></td></tr><tr><th scope="row">Spoofing</th><td>False signals that make a receiver report the wrong position, often with no warning.</td><td><a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing</a></td></tr><tr><th scope="row">SWaP</th><td>Size, weight and power: what a piece of equipment costs a drone in space, load and battery.</td><td>&nbsp;</td></tr><tr><th scope="row">Terrain-relative navigation</th><td>Finding position by matching the ground below to a stored map.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr><tr><th scope="row">UAV, UAS and drone</th><td>A UAV is the aircraft. A UAS is the whole system: aircraft, controller and links. "Drone" is the everyday word for either.</td><td>&nbsp;</td></tr><tr><th scope="row">UGV</th><td>Unmanned ground vehicle: a robot vehicle that drives on land.</td><td>&nbsp;</td></tr><tr><th scope="row">USV</th><td>Unmanned surface vessel: a robot boat.</td><td>&nbsp;</td></tr><tr><th scope="row">Visual-inertial odometry (VIO)</th><td>Working out movement by combining a camera with motion sensors.</td><td><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS alternatives compared</a></td></tr></tbody></table></div>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Request a technical briefing</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Have a question? Talk to us</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

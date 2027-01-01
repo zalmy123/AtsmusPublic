@@ -1,50 +1,44 @@
 # ATSMUS AeroTech
 
-> ATSMUS AeroTech (atsmus.com) turns ambient cellular signals of opportunity into GPS-denied navigation, independent of GPS and every GNSS, for drones and autonomous vehicles, and into silent, zero-emission passive radar for counter-UAS (C-UAS) drone detection. Designed to meet NDAA and Blue UAS requirements. CAGE Code: 25JJ8.
+> ATSMUS keeps UAVs and autonomous vehicles on course when GPS is jammed, spoofed or unavailable, and helps protect the airspace around sensitive sites. CAGE Code: 25JJ8.
 
-ATSMUS builds assured positioning, navigation and timing (assured PNT) and airspace-sensing systems for defense, homeland security and critical infrastructure. Its systems listen to existing LTE/5G cellular signals instead of satellites or their own transmitters, so they keep working when GPS/GNSS is jammed, spoofed or denied, and they emit no RF signature.
+ATSMUS AIR gives a drone a second source of position from the cellular signals around it. It is receive-only, needs no SIM card, gives an absolute position, and works at night and in fog, smoke and dust. Separately, ATSMUS PDDR detects small, low-flying drones without transmitting.
 
-## Platforms
+## Products
 
-- [ATSMUS AIR](https://atsmus.com/gps-denied-navigation/): Plug-and-play tactical positioning payload that provides continuous, GNSS-grade navigation for autonomous air and ground vehicles using ambient cellular signals of opportunity (SoP) when GNSS is jammed, spoofed or denied. Zero RF emission. Compatible with MAVLink, ROS 2, PX4, ArduPilot and ATAK. Engineered for Group 1–3 UAS and loitering munitions (low SWaP-C).
-- [ATSMUS PDDR](https://atsmus.com/passive-drone-detection-radar/): Passive bistatic radar that detects, tracks and classifies drones (micro-Doppler) from reflections of existing LTE/5G base-station signals. Emits zero RF energy; no spectrum license required.
-- [ATSMUS SENTINEL](https://atsmus.com/imsi-catcher-detection/): Automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers / Stingrays) and electronic-warfare spoofing devices targeting military installations and tactical command links.
-- [AIRT ENGINE](https://atsmus.com/technology/airt-ray-tracing/): AI-accelerated 3D electromagnetic propagation digital twin that models radio coverage across terrain and urban canyons from 0 to 500 m+ altitude to plan assured-signal UAV routes before launch.
+- [ATSMUS AIR](https://atsmus.com/gps-denied-navigation/): Onboard navigation backup for drones when GPS is jammed, spoofed or unavailable. A compact add-on that works with leading autopilots. Flight-tested on helicopter and long-range routes.
+- [ATSMUS PDDR](https://atsmus.com/passive-drone-detection-radar/): Detects small, low-flying drones, including ones that other detectors miss. It transmits nothing.
+- [ATSMUS SENTINEL](https://atsmus.com/imsi-catcher-detection/): Finds fake cell towers (IMSI-catchers) near a site, shows where they are and alerts the security team.
+- [AIRT](https://atsmus.com/technology/airt-ray-tracing/): Shows where cellular coverage is strong or weak at flight height, so routes can be planned before take-off.
 
-## Missions
+## Where it is used
 
-- [Missions](https://atsmus.com/missions/): GPS-denied navigation for DoD tactical UAS through jamming and spoofing; passive drone detection for DHS and border security; low-altitude perimeter protection for bases, airfields and critical infrastructure; drift-free positioning when visual navigation fails in fog, smoke, dust or darkness.
+- [Missions](https://atsmus.com/missions/): Drone operations, border and public safety, airfields and critical infrastructure, and flights where cameras cannot see.
+- [Flight heritage](https://atsmus.com/flight-heritage/): Flight-tested on helicopter and long-range routes.
 
-## Flight heritage
+## Guides
 
-- [Flight test results](https://atsmus.com/flight-heritage/): One-hour rotary-wing flight with GNSS-grade positioning computed independently of GNSS; continuous waypoint navigation along a 400 km high-altitude alpine corridor at 4,000 m; anchorless navigation that works without knowing cell-tower positions or network topology.
-
-## Technology library
-
-- [ATSMUS Technology Library](https://atsmus.com/technology/): How ATSMUS turns the cellular signals already on the air into UAS positioning that works without GPS, and zero-emission passive drone detection.
-- [Passive cellular positioning for UAS in GNSS-denied airspace](https://atsmus.com/gps-denied-navigation/): ATSMUS AIR: a receive-only SDR that computes absolute position from cellular signals when GPS or any GNSS is jammed, spoofed or denied. Zero emissions.
-- [How passive cellular positioning works](https://atsmus.com/gps-denied-navigation/how-it-works/): From raw I/Q samples to X, Y, Z: how ATSMUS AIR fuses RF fingerprinting with TDOA, using AIRT ray tracing, to keep TDOA accuracy with fewer cells.
-- [ATSMUS AIR flight test results](https://atsmus.com/gps-denied-navigation/flight-test-results/): ATSMUS AIR flight results: 8.9 m over active route sections on a helicopter flight at 400–600 m, plus a 400 km MAP-SLAM flight.
-- [Assured navigation for drone delivery](https://atsmus.com/drone-delivery-navigation/): GPS-grade positioning when GPS can't be trusted: passive cellular positioning and GNSS integrity monitoring for delivery drones. No carrier, no SIM.
-- [GPS and GNSS spoofing detection for delivery drones: four independent checks](https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/): Spoofing is the most dangerous GPS failure: the drone believes the wrong position with no alarm. ATSMUS AIR runs four independent checks to catch it.
-- [Passive Drone Detection Radar: detects the drones RF detectors miss](https://atsmus.com/passive-drone-detection-radar/): PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and catches drones RF detectors miss, like fiber-optic drones.
-- [How to detect fiber-optic drones that send no radio signal](https://atsmus.com/passive-drone-detection-radar/fiber-optic-drone-detection/): Fiber-optic FPV drones have no radio link to detect or jam. Passive radar sees the drone itself from the echo of cell tower signals, emitting nothing.
-- [Glossary: GNSS-denied navigation and passive drone detection](https://atsmus.com/glossary/): Plain definitions for GNSS-denied navigation and passive drone detection: TDOA, Assisted-TDOA, MAP-SLAM, CIR, EMCON, bistatic radar, micro-Doppler.
-- [No tower database? MAP-SLAM-TDOA maps the towers in flight](https://atsmus.com/gps-denied-navigation/non-cooperative-networks/): ATSMUS AIR maps unknown cell towers in flight with MAP-SLAM-TDOA, so it navigates on foreign networks with no host-nation agreement, SIM or tower list.
-- [Where ATSMUS AIR fits alongside existing contested-PNT options](https://atsmus.com/gps-denied-navigation/contested-pnt-comparison/): Where passive cellular positioning fits beside anti-jam GPS (CRPA), tactical INS, optical flow/VIO and cellular TDOA, and the main dependency of each.
-- [New rules ask: what happens when GPS fails?](https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/): What proposed FAA Part 108 and EASA SORA 2.5 ask about navigation and C2 coverage when GNSS degrades, and how passive cellular positioning helps.
-- [Why not just use the onboard C2 modem?](https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/): Why not use the onboard C2 cellular modem for positioning? Carriers, SIM, emissions, timing, measurement rate, GNSS monitoring and failure coupling compared.
-- [Free hub coverage study: see what your drones will hear at 50–120 m](https://atsmus.com/drone-delivery-navigation/hub-coverage-study/): A free 1–2 week study of one delivery hub: a 3D cellular coverage and geometry map at 50–120 m that doubles as C2 control-link coverage evidence.
-- [How cellular passive radar detects drones](https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/): How PDDR compares a cell tower's direct signal with its faint echo off a drone to get distance and speed, then classifies it by micro-Doppler.
-- [Safe next to runways and flight paths](https://atsmus.com/passive-drone-detection-radar/airport-drone-detection/): PDDR detects drones near runways and flight paths without transmitting: no radar beam, no jamming, no GPS interference, no emissions to coordinate.
-- [AIRT ray tracing and the 4D coverage database](https://atsmus.com/technology/airt-ray-tracing/): AIRT, ATSMUS's AI ray-tracing RF model: 3D propagation over terrain and buildings, ~25 cardinal rays from ~30,000, and a 4D coverage database.
-- [SENTINEL: perimeter detection of rogue cellular base stations](https://atsmus.com/imsi-catcher-detection/): ATSMUS SENTINEL detects, geolocates and alerts on rogue cellular base stations (IMSI-catchers or Stingrays) around military installations.
+- [ATSMUS Technology Library](https://atsmus.com/technology/): Plain guides to flying drones without GPS, GPS jamming and spoofing, drone rules and drone detection, from the ATSMUS team.
+- [GPS-denied drone navigation: every method compared](https://atsmus.com/gps-denied-navigation/contested-pnt-comparison/): How drones navigate when GPS is jammed or spoofed: nine methods compared, which one fits which job, how to test a system and a buyer checklist.
+- [How a drone finds its position without GPS](https://atsmus.com/gps-denied-navigation/how-it-works/): How a drone knows where it is, what happens when GPS drops out, and how a second source of position keeps it on course. Explained in plain words.
+- [GPS spoofing and jamming: how a drone can tell](https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/): GPS spoofing gives a drone a false position with no alarm. How it differs from jamming, the warning signs, five ways to detect it and what to do next.
+- [Navigation on uncooperative networks](https://atsmus.com/gps-denied-navigation/non-cooperative-networks/): Can a drone navigate with cellular signals when the network owner is not involved? What an uncooperative network is, why it matters and what to ask.
+- [Flight tests: proven in live flight](https://atsmus.com/gps-denied-navigation/flight-test-results/): ATSMUS AIR has been flight-tested on helicopter and long-range routes. Plus seven questions to ask about any GPS-denied navigation flight test.
+- [Navigation for drone delivery](https://atsmus.com/drone-delivery-navigation/): GPS can be blocked, jammed or spoofed along a delivery route. ATSMUS AIR gives delivery drones a backup position and a warning when GPS cannot be trusted.
+- [New rules ask: what happens when GPS fails?](https://atsmus.com/drone-delivery-navigation/part-108-sora-requirements/): What the proposed FAA Part 108 and EASA SORA 2.5 ask about GPS failure and control links for drones, in plain words, with the current status.
+- [Why not just use the modem already on the drone?](https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/): Many drones already carry a cellular modem. Can it also give position when GPS fails? The difference between a modem and a receive-only unit.
+- [Free coverage study: what your drones will hear at flight height](https://atsmus.com/drone-delivery-navigation/hub-coverage-study/): A free study of one delivery hub, in 1 to 2 weeks: a map of cellular coverage at flight height, for your control link and for backup navigation.
+- [How drone detection works: every method compared](https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/): Seven ways to detect drones compared: radio detectors, Remote ID, radar, passive radar, cameras, sound and people. What each sees, misses and costs you.
+- [How to detect fiber-optic drones](https://atsmus.com/passive-drone-detection-radar/fiber-optic-drone-detection/): Fiber-optic drones send no radio signal, so radio detectors miss them. What they are, why they are hard to find and which sensors can still see them.
+- [Airport drone detection: safe next to runways](https://atsmus.com/passive-drone-detection-radar/airport-drone-detection/): How to detect drones near runways without disturbing aircraft systems: what airports should ask, and how a receive-only detector helps.
+- [Coverage planning for drone flights](https://atsmus.com/technology/airt-ray-tracing/): Cellular coverage in the air is not the same as on the street. Why it differs, what to check before a drone flight and how ATSMUS AIRT helps you plan.
+- [Glossary: drone navigation and drone detection](https://atsmus.com/glossary/): 54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.
 
 ## Company
 
 - [Leadership and Board of Advisors](https://atsmus.com/leadership/): Isaac Gurary (CEO), Dr. Moshe Levin (CTO), Eitan Deutscher (VP of R&D), Zalmy Gurary (COO). Board of Advisors: MG (Ret.) William Grimsley, former Chief of Staff of U.S. Strategic Command; Ian Saltz, former OSD Pentagon strategist and Northrop Grumman capture executive.
-- [Request an evaluation kit](https://atsmus.com/contact/): Evaluation hardware and Technical Data Packages are provided under NDA to verified defense agencies, primes and airframe manufacturers. Contact: info@atsmus.com.
+- [Request an evaluation kit](https://atsmus.com/contact/): Evaluation units and technical material are provided under NDA to qualified organizations. Contact: info@atsmus.com.
 
 ## Full text
 
-- [llms-full.txt](https://atsmus.com/llms-full.txt): The full plain-text content of the ATSMUS Technology Library in one file.
+- [llms-full.txt](https://atsmus.com/llms-full.txt): The full text of the ATSMUS Technology Library in one file.

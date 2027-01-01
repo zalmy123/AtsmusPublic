@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Navigation on Non-Cooperative Networks: MAP-SLAM-TDOA</title>
-  <meta name="description" content="ATSMUS AIR maps unknown cell towers in flight with MAP-SLAM-TDOA, so it navigates on foreign networks with no host-nation agreement, SIM or tower list." />
-  <meta property="og:title" content="Navigation on Non-Cooperative Networks: MAP-SLAM-TDOA" />
-  <meta property="og:description" content="ATSMUS AIR maps unknown cell towers in flight with MAP-SLAM-TDOA, so it navigates on foreign networks with no host-nation agreement, SIM or tower list." />
+  <title>Navigation on Uncooperative Cellular Networks | ATSMUS</title>
+  <meta name="description" content="Can a drone navigate with cellular signals when the network owner is not involved? What an uncooperative network is, why it matters and what to ask." />
+  <meta property="og:title" content="Navigation on Uncooperative Cellular Networks | ATSMUS" />
+  <meta property="og:description" content="Can a drone navigate with cellular signals when the network owner is not involved? What an uncooperative network is, why it matters and what to ask." />
   <link rel="canonical" href="https://atsmus.com/gps-denied-navigation/non-cooperative-networks/" />
   <meta property="og:url" content="https://atsmus.com/gps-denied-navigation/non-cooperative-networks/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/gps-denied-navigation/non-cooperative-networks/",
         "url": "https://atsmus.com/gps-denied-navigation/non-cooperative-networks/",
-        "headline": "No tower database? MAP-SLAM-TDOA maps the towers in flight",
-        "description": "ATSMUS AIR maps unknown cell towers in flight with MAP-SLAM-TDOA, so it navigates on foreign networks with no host-nation agreement, SIM or tower list.",
+        "headline": "Navigation on uncooperative networks",
+        "description": "Can a drone navigate with cellular signals when the network owner is not involved? What an uncooperative network is, why it matters and what to ask.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/gps-denied-navigation/non-cooperative-networks/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -70,13 +70,13 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "GNSS-denied navigation",
+            "name": "GPS-denied navigation",
             "item": "https://atsmus.com/gps-denied-navigation/"
           },
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "Non-cooperative networks",
+            "name": "Uncooperative networks",
             "item": "https://atsmus.com/gps-denied-navigation/non-cooperative-networks/"
           }
         ]
@@ -293,6 +293,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -359,18 +361,18 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/gps-denied-navigation/">GNSS-denied navigation</a><span aria-hidden="true">›</span><span aria-current="page">Non-cooperative networks</span></nav>
-    <div class="lib-eb">ATSMUS AIR · GNSS-denied PNT</div>
-    <h1>No tower database? MAP-SLAM-TDOA maps the towers in flight</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/gps-denied-navigation/">GPS-denied navigation</a><span aria-hidden="true">›</span><span aria-current="page">Uncooperative networks</span></nav>
+    <div class="lib-eb">ATSMUS AIR · GPS-denied navigation</div>
+    <h1>Navigation on uncooperative networks</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">ATSMUS AIR navigates without GPS on cellular networks it has no agreement with and no tower database for. It positions the drone and maps the unknown cell sites at the same time, so it works on foreign networks with no host-nation agreement, SIM card or verified tower list.</p><h2>Three parts</h2><ul><li><strong>SLAM:</strong> simultaneously position the drone and map the unknown cell sites.</li><li><strong>MAP estimation:</strong> enhances SLAM with a tower-likelihood prior from GridMapper.</li><li><strong>GridMapper:</strong> uses AIRT to reverse-engineer operator network planning into a tower-likelihood prior.</li></ul><h2>Proven at range</h2><p>A 400 km MAP-SLAM flight over British Columbia at 4,000 m on an uncooperative network, locating towers on the fly. → <a href="/gps-denied-navigation/flight-test-results/" class="lib-link">Flight test results</a></p><h2>Why it matters to operators</h2><ul><li><strong>Works on foreign networks:</strong> no host-nation agreement, SIM card or verified tower list required.</li></ul>
+      <p class="lib-lead">An uncooperative network is one whose owner has not agreed to help you, and may not know you are there. ATSMUS AIR works on uncooperative networks. No support from the network owner is needed, and performance improves further when network data is available.</p><h2>Why it matters</h2><ul><li><strong>Borders.</strong> A route may cross areas served by different operators, or different countries.</li><li><strong>Speed.</strong> There is no contract to negotiate before the first flight.</li><li><strong>Independence.</strong> Your navigation does not stop because an account or a subscription does.</li><li><strong>Privacy.</strong> A receive-only unit does not register with the network.</li></ul><h2>Connecting is different from listening</h2><p>A phone or modem has to be accepted by the network: it needs a SIM, an account and a connection. A receive-only unit does not connect. It never joins the network, and it does not read calls, messages or user data.</p><h2>What to ask a supplier</h2><ol><li>Does it need a SIM card or an account?</li><li>Does it need the operator's help or data?</li><li>Does it transmit?</li><li>What happens when you fly into an area with a different operator?</li><li>How do you check coverage at flight height before you go?</li></ol><h2>Common questions</h2><ul><li><strong>Does ATSMUS AIR connect to the network?</strong> No. It is receive-only.</li><li><strong>Does it listen to calls or messages?</strong> No. It does not read or store user communications.</li><li><strong>Does it work without any cellular signal?</strong> No. It needs cellular signals along the route. <a href="/technology/airt-ray-tracing/" class="lib-link">Coverage can be checked before the flight</a>.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/gps-denied-navigation/contested-pnt-comparison/">Contested PNT comparison</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/how-it-works/">How it works</a><a href="/imsi-catcher-detection/">SENTINEL</a><a href="/technology/airt-ray-tracing/">AIRT ray tracing</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/gps-denied-navigation/contested-pnt-comparison/">GPS alternatives compared</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/how-it-works/">How it works</a><a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/">Modem or receiver</a><a href="/technology/airt-ray-tracing/">Coverage planning</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Discuss operations on foreign networks</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Talk to us about where you fly</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

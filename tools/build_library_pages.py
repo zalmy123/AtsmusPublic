@@ -21,8 +21,25 @@ SITE = sec.SITE
 UPDATED = "2026-12-18"
 UPDATED_TEXT = "December 18, 2026"
 # Pages changed after launch: page id -> (ISO date, text shown)
-REVISED = {"part-108-sora-requirements": ("2026-12-30", "December 30, 2026"),
-           "imsi-catcher-detection": ("2026-12-30", "December 30, 2026")}
+REVISED = {p: ("2027-01-01", "January 1, 2027") for p in (
+    "technology",
+    "gps-denied-navigation",
+    "how-it-works",
+    "flight-test-results",
+    "drone-delivery-navigation",
+    "gps-spoofing-detection",
+    "passive-drone-detection-radar",
+    "fiber-optic-drone-detection",
+    "glossary",
+    "non-cooperative-networks",
+    "contested-pnt-comparison",
+    "part-108-sora-requirements",
+    "c2-modem-vs-cellular-receiver",
+    "hub-coverage-study",
+    "how-passive-radar-works",
+    "airport-drone-detection",
+    "airt-ray-tracing",
+    "imsi-catcher-detection")}
 FIRST = {"imsi-catcher-detection": "2026-12-30"}  # launch date, if later than UPDATED
 AUTHOR = "Dr. Moshe Levin"
 AUTHOR_ROLE = "CTO"
@@ -32,9 +49,9 @@ BY_ID = {p["id"]: p for p in PAGES}
 HUB_IDS = ["gps-denied-navigation", "drone-delivery-navigation", "passive-drone-detection-radar"]
 EYEBROW = {
     "technology": "Technology library",
-    "gps-denied-navigation": "ATSMUS AIR · GNSS-denied PNT",
+    "gps-denied-navigation": "ATSMUS AIR · GPS-denied navigation",
     "drone-delivery-navigation": "ATSMUS AIR · Drone delivery",
-    "passive-drone-detection-radar": "PDDR · Counter-UAS",
+    "passive-drone-detection-radar": "PDDR · Drone detection",
 }
 # Pages referenced in the copy that are not published as library pages.
 EXTERNAL = {}
@@ -69,6 +86,8 @@ def block_html(b):
         return f'<p class="lib-lead">{fix_links(b["h"])}</p>'
     if t == "p":
         return f"<p>{fix_links(b['h'])}</p>"
+    if t == "fig":  # inline drawing, no extra download
+        return b["h"]
     if t == "h3":
         return f"<h2>{fix_links(b['h'])}</h2>"
     if t in ("ul", "ol"):
@@ -191,6 +210,8 @@ STYLE = """
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -244,7 +265,7 @@ def main():
             (f'<a href="{u}">{esc(n)}</a>' if i < len(crumbs(p)) - 1 else f'<span aria-current="page">{esc(n)}</span>')
             for i, (n, u) in enumerate(crumbs(p)))
         upd, upd_text = REVISED.get(p["id"], (UPDATED, UPDATED_TEXT))
-        byline = (f'Updated <time datetime="{UPDATED}">{UPDATED_TEXT}</time>' if p["id"] == "technology"
+        byline = (f'Updated <time datetime="{upd}">{upd_text}</time>' if p["id"] == "technology"
                   else f'Updated <time datetime="{upd}">{upd_text}</time>' if p.get("byline") is False
                   else f'By <b>{AUTHOR}, {AUTHOR_ROLE}</b> · Updated <time datetime="{upd}">{upd_text}</time>')
         nxt, rel = link_list(p.get("next")), link_list(p.get("related"))

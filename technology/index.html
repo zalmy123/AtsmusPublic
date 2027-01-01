@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Technology Library: GPS-Denied PNT &amp; Passive C-UAS | ATSMUS</title>
-  <meta name="description" content="How ATSMUS turns the cellular signals already on the air into UAS positioning that works without GPS, and zero-emission passive drone detection." />
-  <meta property="og:title" content="Technology Library: GPS-Denied PNT &amp; Passive C-UAS | ATSMUS" />
-  <meta property="og:description" content="How ATSMUS turns the cellular signals already on the air into UAS positioning that works without GPS, and zero-emission passive drone detection." />
+  <title>Drone Navigation and Detection Library | ATSMUS</title>
+  <meta name="description" content="Plain guides to flying drones without GPS, GPS jamming and spoofing, drone rules and drone detection, from the ATSMUS team." />
+  <meta property="og:title" content="Drone Navigation and Detection Library | ATSMUS" />
+  <meta property="og:description" content="Plain guides to flying drones without GPS, GPS jamming and spoofing, drone rules and drone detection, from the ATSMUS team." />
   <link rel="canonical" href="https://atsmus.com/technology/" />
   <meta property="og:url" content="https://atsmus.com/technology/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "CollectionPage",
         "@id": "https://atsmus.com/technology/",
         "url": "https://atsmus.com/technology/",
-        "name": "ATSMUS Technology Library",
-        "description": "How ATSMUS turns the cellular signals already on the air into UAS positioning that works without GPS, and zero-emission passive drone detection.",
+        "name": "ATSMUS technology library",
+        "description": "Plain guides to flying drones without GPS, GPS jamming and spoofing, drone rules and drone detection, from the ATSMUS team.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/technology/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18"
+        "dateModified": "2027-01-01"
       },
       {
         "@type": "BreadcrumbList",
@@ -273,6 +273,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -341,16 +343,16 @@
   <section class="lib-hero"><div class="lib-wrap py-10">
     <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><span aria-current="page">Technology</span></nav>
     <div class="lib-eb">Technology library</div>
-    <h1>ATSMUS Technology Library</h1>
-    <p class="lib-by">Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <h1>ATSMUS technology library</h1>
+    <p class="lib-by">Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">ATSMUS uses the public cellular broadcast signals already on the air to navigate without GPS and to detect drones without emitting. POSITION / DETECT / PROTECT.</p><p><strong>For UAS teams and OEMs operating in GNSS-denied airspace.</strong> ATSMUS AIR is a passive SDR that turns cellular signals into absolute position when GNSS is jammed, spoofed or denied. → <a href="/gps-denied-navigation/" class="lib-link">GPS-denied navigation for UAS</a> · <a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a> · <a href="/gps-denied-navigation/flight-test-results/" class="lib-link">Flight test results</a> · <a href="/gps-denied-navigation/non-cooperative-networks/" class="lib-link">Non-cooperative networks</a> · <a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">Contested PNT comparison</a></p><p><strong>For drone delivery operators.</strong> GPS-grade positioning when GPS can't be trusted: passive cellular positioning and GNSS integrity monitoring. → <a href="/drone-delivery-navigation/" class="lib-link">Assured navigation for drone delivery</a> · <a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing detection</a> · <a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a> · <a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">C2 modem vs cellular receiver</a> · <a href="/drone-delivery-navigation/hub-coverage-study/" class="lib-link">Free hub coverage study</a></p><p><strong>For airspace, base and airport defense.</strong> PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing. → <a href="/passive-drone-detection-radar/" class="lib-link">Passive Drone Detection Radar</a> · <a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">Fiber-optic drone detection</a> · <a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How passive radar works</a> · <a href="/passive-drone-detection-radar/airport-drone-detection/" class="lib-link">Airport drone detection</a></p><p><strong>For base counter-surveillance.</strong> <a href="/imsi-catcher-detection/" class="lib-link">SENTINEL</a>: perimeter detection of rogue cellular base stations. → <a href="/imsi-catcher-detection/" class="lib-link">SENTINEL</a></p><p><strong>Technology and resources.</strong> <a href="/technology/airt-ray-tracing/" class="lib-link">AIRT ray tracing and the 4D coverage database</a> · <a href="/glossary/" class="lib-link">Glossary</a></p>
+      <p class="lib-lead">Plain guides to two questions: how does a drone stay on course when GPS fails, and how do you notice a drone that should not be there?</p><h2>Flying without GPS</h2><ul><li><a href="/gps-denied-navigation/contested-pnt-comparison/" class="lib-link">GPS-denied drone navigation: every method compared</a>. Start here.</li><li><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How a drone finds its position without GPS</a>. The basics.</li><li><a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">GPS spoofing and jamming</a>. What they are and how to notice them.</li><li><a href="/gps-denied-navigation/non-cooperative-networks/" class="lib-link">Navigation on uncooperative networks</a>. Flying where no one has agreed to help.</li><li><a href="/gps-denied-navigation/flight-test-results/" class="lib-link">Flight tests</a>. What has been flown, and how to judge a flight test.</li><li><a href="/gps-denied-navigation/" class="lib-link">ATSMUS AIR</a>. Our navigation backup for drones.</li></ul><h2>Drone delivery</h2><ul><li><a href="/drone-delivery-navigation/" class="lib-link">Navigation for drone delivery</a>. Where GPS fails a delivery drone.</li><li><a href="/drone-delivery-navigation/part-108-sora-requirements/" class="lib-link">Part 108 and SORA</a>. What the rules ask about GPS.</li><li><a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">Modem or separate receiver?</a> Two ways to use cellular signals.</li><li><a href="/drone-delivery-navigation/hub-coverage-study/" class="lib-link">Free coverage study</a>. See coverage at flight height.</li></ul><h2>Drone detection and site security</h2><ul><li><a href="/passive-drone-detection-radar/how-passive-radar-works/" class="lib-link">How drone detection works</a>. Seven methods compared.</li><li><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">Fiber-optic drones</a>. Why radio detectors miss them.</li><li><a href="/passive-drone-detection-radar/airport-drone-detection/" class="lib-link">Airport drone detection</a>. Working close to runways.</li><li><a href="/passive-drone-detection-radar/" class="lib-link">ATSMUS PDDR</a>. Our drone detection product.</li><li><a href="/imsi-catcher-detection/" class="lib-link">ATSMUS SENTINEL</a>. Finding fake cell towers.</li></ul><h2>Reference</h2><ul><li><a href="/glossary/" class="lib-link">Glossary</a>. More than 50 terms in plain words.</li><li><a href="/technology/airt-ray-tracing/" class="lib-link">Coverage planning</a>. Why coverage in the air differs from the street.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Request access to ATSMUS evaluation hardware</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Request access to an ATSMUS evaluation unit</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

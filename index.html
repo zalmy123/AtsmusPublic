@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>ATSMUS AeroTech | Assured GPS-Denied Navigation & Cellular Airspace Defense</title>
-  <meta name="description" content="Cellular GPS-denied drone navigation that keeps navigating when GPS is jammed or spoofed, and zero-emission passive counter-UAS drone detection." />
-  <meta property="og:title" content="ATSMUS AeroTech | Assured GPS-Denied Navigation &amp; Cellular Airspace Defense" />
-  <meta property="og:description" content="Field-proven cellular airspace solutions for Defense, Homeland Security, and Autonomous Tactical UAS. GNSS-grade navigation that keeps navigating when GPS is jammed or spoofed, zero-emission passive drone radar, and rogue cell counter-surveillance." />
+  <title>ATSMUS | Drone Navigation When GPS Fails</title>
+  <meta name="description" content="ATSMUS keeps drones on course when GPS is jammed, spoofed or unavailable, using cellular signals. It also detects small drones around sensitive sites." />
+  <meta property="og:title" content="ATSMUS | Drone Navigation When GPS Fails" />
+  <meta property="og:description" content="ATSMUS keeps UAVs and autonomous vehicles on course when GPS is jammed, spoofed or unavailable, and helps protect the airspace around sensitive sites." />
   <link rel="canonical" href="https://atsmus.com/" />
   <meta property="og:url" content="https://atsmus.com/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -32,9 +32,11 @@
         "logo": "https://atsmus.com/favicon-192.png",
         "image": "https://atsmus.com/atsmus-share-logo.png",
         "email": "info@atsmus.com",
-        "sameAs": ["https://www.linkedin.com/company/atsmus"],
+        "sameAs": [
+          "https://www.linkedin.com/company/atsmus"
+        ],
         "slogan": "Where there's a signal, there's a way.",
-        "description": "ATSMUS AeroTech turns ambient cellular signals of opportunity into GPS-denied navigation, independent of GPS and every GNSS, for drones and autonomous vehicles, and into silent, zero-emission passive radar for counter-UAS drone detection.",
+        "description": "ATSMUS keeps UAVs and autonomous vehicles on course when GPS is jammed, spoofed or unavailable, using cellular signals, and helps protect the airspace around sensitive sites with quiet drone detection.",
         "identifier": {
           "@type": "PropertyValue",
           "propertyID": "CAGE Code",
@@ -45,20 +47,14 @@
           "GNSS-denied navigation",
           "Assured PNT",
           "Alternative PNT",
-          "Signals of opportunity navigation",
           "Cellular navigation",
           "Drone navigation",
-          "UAS autonomy",
           "Anti-jamming navigation",
           "GPS jamming and spoofing resilience",
           "Counter-UAS",
           "Drone detection",
           "Passive radar",
-          "Passive bistatic radar",
-          "Micro-Doppler drone classification",
           "IMSI-catcher detection",
-          "Electronic warfare",
-          "RF propagation modeling",
           "Drone delivery navigation",
           "GNSS integrity monitoring",
           "GPS spoofing detection",
@@ -66,25 +62,25 @@
           {
             "@type": "Thing",
             "name": "ATSMUS AIR",
-            "description": "Plug-and-play tactical positioning payload providing continuous, GNSS-grade navigation for autonomous air and ground vehicles using ambient cellular signals of opportunity when GNSS is jammed, spoofed, or denied. Compatible with MAVLink, ROS 2, PX4, ArduPilot and ATAK.",
+            "description": "Onboard navigation backup for drones when GPS is jammed, spoofed or unavailable. Receive-only: it transmits nothing. Works with leading autopilots.",
             "url": "https://atsmus.com/gps-denied-navigation/"
           },
           {
             "@type": "Thing",
             "name": "ATSMUS PDDR",
-            "description": "Passive bistatic radar sensor that detects, tracks and classifies drones from reflections of existing LTE/5G base-station signals, with zero RF emission.",
+            "description": "Detects small, low-flying drones, including ones that other detectors miss. It transmits nothing.",
             "url": "https://atsmus.com/passive-drone-detection-radar/"
           },
           {
             "@type": "Thing",
             "name": "ATSMUS SENTINEL",
-            "description": "Automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers / Stingrays) and electronic-warfare spoofing devices targeting military installations.",
+            "description": "Finds fake cell towers (IMSI-catchers) operating near a site, shows where they are and alerts the security team.",
             "url": "https://atsmus.com/imsi-catcher-detection/"
           },
           {
             "@type": "Thing",
             "name": "AIRT ENGINE",
-            "description": "AI-accelerated 3D electromagnetic propagation digital twin that models radio coverage across terrain and urban canyons from 0 to 500 m+ altitude to plan assured-signal UAV routes before launch.",
+            "description": "Shows where cellular coverage is strong or weak at flight height, so drone routes can be planned before take-off.",
             "url": "https://atsmus.com/technology/airt-ray-tracing/"
           }
         ],
@@ -421,13 +417,13 @@
         <!-- Animated Rotating Strategic Headline -->
         <div class="h-[48px] sm:h-[62px] lg:h-[70px] w-full flex items-center overflow-hidden mb-3 sm:mb-5">
           <h2 id="rotatingHeadline" class="font-display font-semibold text-2xl sm:text-4xl lg:text-[42px] xl:text-[48px] tracking-tight text-aero-cyan transition-all duration-400 transform translate-y-0 opacity-100 leading-tight py-0.5 drop-shadow-lg">
-            GNSS-Denied Autonomy.
+            GPS-Denied Navigation.
           </h2>
         </div>
 
         <!-- Strategic Positioning Sub-Headline -->
         <p class="text-sm sm:text-base lg:text-lg text-slate-300/95 font-light max-w-xl leading-relaxed mb-6 sm:mb-8 tracking-normal drop-shadow-sm">
-          Turning ambient cellular signals of opportunity into navigation independent of GPS and every GNSS, and silent airspace sensing for UAVs in contested environments.
+          Turning the cellular signals around you into drone navigation that works without GPS or any other satellite system. And quiet awareness of the airspace where you need it.
         </p>
 
         <!-- Single Primary CTA Action Button -->
@@ -455,51 +451,51 @@
   <section id="pillars" class="relative z-20 max-w-7xl mx-auto px-6 sm:px-10 pt-16 sm:pt-20 pb-20 sm:pb-24">
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
       
-      <!-- 01 / ZERO-EMISSION STEALTH -->
+      <!-- 01 -->
       <div class="heven-card p-6 sm:p-7 rounded-2xl tactical-bracket relative overflow-hidden group reveal-on-scroll">
         <div class="flex items-center justify-between mb-4">
-          <span class="text-aero-orange font-mono text-[11px] font-bold tracking-tactical uppercase">01 / ZERO EMISSION</span>
+          <span class="text-aero-orange font-mono text-[11px] font-bold tracking-tactical uppercase">01 / TRANSMITS NOTHING</span>
           <i data-lucide="radio" class="w-4 h-4 text-aero-orange/60 group-hover:text-aero-orange transition-colors"></i>
         </div>
-        <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">100% Passive Stealth</div>
+        <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">Receive-Only by Design</div>
         <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
-          Zero RF signature. Undetectable to adversarial radar-warning receivers and electronic surveillance.
+          The navigation unit transmits nothing, so it adds no radio emissions that could reveal the drone.
         </p>
       </div>
 
-      <!-- 02 / SIGNALS OF OPPORTUNITY -->
+      <!-- 02 -->
       <div class="heven-card p-6 sm:p-7 rounded-2xl tactical-bracket relative overflow-hidden group reveal-on-scroll" style="transition-delay: 20ms;">
         <div class="flex items-center justify-between mb-4">
           <span class="text-aero-cyan font-mono text-[11px] font-bold tracking-tactical uppercase">02 / NON-COOPERATIVE</span>
           <i data-lucide="compass" class="w-4 h-4 text-aero-cyan/60 group-hover:text-aero-cyan transition-colors"></i>
         </div>
-        <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">Signals of Opportunity</div>
+        <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">Works on Uncooperative Networks</div>
         <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
-          Operates with minimal degradation over uncooperative networks, achieving even higher performance when network data is available via cooperation or intelligence.
+          No support from the network owner is needed, and performance improves further when network data is available.
         </p>
       </div>
 
-      <!-- 03 / MOSA ALIGNED INTEGRATION -->
+      <!-- 03 -->
       <div class="heven-card p-6 sm:p-7 rounded-2xl tactical-bracket relative overflow-hidden group reveal-on-scroll" style="transition-delay: 40ms;">
         <div class="flex items-center justify-between mb-4">
-          <span class="text-aero-emerald font-mono text-[11px] font-bold tracking-tactical uppercase">03 / MOSA ALIGNED</span>
+          <span class="text-aero-emerald font-mono text-[11px] font-bold tracking-tactical uppercase">03 / OPEN DESIGN</span>
           <i data-lucide="cpu" class="w-4 h-4 text-aero-emerald/60 group-hover:text-aero-emerald transition-colors"></i>
         </div>
         <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">Universal Autopilot Bus</div>
         <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
-          Native MAVLink, ROS 2, PX4, ArduPilot &amp; ATAK — zero firmware rewrite.
+          Works with leading autopilots — zero firmware rewrite.
         </p>
       </div>
 
       <!-- 04 / SWaP-C OPTIMIZED -->
       <div class="heven-card p-6 sm:p-7 rounded-2xl tactical-bracket relative overflow-hidden group reveal-on-scroll" style="transition-delay: 60ms;">
         <div class="flex items-center justify-between mb-4">
-          <span class="text-blue-400 font-mono text-[11px] font-bold tracking-tactical uppercase">04 / LOW SWaP-C</span>
+          <span class="text-blue-400 font-mono text-[11px] font-bold tracking-tactical uppercase">04 / COMPACT</span>
           <i data-lucide="shield-check" class="w-4 h-4 text-blue-400/60 group-hover:text-blue-400 transition-colors"></i>
         </div>
-        <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">Tactical Fleet Scale</div>
+        <div class="font-display text-white font-medium text-lg sm:text-xl mb-2">Fleet Scale</div>
         <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
-          Engineered for Group 1–3 UAS and loitering munitions — minimal weight, full mission endurance.
+          Engineered for small and mid-size drones — minimal weight, full mission endurance.
         </p>
       </div>
 
@@ -519,11 +515,11 @@
             <span>Where We Operate</span>
           </div>
           <h2 class="font-display font-light text-3xl sm:text-5xl text-white tracking-tight">
-            Built for contested airspace
+            Built for places where GPS cannot be trusted
           </h2>
         </div>
         <p class="text-aero-muted text-sm sm:text-base font-light max-w-sm">
-          One signal architecture, four mission-ready effects.
+          One signal architecture, four ways to use it.
         </p>
       </div>
 
@@ -554,29 +550,29 @@
         <!-- 2. THE 4 MISSION BOXES -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 relative z-10 divide-y lg:divide-y-0 lg:divide-x divide-white/15">
 
-          <!-- CARD 1: DoD Tactical UAS -->
+          <!-- CARD 1 -->
           <div class="rounded-3xl lg:rounded-none overflow-hidden relative group min-h-[490px] flex flex-col justify-end bg-transparent hover:bg-aero-orange/[0.04] transition-all duration-500">
             <div class="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#04060A]/95 via-[#04060A]/70 to-transparent z-10 pointer-events-none"></div>
 
             <div class="relative z-20 p-6 xl:p-8 pt-0">
-              <span class="text-[10px] font-mono text-aero-orange uppercase tracking-wider">01 / DoD Tactical UAS</span>
-              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-orange transition-colors">Navigate through jamming</h3>
-              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">GNSS-grade autonomy that holds when GNSS signals are spoofed, jammed, or simply absent.</p>
+              <span class="text-[10px] font-mono text-aero-orange uppercase tracking-wider">01 / Drone operations</span>
+              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-orange transition-colors">Keep flying when GPS drops or is jammed</h3>
+              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Positioning that holds when GPS signals are spoofed, jammed, or simply absent.</p>
               <a href="#platform" onclick="explorePlatform(0)" class="text-xs font-mono uppercase tracking-wider text-white group-hover:text-aero-orange font-semibold inline-flex items-center space-x-2 transition-colors">
-                <span>Explore Atsmus Air</span>
+                <span>Explore ATSMUS AIR</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform"></i>
               </a>
             </div>
           </div>
 
-          <!-- CARD 2: DHS & Border Security -->
+          <!-- CARD 2 -->
           <div class="rounded-3xl lg:rounded-none overflow-hidden relative group min-h-[490px] flex flex-col justify-end bg-transparent hover:bg-aero-cyan/[0.04] transition-all duration-500">
             <div class="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#04060A]/95 via-[#04060A]/70 to-transparent z-10 pointer-events-none"></div>
 
             <div class="relative z-20 p-6 xl:p-8 pt-0">
-              <span class="text-[10px] font-mono text-aero-cyan uppercase tracking-wider">02 / DHS &amp; Border Security</span>
-              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-cyan transition-colors">See what emits nothing</h3>
-              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Passive radar tracks low-altitude drones off ambient signal — zero transmission, zero exposure.</p>
+              <span class="text-[10px] font-mono text-aero-cyan uppercase tracking-wider">02 / Border and public safety</span>
+              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-cyan transition-colors">See drones others miss</h3>
+              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Quiet detection of small, low-flying drones, including ones that other detectors miss.</p>
               <a href="#platform" onclick="explorePlatform(1)" class="text-xs font-mono uppercase tracking-wider text-white group-hover:text-aero-cyan font-semibold inline-flex items-center space-x-2 transition-colors">
                 <span>Explore PDDR</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform"></i>
@@ -589,9 +585,9 @@
             <div class="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#04060A]/95 via-[#04060A]/70 to-transparent z-10 pointer-events-none"></div>
 
             <div class="relative z-20 p-6 xl:p-8 pt-0">
-              <span class="text-[10px] font-mono text-aero-emerald uppercase tracking-wider">03 / Bases &amp; Infrastructure</span>
-              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-emerald transition-colors">Protect the perimeter</h3>
-              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Continuous low-altitude coverage around airfields and critical infrastructure — no spectrum license required.</p>
+              <span class="text-[10px] font-mono text-aero-emerald uppercase tracking-wider">03 / Critical infrastructure</span>
+              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-emerald transition-colors">Protect airfields and critical infrastructure</h3>
+              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Continuous low-altitude coverage — no spectrum license required.</p>
               <a href="#platform" onclick="explorePlatform(2)" class="text-xs font-mono uppercase tracking-wider text-white group-hover:text-aero-emerald font-semibold inline-flex items-center space-x-2 transition-colors">
                 <span>Explore Sentinel</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform"></i>
@@ -608,7 +604,7 @@
               <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-blue-400 transition-colors">Complements vision based navigation</h3>
               <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Maintains reliable drift-free positioning when optical and visual sensors fail in fog, smoke, dust, darkness, or adverse weather.</p>
               <a href="#platform" onclick="explorePlatform(0)" class="text-xs font-mono uppercase tracking-wider text-white group-hover:text-blue-400 font-semibold inline-flex items-center space-x-2 transition-colors">
-                <span>Explore Atsmus Air</span>
+                <span>Explore ATSMUS AIR</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform"></i>
               </a>
             </div>
@@ -629,9 +625,8 @@
       <!-- Section Header -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 reveal-on-scroll">
         <div>
-          <div class="text-xs font-mono text-aero-cyan uppercase tracking-widest mb-3 font-semibold">Deployment Ready</div>
           <h2 class="font-display font-light text-3xl sm:text-5xl text-white tracking-tight">
-            Software-Defined Airspace Platforms
+            Airspace Platforms
           </h2>
         </div>
 
@@ -651,25 +646,25 @@
         
         <button onclick="setPlatform(0)" id="tabBtn0" class="relative overflow-hidden p-4 rounded-2xl bg-white/[0.03] border border-white/15 text-left transition-all group cursor-pointer">
           <div class="tab-progress bg-aero-orange" id="progress0"></div>
-          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">01 / GNSS-DENIED PNT</div>
+          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">01 / NAVIGATION</div>
           <div class="font-display text-sm sm:text-base font-semibold text-white group-hover:text-aero-orange transition-colors">ATSMUS AIR™</div>
         </button>
 
         <button onclick="setPlatform(1)" id="tabBtn1" class="relative overflow-hidden p-4 rounded-2xl bg-white/[0.02] border border-white/10 text-left transition-all group cursor-pointer">
           <div class="tab-progress bg-aero-cyan" id="progress1"></div>
-          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">02 / COVERT C-UAS</div>
+          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">02 / DRONE DETECTION</div>
           <div class="font-display text-sm sm:text-base font-semibold text-white group-hover:text-aero-cyan transition-colors">ATSMUS PDDR™</div>
         </button>
 
         <button onclick="setPlatform(2)" id="tabBtn2" class="relative overflow-hidden p-4 rounded-2xl bg-white/[0.02] border border-white/10 text-left transition-all group cursor-pointer">
           <div class="tab-progress bg-aero-emerald" id="progress2"></div>
-          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">03 / COUNTER-INTEL</div>
+          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">03 / SITE SECURITY</div>
           <div class="font-display text-sm sm:text-base font-semibold text-white group-hover:text-aero-emerald transition-colors">SENTINEL™</div>
         </button>
 
         <button onclick="setPlatform(3)" id="tabBtn3" class="relative overflow-hidden p-4 rounded-2xl bg-white/[0.02] border border-white/10 text-left transition-all group cursor-pointer">
           <div class="tab-progress bg-blue-400" id="progress3"></div>
-          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">04 / 3D SPECTRUM TWIN</div>
+          <div class="text-[10px] font-mono text-aero-muted uppercase mb-1">04 / COVERAGE PLANNING</div>
           <div class="font-display text-sm sm:text-base font-semibold text-white group-hover:text-blue-400 transition-colors">AIRT™ ENGINE</div>
         </button>
 
@@ -686,27 +681,27 @@
         <!-- Left Platform Information -->
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono font-semibold uppercase tracking-wider" id="platformBadge">
-            DEFENSE ARCHITECTURE • MOSA COMPLIANT
+            OPEN, MODULAR DESIGN
           </div>
           
           <div data-platform-panel="0" class="space-y-6">
             <h3 class="font-display text-4xl sm:text-5xl text-white font-light">ATSMUS AIR™</h3>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Plug-and-play tactical positioning payload providing continuous, GNSS-grade navigation for autonomous air and ground vehicles using ambient cellular signals of opportunity (SoP) when GNSS is jammed, spoofed, or denied. Fully compatible with MAVLink, ROS 2, and ATAK ecosystems.</p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Onboard navigation backup for drones when GPS is jammed, spoofed or unavailable.</p>
           </div>
 
           <div data-platform-panel="1" class="space-y-6" hidden>
             <h3 class="font-display text-4xl sm:text-5xl text-white font-light">ATSMUS PDDR™</h3>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">100% passive bistatic radar sensor that detects, tracks, and classifies incoming rogue drones by monitoring environmental reflections from existing LTE/5G base stations. Emits zero RF energy, making it immune to anti-radiation missiles.</p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Detects small, low-flying drones, including ones that other detectors miss. It transmits nothing.</p>
           </div>
 
           <div data-platform-panel="2" class="space-y-6" hidden>
             <h3 class="font-display text-4xl sm:text-5xl text-white font-light">ATSMUS SENTINEL™</h3>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers / Stingrays) and electronic warfare spoofing devices targeting military installations and tactical command links.</p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Finds fake cell towers operating near a site, shows where they are and alerts your security team.</p>
           </div>
 
           <div data-platform-panel="3" class="space-y-6" hidden>
             <h3 class="font-display text-4xl sm:text-5xl text-white font-light">AIRT™ ENGINE</h3>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">AI-accelerated 3D electromagnetic propagation digital twin modeling true radio coverage across rugged terrain and high-rise urban canyons from 0 to 500m+ altitudes to plan assured-signal UAV ingress paths before launch.</p>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-lg">Shows where cellular coverage is strong or weak at flight height, so routes can be planned before take-off.</p>
           </div>
 
           <!-- Spec Badges -->
@@ -719,7 +714,7 @@
               <span>Request TDP</span>
               <i data-lucide="lock" class="w-3.5 h-3.5"></i>
             </a>
-            <span class="text-xs font-mono text-aero-muted">Native MAVLink, ROS 2 &amp; ATAK Link</span>
+            <span class="text-xs font-mono text-aero-muted">Works with leading autopilots</span>
           </div>
         </div>
 
@@ -730,12 +725,12 @@
           <!-- Live Telemetry Pill -->
           <div class="absolute top-4 right-4 px-3.5 py-1 rounded-full bg-aero-surface/90 border border-white/10 text-[10px] font-mono flex items-center space-x-2" id="canvasStatus">
             <span class="w-2 h-2 rounded-full bg-aero-emerald animate-pulse"></span>
-            <span class="text-white font-medium">REAL-TIME TACTICAL SIMULATION</span>
+            <span class="text-white font-medium">FLIGHT SIMULATION</span>
           </div>
 
           <!-- Bottom Legend -->
           <div class="absolute bottom-3 left-4 text-[10px] font-mono text-aero-muted" id="canvasLegend">
-            AIRBORNE CELLULAR NAVIGATION FEED
+            LIVE NAVIGATION VIEW
           </div>
         </div>
 
@@ -757,29 +752,8 @@
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
-        <!-- CARD 1 -->
-        <div class="heven-card p-7 rounded-2xl reveal-on-scroll">
-          <div class="text-[10px] font-mono text-aero-emerald uppercase tracking-wider mb-3 font-semibold">Rotary Flight Outage Test</div>
-          <div class="font-display text-2xl text-white font-medium mb-1">GNSS Grade</div>
-          <p class="text-slate-400 text-xs font-light">One-hour rotary flight, positioning computed independently without GNSS.</p>
-        </div>
-
-        <!-- CARD 2 -->
-        <div class="heven-card p-7 rounded-2xl reveal-on-scroll" style="transition-delay: 30ms;">
-          <div class="text-[10px] font-mono text-aero-cyan uppercase tracking-wider mb-3 font-semibold">High-Altitude Alpine Corridor</div>
-          <div class="font-display text-2xl text-white font-medium mb-1">400km @ 4,000m</div>
-          <p class="text-slate-400 text-xs font-light">Continuous waypoint nav across rugged alpine terrain.</p>
-        </div>
-
-        <!-- CARD 3 -->
-        <div class="heven-card p-7 rounded-2xl reveal-on-scroll" style="transition-delay: 60ms;">
-          <div class="text-[10px] font-mono text-aero-orange uppercase tracking-wider mb-3 font-semibold">Anchorless Navigation</div>
-          <div class="font-display text-2xl text-white font-medium mb-1">Infrastructure-Agnostic</div>
-          <p class="text-slate-400 text-xs font-light">The system provides an anchorless navigation solution that operates independently of known cell positions/network topology.</p>
-        </div>
-
+      <div class="heven-card p-7 rounded-2xl max-w-2xl mx-auto text-center reveal-on-scroll">
+        <p class="font-display text-xl sm:text-2xl text-white font-medium">Flight-tested on helicopter and long-range routes.</p>
       </div>
 
     </div>
@@ -796,14 +770,14 @@
         <div>
           <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/[0.03] border border-white/10 text-aero-cyan font-mono text-[11px] uppercase tracking-wider mb-3">
             <span class="w-1.5 h-1.5 rounded-full bg-aero-cyan"></span>
-            <span>Proven Defense Pedigree</span>
+            <span>Our team</span>
           </div>
           <h2 class="font-display font-light text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight">
-            Decades of Specialized<br><span class="whitespace-nowrap">Signals IP</span>
+            Decades of experience
           </h2>
         </div>
         <p class="text-slate-400 text-xs sm:text-sm font-light max-w-md leading-relaxed">
-          Pioneers of global cellular positioning architectures, with knowledge of Pentagon weapon systems requirements.
+          Pioneers in global cellular positioning, with experience in demanding, mission-critical applications.
         </p>
       </div>
 
@@ -828,13 +802,13 @@
               </div>
             </div>
             <p class="text-slate-400 text-xs leading-relaxed font-light mb-4">
-              Seasoned tech founder with a proven track record scaling deep-tech ventures (co-founder, NoFraud). Leads corporate vision, commercial strategy, and enterprise defense integration.
+              Seasoned tech founder with a proven track record scaling deep-tech ventures (co-founder, NoFraud). Leads corporate vision, commercial strategy, and enterprise partnerships.
             </p>
           </div>
           <div class="pt-3 border-t border-white/[0.08]">
             <span class="inline-flex items-center space-x-1.5 text-[10px] font-mono text-slate-300 bg-white/[0.04] px-2.5 py-1 rounded-md border border-white/10">
               <i data-lucide="shield" class="w-3 h-3 text-aero-cyan"></i>
-              <span>Venture Scaling &amp; Defense</span>
+              <span>Company Building</span>
             </span>
           </div>
         </div>
@@ -857,7 +831,7 @@
               </div>
             </div>
             <p class="text-slate-400 text-xs leading-relaxed font-light mb-4">
-              35+ years in cellular positioning architectures deployed by global homeland security agencies. Holds dual PhDs, 8 U.S. patents, and 20+ peer-reviewed technical publications.
+              35+ years in cellular positioning systems deployed worldwide. Holds dual PhDs, 8 U.S. patents, and 20+ peer-reviewed technical publications.
             </p>
           </div>
           <div class="pt-3 border-t border-white/[0.08]">
@@ -887,7 +861,7 @@
               </div>
             </div>
             <p class="text-slate-400 text-xs leading-relaxed font-light mb-4">
-              25+ years in high-performance computing. Led R&amp;D for Hexagon's cellular positioning systems; architected the high-speed ray-tracing engines that power Atsmus UAV PNT.
+              25+ years in high-performance computing and large-scale positioning systems.
             </p>
           </div>
           <div class="pt-3 border-t border-white/[0.08]">
@@ -1143,24 +1117,16 @@
         <div>
           <div class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-aero-cyan/10 border border-aero-cyan/30 text-aero-cyan font-mono text-xs font-bold uppercase tracking-wider mb-3">
             <span class="w-2 h-2 rounded-full bg-aero-cyan animate-ping"></span>
-            <span>Defense Verification Gateway</span>
+            <span>Get in touch</span>
           </div>
           <h2 class="font-display font-light text-3xl sm:text-5xl text-white tracking-tight">
             Request Access
           </h2>
           <p class="text-aero-muted text-sm sm:text-base font-light mt-3 max-w-xl">
-            Evaluation hardware and Technical Data Packages are furnished under NDA to verified defense agencies, primes, and airframe manufacturers.
+            Evaluation units and technical material are provided under NDA to qualified organizations.
           </p>
         </div>
-        <div class="flex flex-wrap items-center gap-3 lg:flex-nowrap lg:shrink-0 lg:justify-end">
-          <div class="flex items-center space-x-3 text-xs font-mono text-slate-300 bg-white/[0.03] border border-white/10 px-5 py-3 rounded-2xl">
-            <i data-lucide="shield-check" class="w-4 h-4 text-aero-emerald shrink-0"></i>
-            <span>Designed to Meet NDAA and Blue UAS requirements</span>
-          </div>
-          <div class="flex items-center text-xs font-mono text-slate-300 bg-white/[0.03] border border-white/10 px-5 py-3 rounded-2xl">
-            <span>CAGE Code: 25JJ8</span>
-          </div>
-        </div>
+        <p class="text-[11px] font-mono text-slate-500">CAGE Code: 25JJ8 &bull; Designed to meet NDAA and Blue UAS requirements</p>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
@@ -1180,7 +1146,7 @@
                 <div class="w-9 h-9 rounded-xl bg-aero-cyan/15 border border-aero-cyan/30 flex items-center justify-center shrink-0">
                   <i data-lucide="layers" class="w-4 h-4 text-aero-cyan"></i>
                 </div>
-                <p class="text-xs text-slate-300 font-light leading-relaxed pt-2">Plug-and-play GNSS-equivalent feed — Pixhawk, Cube, PX4, ArduPilot.</p>
+                <p class="text-xs text-slate-300 font-light leading-relaxed pt-2">Works with leading autopilots.</p>
               </div>
               <div class="flex items-start space-x-4">
                 <div class="w-9 h-9 rounded-xl bg-aero-emerald/15 border border-aero-emerald/30 flex items-center justify-center shrink-0">
@@ -1190,19 +1156,8 @@
               </div>
             </div>
           </div>
-          <div class="pt-6 mt-6 border-t border-white/10 grid grid-cols-3 gap-4 text-center">
-            <div>
-              <div class="text-[10px] font-mono text-aero-muted uppercase">Setup</div>
-              <div class="font-display font-bold text-base text-white mt-1">&lt; 30 min</div>
-            </div>
-            <div>
-              <div class="text-[10px] font-mono text-aero-muted uppercase">Signal</div>
-              <div class="font-display font-bold text-base text-aero-cyan mt-1">Multi-Band</div>
-            </div>
-            <div>
-              <div class="text-[10px] font-mono text-aero-muted uppercase">SWaP</div>
-              <div class="font-display font-bold text-base text-aero-emerald mt-1">Negligible</div>
-            </div>
+          <div class="pt-6 mt-6 border-t border-white/10">
+            <div class="font-display text-base text-white">Compact onboard unit.</div>
           </div>
         </div>
 
@@ -1217,18 +1172,18 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
                 <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Full Name &amp; Title</label>
-                <input type="text" name="Full Name / Title" required placeholder="Col. J. Doe / Systems Director" class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors" />
+                <input type="text" name="Full Name / Title" required placeholder="Dr. Jane Doe / Head of Engineering" class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors" />
               </div>
               <div>
-                <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Agency / Prime / OEM</label>
-                <input type="text" name="Agency / Prime / OEM" required placeholder="DoD, DHS, Defense Prime, Airframe OEM" class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors" />
+                <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Organization</label>
+                <input type="text" name="Organization" required placeholder="Company, agency or research institute" class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors" />
               </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
                 <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Government / Enterprise Email</label>
-                <input type="email" name="email" required placeholder="name@organization.mil" class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors" />
+                <input type="email" name="email" required placeholder="name@organization.com" class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors" />
               </div>
               <div>
                 <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Requesting</label>
@@ -1242,13 +1197,13 @@
             </div>
 
             <div>
-              <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Target Platform &amp; Mission</label>
-              <textarea name="Target Platform &amp; Mission" rows="2" placeholder="Target airframe, autopilot interface, or flight demonstration timeline..." class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors"></textarea>
+              <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Platform &amp; Application</label>
+              <textarea name="Platform &amp; Application" rows="2" placeholder="Drone type, autopilot, or timeline for a demonstration..." class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors"></textarea>
             </div>
 
             <div class="flex items-center space-x-3 text-xs font-mono text-slate-400">
               <input type="checkbox" name="Compliance confirmation" value="Confirmed" required id="complianceCheck" class="rounded bg-aero-void border-white/20 text-aero-orange focus:ring-0 cursor-pointer" />
-              <label for="complianceCheck" class="cursor-pointer">I confirm this request is submitted on behalf of a verified defense, government, or industrial entity.</label>
+              <label for="complianceCheck" class="cursor-pointer">I confirm this request is submitted on behalf of a government or commercial organization.</label>
             </div>
 
             <button type="submit" class="w-full py-4 rounded-full bg-aero-orange text-white font-bold text-xs sm:text-sm font-mono uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center space-x-2 cursor-pointer">
@@ -1443,10 +1398,10 @@
     // 1. HERO ROTATING HEADLINES
     // -------------------------------------------------------------
     const rotatingStates = [
-      { text: "GNSS-Denied Autonomy.", color: "#00E5FF" },
-      { text: "Zero-Emission Air Defense.", color: "#10B981" },
-      { text: "Tactical Navigation Beyond GNSS.", color: "#FF5511" },
-      { text: "Total Airspace Dominance.", color: "#00E5FF" }
+      { text: "GPS-Denied Navigation.", color: "#00E5FF" },
+      { text: "Quiet Drone Detection.", color: "#10B981" },
+      { text: "Navigation Beyond GPS.", color: "#FF5511" },
+      { text: "On Course Without Satellites.", color: "#00E5FF" }
     ];
 
     let currentRotation = 0;
@@ -2218,54 +2173,54 @@
     const platforms = [
       {
         id: "air",
-        badge: "DEFENSE ARCHITECTURE • MOSA COMPLIANT",
+        badge: "OPEN, MODULAR DESIGN",
         badgeColor: "text-aero-orange",
         stats: [
-          { label: "RF EMISSION", val: "0.00 W (Silent)", color: "text-white" },
-          { label: "ACCURACY FIX", val: "Tactical GNSS-Grade", color: "text-aero-emerald" },
-          { label: "INTEGRATION", val: "Universal Bus", color: "text-aero-cyan" }
+          { label: "TRANSMITS", val: "Nothing", color: "text-white" },
+          { label: "POSITION", val: "On the Map", color: "text-aero-emerald" },
+          { label: "FITS AS", val: "Onboard Add-On", color: "text-aero-cyan" }
         ],
-        status: "ASSURED PNT FIX • ZERO SATELLITE DEPENDENCE",
-        legend: "TACTICAL CELLULAR PNT (GNSS-DENIED THEATER)",
+        status: "FLIGHT SIMULATION",
+        legend: "LIVE NAVIGATION VIEW",
         accent: "#FF5511"
       },
       {
         id: "pddr",
-        badge: "COVERT AIR DEFENSE • ZERO SPECTRUM PERMITS",
+        badge: "DRONE DETECTION",
         badgeColor: "text-aero-cyan",
         stats: [
-          { label: "RADAR TYPE", val: "Passive Bistatic", color: "text-white" },
-          { label: "RF SIGNATURE", val: "Undetectable", color: "text-aero-orange" },
-          { label: "TARGET ID", val: "Micro-Doppler", color: "text-aero-emerald" }
+          { label: "FINDS", val: "Small Drones", color: "text-white" },
+          { label: "TRANSMITS", val: "Nothing", color: "text-aero-orange" },
+          { label: "WATCHES", val: "Low Sky", color: "text-aero-emerald" }
         ],
-        status: "PASSIVE C-UAS TRACKING: 0.00W EMISSION",
-        legend: "BISTATIC ECHO + ROTOR BLADE HARMONICS",
+        status: "DETECTION SIMULATION",
+        legend: "LOW-ALTITUDE VIEW",
         accent: "#00E5FF"
       },
       {
         id: "sentinel",
-        badge: "PERIMETER EW SHIELD • BASE COUNTER-SURVEILLANCE",
+        badge: "SITE SECURITY",
         badgeColor: "text-aero-emerald",
         stats: [
-          { label: "INTERCEPT", val: "Hostile IMSI Cells", color: "text-white" },
-          { label: "PERIMETER", val: "Multi-km Shield", color: "text-aero-emerald" },
-          { label: "RESPONSE", val: "Auto Geolocation", color: "text-blue-400" }
+          { label: "FINDS", val: "Fake Cell Towers", color: "text-white" },
+          { label: "WATCHES", val: "Site Perimeter", color: "text-aero-emerald" },
+          { label: "RESPONSE", val: "Alerts Your Team", color: "text-blue-400" }
         ],
-        status: "ROGUE TRANSMITTER INTERCEPTOR: SCANNING",
-        legend: "MULTI-BEARING GEOLOCATION & ISOLATION",
+        status: "SITE SIMULATION",
+        legend: "PERIMETER VIEW",
         accent: "#10B981"
       },
       {
         id: "airt",
-        badge: "MISSION PLANNING • 0 TO 500m+ AGL",
+        badge: "COVERAGE PLANNING",
         badgeColor: "text-blue-400",
         stats: [
-          { label: "ALTITUDE", val: "0 to 500m+ AGL", color: "text-white" },
-          { label: "TERRAIN", val: "3D DTM & Polygons", color: "text-aero-cyan" },
-          { label: "INGRESS SPEED", val: "AI-Accelerated", color: "text-aero-emerald" }
+          { label: "SHOWS", val: "3D Map", color: "text-white" },
+          { label: "COVERS", val: "Terrain & Cities", color: "text-aero-cyan" },
+          { label: "WHEN", val: "Before Flight", color: "text-aero-emerald" }
         ],
-        status: "3D TERRAIN SPECTRUM TWIN: READY",
-        legend: "AI VOLUMETRIC RAY PROPAGATION MODEL",
+        status: "PLANNING SIMULATION",
+        legend: "3D COVERAGE VIEW",
         accent: "#38bdf8"
       }
     ];
@@ -2408,11 +2363,11 @@
           for (let y = 0; y < h; y += 32) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
 
           const cellMasts = [
-            { x: w * 0.16, y: h * 0.26, name: "SOOP_NODE_01" },
-            { x: w * 0.48, y: h * 0.16, name: "SOOP_NODE_02" },
-            { x: w * 0.82, y: h * 0.34, name: "SOOP_NODE_03" },
-            { x: w * 0.30, y: h * 0.82, name: "SOOP_NODE_04" },
-            { x: w * 0.74, y: h * 0.76, name: "SOOP_NODE_05" }
+            { x: w * 0.16, y: h * 0.26, name: "TOWER_01" },
+            { x: w * 0.48, y: h * 0.16, name: "TOWER_02" },
+            { x: w * 0.82, y: h * 0.34, name: "TOWER_03" },
+            { x: w * 0.30, y: h * 0.82, name: "TOWER_04" },
+            { x: w * 0.74, y: h * 0.76, name: "TOWER_05" }
           ];
 
           cellMasts.forEach((mast, i) => {
@@ -2461,13 +2416,13 @@
 
           ctx.fillStyle = '#FFFFFF';
           ctx.font = '9px "JetBrains Mono"';
-          ctx.fillText("GNSS-GRADE FIX: SECURE", 18, -4);
+          ctx.fillText("POSITION: OK", 18, -4);
           ctx.fillStyle = '#10B981';
-          ctx.fillText("SYNTHETIC NMEA INJECTED", 18, 8);
+          ctx.fillText("GPS: UNAVAILABLE", 18, 8);
           ctx.restore();
         }
 
-        // SLIDE 2: ATSMUS PDDR™ PASSIVE BISTATIC RADAR
+        // SLIDE 2: ATSMUS PDDR
         else if (currentIndex === 1) {
           const cx = w * 0.44;
           const cy = h * 0.5;
@@ -2486,14 +2441,14 @@
           ctx.beginPath(); ctx.arc(cx, cy, 5, 0, Math.PI * 2); ctx.fill();
           ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
           ctx.font = '8px "JetBrains Mono"';
-          ctx.fillText("PDDR SENSOR (0.00W)", cx - 36, cy + 16);
+          ctx.fillText("PDDR SENSOR", cx - 36, cy + 16);
 
           const illX = cx - maxR * 0.75;
           const illY = cy - maxR * 0.65;
           ctx.fillStyle = '#64748b';
           ctx.beginPath(); ctx.arc(illX, illY, 4, 0, Math.PI * 2); ctx.fill();
           ctx.fillStyle = 'rgba(0, 229, 255, 0.5)';
-          ctx.fillText("TERRESTRIAL CELL MAST", illX - 22, illY - 8);
+          ctx.fillText("", illX - 22, illY - 8);
 
           const sweepAngle = animTime * 1.8;
           const sweepX = cx + Math.cos(sweepAngle) * maxR;
@@ -2520,7 +2475,7 @@
             ctx.strokeRect(tx - 10, ty - 10, 20, 20);
             ctx.fillStyle = '#FFFFFF';
             ctx.font = '9px "JetBrains Mono"';
-            ctx.fillText("INTRUDER ROTARY TRACKED", tx + 14, ty - 2);
+            ctx.fillText("DRONE TRACKED", tx + 14, ty - 2);
           }
 
           const specX = w * 0.74;
@@ -2534,7 +2489,7 @@
 
           ctx.fillStyle = '#00E5FF';
           ctx.font = '8px "JetBrains Mono"';
-          ctx.fillText("ROTOR HARMONICS (CLASSIFIED)", specX + 6, specY + 14);
+          ctx.fillText("DRONE IDENTIFIED", specX + 6, specY + 14);
 
           ctx.strokeStyle = '#00E5FF';
           ctx.lineWidth = 1.2;
@@ -2556,7 +2511,7 @@
           ctx.fillRect(w * 0.2, h * 0.25, w * 0.45, h * 0.5);
           ctx.fillStyle = 'rgba(16, 185, 129, 0.7)';
           ctx.font = '9px "JetBrains Mono"';
-          ctx.fillText("SECURE PERIMETER / AIRBASE ZONE", w * 0.22, h * 0.29);
+          ctx.fillText("SITE PERIMETER", w * 0.22, h * 0.29);
 
           const sensors = [
             { x: w * 0.18, y: h * 0.24 },
@@ -2593,13 +2548,13 @@
 
           ctx.fillStyle = '#EF4444';
           ctx.font = '10px "JetBrains Mono"';
-          ctx.fillText("ROGUE BASE STATION IDENTIFIED", rogueX - 90, rogueY - 18);
+          ctx.fillText("FAKE CELL TOWER FOUND", rogueX - 90, rogueY - 18);
           ctx.fillStyle = '#FFFFFF';
           ctx.font = '9px "JetBrains Mono"';
-          ctx.fillText("IMSI-CATCHER GEOLOCATED", rogueX - 85, rogueY + 24);
+          ctx.fillText("LOCATION MARKED", rogueX - 85, rogueY + 24);
         }
 
-        // SLIDE 4: AIRT™ 3D SPECTRUM DIGITAL TWIN
+        // SLIDE 4: AIRT
         else if (currentIndex === 3) {
           ctx.strokeStyle = 'rgba(56, 189, 248, 0.2)';
           ctx.lineWidth = 1;
@@ -2656,10 +2611,10 @@
 
           ctx.fillStyle = '#38bdf8';
           ctx.font = '10px "JetBrains Mono"';
-          ctx.fillText("AIRT 3D RF PROPAGATION TWIN (0–500m AGL)", w * 0.12, h * 0.88);
+          ctx.fillText("3D COVERAGE MAP", w * 0.12, h * 0.88);
           ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
           ctx.font = '9px "JetBrains Mono"';
-          ctx.fillText("ASSURED UAV INGRESS CORRIDORS IDENTIFIED", w * 0.12, h * 0.94);
+          ctx.fillText("ROUTES WITH COVERAGE FOUND", w * 0.12, h * 0.94);
         }
 
         animTime += 0.03;

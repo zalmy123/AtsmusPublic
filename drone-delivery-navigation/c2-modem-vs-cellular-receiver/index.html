@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>C2 Modem vs Dedicated Cellular Receiver for Drones | ATSMUS</title>
-  <meta name="description" content="Why not use the onboard C2 cellular modem for positioning? Carriers, SIM, emissions, timing, measurement rate, GNSS monitoring and failure coupling compared." />
-  <meta property="og:title" content="C2 Modem vs Dedicated Cellular Receiver for Drones | ATSMUS" />
-  <meta property="og:description" content="Why not use the onboard C2 cellular modem for positioning? Carriers, SIM, emissions, timing, measurement rate, GNSS monitoring and failure coupling compared." />
+  <title>Cellular Modem or Separate Receiver for Drones? | ATSMUS</title>
+  <meta name="description" content="Many drones already carry a cellular modem. Can it also give position when GPS fails? The difference between a modem and a receive-only unit." />
+  <meta property="og:title" content="Cellular Modem or Separate Receiver for Drones? | ATSMUS" />
+  <meta property="og:description" content="Many drones already carry a cellular modem. Can it also give position when GPS fails? The difference between a modem and a receive-only unit." />
   <link rel="canonical" href="https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" />
   <meta property="og:url" content="https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/",
         "url": "https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/",
-        "headline": "Why not just use the onboard C2 modem?",
-        "description": "Why not use the onboard C2 cellular modem for positioning? Carriers, SIM, emissions, timing, measurement rate, GNSS monitoring and failure coupling compared.",
+        "headline": "Why not just use the modem already on the drone?",
+        "description": "Many drones already carry a cellular modem. Can it also give position when GPS fails? The difference between a modem and a receive-only unit.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -76,7 +76,7 @@
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "C2 modem vs cellular receiver",
+            "name": "Modem or receiver",
             "item": "https://atsmus.com/drone-delivery-navigation/c2-modem-vs-cellular-receiver/"
           }
         ]
@@ -293,6 +293,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -359,18 +361,18 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/drone-delivery-navigation/">Drone delivery</a><span aria-hidden="true">›</span><span aria-current="page">C2 modem vs cellular receiver</span></nav>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/drone-delivery-navigation/">Drone delivery</a><span aria-hidden="true">›</span><span aria-current="page">Modem or receiver</span></nav>
     <div class="lib-eb">ATSMUS AIR · Drone delivery</div>
-    <h1>Why not just use the onboard C2 modem?</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <h1>Why not just use the modem already on the drone?</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">The onboard C2 modem is attached to one carrier, needs a SIM, transmits, reports coarse Timing Advance at 1–2 Hz and fails with the C2 link. The ATSMUS AIR receiver hears all carriers at once, is receive-only, measures raw direct-path timing at about 100 Hz and stays independent of the C2 link.</p><div class="lib-table"><table><thead><tr><th scope="col"></th><th scope="col">Onboard C2 cellular modem</th><th scope="col">ATSMUS AIR receiver</th></tr></thead><tbody><tr><th scope="row">Carriers</th><td>The one it's attached to</td><td>All carriers at once</td></tr><tr><th scope="row">SIM / data plan</th><td>Required</td><td>None</td></tr><tr><th scope="row">RF emissions</th><td>Transmits</td><td>Receive-only, zero emissions</td></tr><tr><th scope="row">Timing measurement</th><td>Coarse (Timing Advance)</td><td>Raw CIR, direct-path timing</td></tr><tr><th scope="row">Measurement rate</th><td>1–2 Hz</td><td>~100 Hz</td></tr><tr><th scope="row">GNSS band monitoring</th><td>No</td><td>L1/L5 RF monitoring</td></tr><tr><th scope="row">Failure coupling</th><td>Fails with the C2 link</td><td>Independent of the C2 link</td></tr></tbody></table></div><p>Modem-based cellular positioning is starting to appear, which shows the need is real. ATSMUS is the independent, higher-precision layer.</p>
+      <p class="lib-lead">Many drones carry a cellular modem for video and commands. It is fair to ask whether it could also give position when GPS fails. It can help, but it does a different job, and it puts two critical functions into one part.</p><h2>Two parts, two jobs</h2><div class="lib-table"><table><thead><tr><th scope="col"></th><th scope="col">Cellular modem</th><th scope="col">ATSMUS AIR</th></tr></thead><tbody><tr><th scope="row">Main job</th><td>Carries video, commands and data</td><td>Gives position</td></tr><tr><th scope="row">SIM card and data plan</th><td>Needed</td><td>Not needed</td></tr><tr><th scope="row">Transmits</th><td>Yes</td><td>No, receive-only</td></tr><tr><th scope="row">Has to join a network</th><td>Yes</td><td>No</td></tr><tr><th scope="row">If the control link fails</th><td>Position from the modem is lost too</td><td>Keeps working on its own</td></tr><tr><th scope="row">Works when GPS is gone</th><td>Usually only a rough location</td><td>That is what it is for</td></tr></tbody></table></div><h2>Why keeping them apart is safer</h2><p>Losing the control link and losing position at the same moment is the worst case. If one part does both jobs, one fault can cause it. Separate parts fail separately. Safety reviewers call this avoiding a common point of failure.</p><h2>When a modem is enough</h2><p>If you only need a rough idea of where a drone is, for example to find it after it lands, a modem may be enough. If the drone has to keep flying a route, it needs a source built for navigation.</p><h2>What about bonded cellular?</h2><p>Bonding joins several cellular links so that video and commands do not drop. It makes the connection stronger. By itself it does not tell the drone where it is.</p><h2>Common questions</h2><ul><li><strong>Can we use both?</strong> Yes. They work side by side.</li><li><strong>Does ATSMUS AIR use our data plan?</strong> No. It has no SIM card.</li><li><strong>Does the drone need a modem for ATSMUS AIR to work?</strong> No.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/drone-delivery-navigation/hub-coverage-study/">Free hub coverage study</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/how-it-works/">How it works</a><a href="/gps-denied-navigation/contested-pnt-comparison/">Contested PNT comparison</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/drone-delivery-navigation/hub-coverage-study/">Free coverage study</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/non-cooperative-networks/">Uncooperative networks</a><a href="/gps-denied-navigation/how-it-works/">How it works</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Compare both on your aircraft in shadow mode</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Compare both on your drone</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================
