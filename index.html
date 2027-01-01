@@ -752,8 +752,29 @@
         </h2>
       </div>
 
-      <div class="heven-card p-7 rounded-2xl max-w-2xl mx-auto text-center reveal-on-scroll">
-        <p class="font-display text-xl sm:text-2xl text-white font-medium">Flight-tested on helicopter and long-range routes.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- CARD 1 -->
+        <div class="heven-card p-7 rounded-2xl reveal-on-scroll">
+          <div class="text-[10px] font-mono text-aero-emerald uppercase tracking-wider mb-3 font-semibold">Rotary Flight Outage Test</div>
+          <div class="font-display text-2xl text-white font-medium mb-1">GNSS Grade</div>
+          <p class="text-slate-400 text-xs font-light">One-hour rotary flight, positioning computed independently without GNSS.</p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="heven-card p-7 rounded-2xl reveal-on-scroll" style="transition-delay: 30ms;">
+          <div class="text-[10px] font-mono text-aero-cyan uppercase tracking-wider mb-3 font-semibold">High-Altitude Alpine Corridor</div>
+          <div class="font-display text-2xl text-white font-medium mb-1">400km @ 4,000m</div>
+          <p class="text-slate-400 text-xs font-light">Continuous waypoint nav across rugged alpine terrain.</p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="heven-card p-7 rounded-2xl reveal-on-scroll" style="transition-delay: 60ms;">
+          <div class="text-[10px] font-mono text-aero-orange uppercase tracking-wider mb-3 font-semibold">Anchorless Navigation</div>
+          <div class="font-display text-2xl text-white font-medium mb-1">Infrastructure-Agnostic</div>
+          <p class="text-slate-400 text-xs font-light">The system provides an anchorless navigation solution that operates independently of known cell positions/network topology.</p>
+        </div>
+
       </div>
 
     </div>

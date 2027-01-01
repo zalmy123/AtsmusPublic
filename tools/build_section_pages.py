@@ -35,9 +35,9 @@ PAGES = {
     "trials": (
         "flight-heritage",
         "Flight Heritage",
-        "GPS-Denied Navigation, Proven in Live Flight | ATSMUS",
-        "ATSMUS GPS-denied drone navigation has been flight-tested on helicopter and "
-        "long-range routes.",
+        "GPS-Denied Navigation Flight Test Results | ATSMUS AeroTech",
+        "Live-flight proof of GPS-denied drone navigation: a GNSS-grade one-hour rotary outage "
+        "test, a 400 km alpine corridor at 4,000 m, and anchorless cellular navigation.",
     ),
     "leadership": (
         "leadership",
