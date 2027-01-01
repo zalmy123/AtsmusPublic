@@ -133,7 +133,7 @@
   "url": "/gps-denied-navigation/",
   "source": "AIR deck p.1–4, 8, 12–14; Delivery deck p.8 (MAVLink output)",
   "title": "GPS-Denied Navigation for Drones | ATSMUS AIR",
-  "meta": "ATSMUS AIR keeps drones on course when GPS is jammed, spoofed or unavailable. A compact, receive-only add-on that works with leading autopilots.",
+  "meta": "ATSMUS AIR keeps drones on course when GPS is jammed, spoofed or unavailable, even indoors. A compact, receive-only add-on for leading autopilots.",
   "h1": "GPS-denied navigation for drones",
   "blocks": [
    {
@@ -161,6 +161,10 @@
      },
      {
       "h": "<strong>Works in poor visibility.</strong> It backs up camera-based navigation in fog, smoke, dust and darkness.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Works indoors.</strong> Satellite signals rarely get inside a building. Cellular signals often do, so ATSMUS AIR can keep giving a position where they reach. It needs no light, no map of the building and no beacons on the walls.",
       "sub": []
      },
      {
@@ -209,6 +213,10 @@
       "sub": []
      },
      {
+      "h": "Indoors, and when a drone flies from outside to inside, where GPS drops out",
+      "sub": []
+     },
+     {
       "h": "Areas where GPS interference is common",
       "sub": []
      },
@@ -247,6 +255,10 @@
      },
      {
       "h": "<strong>Does it replace GPS?</strong> No. It is a second, independent source. The drone can compare the two and carry on when GPS cannot be trusted.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does it work indoors?</strong> Yes, where cellular signals reach. Deep basements and tunnels often have none. Results depend on the building, so test it in yours.",
       "sub": []
      },
      {
@@ -330,7 +342,7 @@
    },
    {
     "t": "p",
-    "h": "<a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> is that second source. It listens to the cellular signals already around the drone and gives the autopilot an absolute position. It transmits nothing, needs no SIM card, and works at night and in fog."
+    "h": "<a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> is that second source. It listens to the cellular signals already around the drone and gives the autopilot an absolute position. It transmits nothing, needs no SIM card, and works at night, in fog, and indoors where cellular signals reach."
    },
    {
     "t": "h3",
@@ -345,6 +357,10 @@
      },
      {
       "h": "<strong>Is a camera enough?</strong> Often, in daylight over ground with visible detail. At night, in fog or over water it may not be.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does GPS work indoors?</strong> Rarely. Roofs and walls block most satellite signals, which are weak to begin with. Cellular signals are much stronger and often get inside.",
       "sub": []
      },
      {
@@ -565,6 +581,10 @@
      },
      {
       "h": "<strong>Does it need a data plan?</strong> No. It has no SIM card.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does it work inside a warehouse or hub?</strong> Yes, where cellular signals reach. That helps when a drone starts or ends its flight indoors.",
       "sub": []
      },
      {
@@ -1017,12 +1037,12 @@
   "url": "/glossary/",
   "source": "All three decks; general industry definitions [REVIEW: Moshe checks every definition]",
   "title": "Drone Navigation and Drone Detection Glossary | ATSMUS",
-  "meta": "54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.",
+  "meta": "55 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.",
   "h1": "Glossary: drone navigation and drone detection",
   "blocks": [
    {
     "t": "lead",
-    "h": "54 terms in plain words, from A to Z."
+    "h": "55 terms in plain words, from A to Z."
    },
    {
     "t": "table",
@@ -1151,6 +1171,11 @@
       "IMU",
       "Inertial measurement unit: the motion sensors that measure acceleration and rotation.",
       "<a href=\"#how-it-works\" data-pl>How it works</a>"
+     ],
+     [
+      "Indoor navigation",
+      "Finding position inside a building, where satellite signals rarely reach. Common sources are cameras, laser scanners, motion sensors and cellular signals.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
      ],
      [
       "INS",
@@ -1508,7 +1533,7 @@
    },
    {
     "t": "p",
-    "h": "<strong>5. Cellular signals.</strong> Cell towers already cover most of the places where people live and work. A drone can use their signals as a position source that has nothing to do with satellites. It gives an absolute position, by day or night and in fog or smoke. It depends on having cellular signals along the route."
+    "h": "<strong>5. Cellular signals.</strong> Cell towers already cover most of the places where people live and work. A drone can use their signals as a position source that has nothing to do with satellites. It gives an absolute position, by day or night and in fog or smoke. Unlike satellite signals, cellular signals often reach indoors too. It depends on having cellular signals along the route."
    },
    {
     "t": "p",
@@ -1538,6 +1563,7 @@
       "Position",
       "Night",
       "Fog or smoke",
+      "Indoors",
       "Does GPS jamming stop it?",
       "Error grows with distance?",
       "Main limit"
@@ -1545,6 +1571,7 @@
      [
       "Inertial (INS)",
       "Relative",
+      "Yes",
       "Yes",
       "Yes",
       "No",
@@ -1556,6 +1583,7 @@
       "Relative",
       "Limited",
       "Poor",
+      "Yes, with light",
       "No",
       "Yes",
       "Needs light and visible detail"
@@ -1565,6 +1593,7 @@
       "Relative, local map",
       "Laser: yes",
       "Weaker",
+      "Yes, a strong point",
       "No",
       "Less when it revisits places",
       "Needs structure around it"
@@ -1576,6 +1605,7 @@
       "Depends on sensor",
       "No",
       "No",
+      "No",
       "Needs a map and varied ground"
      ],
      [
@@ -1583,6 +1613,7 @@
       "Absolute",
       "Yes",
       "Yes",
+      "Yes, where signals reach",
       "No",
       "No",
       "Needs cellular signals on the route"
@@ -1592,6 +1623,7 @@
       "Absolute, from GPS",
       "Yes",
       "Yes",
+      "No",
       "Resists it, up to a point",
       "No",
       "Still depends on GPS; size and cost"
@@ -1601,6 +1633,7 @@
       "Absolute",
       "Yes",
       "Yes",
+      "Limited",
       "Harder to jam",
       "No",
       "Still being deployed"
@@ -1610,6 +1643,7 @@
       "Absolute, with a map",
       "Yes",
       "Yes",
+      "Needs an indoor magnetic map",
       "No",
       "No",
       "Maps and motor noise"
@@ -1618,6 +1652,7 @@
       "Stars",
       "Direction, position with other sensors",
       "Clear sky",
+      "No",
       "No",
       "No",
       "No",
@@ -1668,8 +1703,8 @@
      ],
      [
       "Inside buildings and tunnels",
-      "No satellites, and weak outside signals",
-      "SLAM with inertial"
+      "Almost no satellite signal; other signals vary by building",
+      "SLAM with inertial, plus cellular where the signal reaches"
      ]
     ]
    },
@@ -1697,7 +1732,7 @@
       "sub": []
      },
      {
-      "h": "Does it work at night, in fog, in smoke and over water?",
+      "h": "Does it work at night, in fog, in smoke, indoors and over water?",
       "sub": []
      },
      {
@@ -1773,7 +1808,7 @@
    },
    {
     "t": "p",
-    "h": "ATSMUS AIR is a compact onboard add-on that gives a drone an absolute position from cellular signals. It is receive-only: it transmits nothing and needs no SIM card. It works at night and in fog, smoke and dust, and it works with leading autopilots. It complements cameras and inertial sensors instead of replacing them. It has been flight-tested on helicopter and long-range routes. <a href=\"#gps-denied-navigation\" data-pl>See ATSMUS AIR</a>."
+    "h": "ATSMUS AIR is a compact onboard add-on that gives a drone an absolute position from cellular signals. It is receive-only: it transmits nothing and needs no SIM card. It works at night, in fog, smoke and dust, and indoors where cellular signals reach, and it works with leading autopilots. It complements cameras and inertial sensors instead of replacing them. It has been flight-tested on helicopter and long-range routes. <a href=\"#gps-denied-navigation\" data-pl>See ATSMUS AIR</a>."
    },
    {
     "t": "h3",
@@ -1784,6 +1819,10 @@
     "items": [
      {
       "h": "<strong>Can a drone fly without GPS?</strong> Yes. It needs another source of position, such as inertial sensors, cameras, maps or cellular signals. Longer flights need at least one absolute source.",
+      "sub": []
+     },
+     {
+      "h": "<strong>How can a drone navigate indoors without GPS?</strong> Satellite signals rarely get inside. Cameras and laser scanners work well close to walls and objects, but cameras need light. Motion sensors help for a short time. Cellular signals often reach inside and give a position on the map. Many designs combine them.",
       "sub": []
      },
      {

@@ -2,7 +2,7 @@
 
 > ATSMUS keeps UAVs and autonomous vehicles on course when GPS is jammed, spoofed or unavailable, and helps protect the airspace around sensitive sites. CAGE Code: 25JJ8.
 
-ATSMUS AIR gives a drone a second source of position from the cellular signals around it. It is receive-only, needs no SIM card, gives an absolute position, and works at night and in fog, smoke and dust. Separately, ATSMUS PDDR detects small, low-flying drones without transmitting.
+ATSMUS AIR gives a drone a second source of position from the cellular signals around it. It is receive-only, needs no SIM card, gives an absolute position, and works at night, in fog, smoke and dust, and indoors where cellular signals reach. Separately, ATSMUS PDDR detects small, low-flying drones without transmitting.
 
 ## Products
 
@@ -32,7 +32,7 @@ ATSMUS AIR gives a drone a second source of position from the cellular signals a
 - [How to detect fiber-optic drones](https://atsmus.com/passive-drone-detection-radar/fiber-optic-drone-detection/): Fiber-optic drones send no radio signal, so radio detectors miss them. What they are, why they are hard to find and which sensors can still see them.
 - [Airport drone detection: safe next to runways](https://atsmus.com/passive-drone-detection-radar/airport-drone-detection/): How to detect drones near runways without disturbing aircraft systems: what airports should ask, and how a receive-only detector helps.
 - [Coverage planning for drone flights](https://atsmus.com/technology/airt-ray-tracing/): Cellular coverage in the air is not the same as on the street. Why it differs, what to check before a drone flight and how ATSMUS AIRT helps you plan.
-- [Glossary: drone navigation and drone detection](https://atsmus.com/glossary/): 54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.
+- [Glossary: drone navigation and drone detection](https://atsmus.com/glossary/): 55 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.
 
 ## Company
 

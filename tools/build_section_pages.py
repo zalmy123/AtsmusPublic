@@ -188,6 +188,10 @@ def main():
         # Relative file paths (e.g. src="Ian.png") must point at the site root from a subfolder.
         page_body = re.sub(r'\b(src|poster)="(?![a-z]+:|/|#)([^"]+)"', r'\1="/\2"', page_body)
 
+        # On its own page, the section's first heading is the page's main heading (same classes, same look).
+        page_body, n = re.subn(r"<h2(\b[^>]*>.*?)</h2>", r"<h1\1</h1>", page_body, count=1, flags=re.S)
+        assert n == 1, slug
+
         # Scripts: keep only the blocks whose elements exist on this page, each in its own tag.
         chunks = []
         for label, code in split_script(main_script_match.group(2)):
