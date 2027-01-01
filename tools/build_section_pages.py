@@ -21,37 +21,37 @@ PAGES = {
     "missions": (
         "missions",
         "Missions",
-        "Drone Navigation Through Jamming & Counter-UAS Missions | ATSMUS",
-        "GPS-denied navigation for DoD tactical UAS that holds through jamming and spoofing, "
-        "passive drone detection for DHS and border security, and perimeter protection for bases.",
+        "GPS-Denied Drone Navigation and Drone Detection Uses | ATSMUS",
+        "Where ATSMUS works: drones that keep flying when GPS drops or is jammed, and drone "
+        "detection for borders, airfields and critical infrastructure.",
     ),
     "platform": (
         "platforms",
         "Platforms",
-        "GPS-Denied Navigation & Passive C-UAS Radar Platforms | ATSMUS",
-        "ATSMUS AIR cellular GPS-denied navigation payload, ATSMUS PDDR passive bistatic "
-        "counter-UAS radar, SENTINEL IMSI-catcher detection and the AIRT RF planning engine.",
+        "GPS-Denied Navigation & Drone Detection Products | ATSMUS",
+        "ATSMUS AIR navigation backup for drones, PDDR drone detection, SENTINEL site security "
+        "and AIRT coverage planning.",
     ),
     "trials": (
         "flight-heritage",
         "Flight Heritage",
-        "GPS-Denied Navigation Flight Test Results | ATSMUS AeroTech",
-        "Live-flight proof of GPS-denied drone navigation: a GNSS-grade one-hour rotary outage "
-        "test, a 400 km alpine corridor at 4,000 m, and anchorless cellular navigation.",
+        "GPS-Denied Navigation, Proven in Live Flight | ATSMUS",
+        "ATSMUS GPS-denied drone navigation has been flight-tested on helicopter and "
+        "long-range routes.",
     ),
     "leadership": (
         "leadership",
         "Leadership",
-        "Leadership & Board of Advisors | ATSMUS AeroTech",
-        "The ATSMUS team behind cellular positioning and passive radar, and its Board of Advisors: "
+        "Leadership & Board of Advisors | ATSMUS",
+        "The ATSMUS team, with decades of experience in positioning, and its Board of Advisors: "
         "MG (Ret.) William Grimsley and former OSD Pentagon strategist Ian Saltz.",
     ),
     "contact": (
         "contact",
         "Contact & Request Access",
-        "Request an Evaluation Kit | ATSMUS AeroTech",
-        "Request an ATSMUS evaluation kit or Technical Data Package for GPS-denied navigation and "
-        "passive counter-UAS detection. Designed to meet NDAA and Blue UAS requirements. CAGE 25JJ8.",
+        "Request an Evaluation Kit | ATSMUS",
+        "Request an ATSMUS evaluation unit or technical material for GPS-denied drone navigation and "
+        "drone detection. CAGE Code 25JJ8.",
     ),
 }
 

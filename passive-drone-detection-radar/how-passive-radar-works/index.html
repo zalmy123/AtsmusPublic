@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>How Cellular Passive Radar Detects Drones | ATSMUS PDDR</title>
-  <meta name="description" content="How PDDR compares a cell tower&#x27;s direct signal with its faint echo off a drone to get distance and speed, then classifies it by micro-Doppler." />
-  <meta property="og:title" content="How Cellular Passive Radar Detects Drones | ATSMUS PDDR" />
-  <meta property="og:description" content="How PDDR compares a cell tower&#x27;s direct signal with its faint echo off a drone to get distance and speed, then classifies it by micro-Doppler." />
+  <title>How Drone Detection Works: 7 Methods Compared | ATSMUS</title>
+  <meta name="description" content="Seven ways to detect drones compared: radio detectors, Remote ID, radar, passive radar, cameras, sound and people. What each sees, misses and costs you." />
+  <meta property="og:title" content="How Drone Detection Works: 7 Methods Compared | ATSMUS" />
+  <meta property="og:description" content="Seven ways to detect drones compared: radio detectors, Remote ID, radar, passive radar, cameras, sound and people. What each sees, misses and costs you." />
   <link rel="canonical" href="https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/" />
   <meta property="og:url" content="https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/",
         "url": "https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/",
-        "headline": "How cellular passive radar detects drones",
-        "description": "How PDDR compares a cell tower's direct signal with its faint echo off a drone to get distance and speed, then classifies it by micro-Doppler.",
+        "headline": "How drone detection works: every method compared",
+        "description": "Seven ways to detect drones compared: radio detectors, Remote ID, radar, passive radar, cameras, sound and people. What each sees, misses and costs you.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -70,13 +70,13 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Passive Drone Detection Radar",
+            "name": "Drone detection radar",
             "item": "https://atsmus.com/passive-drone-detection-radar/"
           },
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "How passive radar works",
+            "name": "Ways to detect drones",
             "item": "https://atsmus.com/passive-drone-detection-radar/how-passive-radar-works/"
           }
         ]
@@ -293,6 +293,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -359,18 +361,18 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/passive-drone-detection-radar/">Passive Drone Detection Radar</a><span aria-hidden="true">›</span><span aria-current="page">How passive radar works</span></nav>
-    <div class="lib-eb">PDDR · Counter-UAS</div>
-    <h1>How cellular passive radar detects drones</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/passive-drone-detection-radar/">Drone detection radar</a><span aria-hidden="true">›</span><span aria-current="page">Ways to detect drones</span></nav>
+    <div class="lib-eb">PDDR · Drone detection</div>
+    <h1>How drone detection works: every method compared</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">PDDR listens to a cell tower directly and to the faint echo of the same signal off a drone, then compares the two to get distance and speed. Nothing transmitted. No radar beam. Nothing to home on.</p><h2>From raw radio to a drone track</h2><ol><li><strong>Reference:</strong> a clean reference copy of the tower's signal; rebuilt from its cellular sync and reference signals.</li><li><strong>Echo:</strong> the far weaker drone echo.</li><li><strong>Detection:</strong> a range-Doppler map (cross-ambiguity function) plus an adaptive threshold.</li><li><strong>Track:</strong> detections become a target track.</li><li><strong>Classification:</strong> a micro-Doppler classifier separates drone, bird and vehicle; the propellers give the drone away.</li></ol><h2>The hard part: hearing a whisper next to a shout</h2><p>Computing the range-Doppler map is the easy part. The real challenge is removing a very strong direct cellular signal while keeping the far weaker drone echo. ATSMUS tests four methods side by side, each scored by the drone-echo SNR it recovers; the winner shapes the product.</p><h2>More towers, more certainty</h2><ul><li><strong>Multi-frequency:</strong> ordinary commercial cellular carriers, not a design built around one special network like LTE450.</li><li><strong>Several towers at once:</strong> multiple bistatic geometries: better location, steadier tracks, a fused 3D estimate.</li><li><strong>Array surveillance:</strong> a multi-element search antenna adds angle of arrival (bearing) to delay and Doppler.</li></ul><h2>How we validate: others say "it works"; we measure how well</h2><p>Headline ranges without test conditions mean little. ATSMUS's validation program measures detection and false-alarm rates across drone size, distance, altitude, cellular bandwidth, direct-signal strength, bistatic angle, integration time, clutter and drone speed. Detection probability is reported as PD(R, RCS, h, B, CPI, geometry), always with the false-alarm probability alongside.</p><p>Published reference point (third-party, not an ATSMUS result): Fraunhofer FKIE, using the same X310 SDR family on LTE450, detected a large DJI Matrice 210 every time at ~500 m, and out to ~1.6 km at a false-alarm rate of 10⁻⁴ (Demissie & Steffes, IET Radar, Sonar & Navigation, 2025).</p><h2>Risks we know, and how we address them</h2><div class="lib-table"><table><thead><tr><th scope="col">Risk</th><th scope="col">Mitigation</th><th scope="col">Tested in</th></tr></thead><tbody><tr><th scope="row">Short range against small FPVs</th><td>Measure FPV and Mavic-class targets early; dense, cheap node networks</td><td>Phase 1</td></tr><tr><th scope="row">Low-flying drones in clutter</th><td>Strong cancellation, Doppler filtering, elevated nodes</td><td>Phase 1–2</td></tr><tr><th scope="row">Towers dark in war zones</th><td>Use towers across the border, several bands, AIRT planning</td><td>Phase 2</td></tr><tr><th scope="row">5G sends less always-on signal</th><td>Start on LTE, still everywhere; add 5G where traffic is high</td><td>Phase 1</td></tr><tr><th scope="row">Bistatic blind zones</th><td>Several towers at once; several networked nodes</td><td>Phase 1–2</td></tr><tr><th scope="row">Lab-grade SDR today</th><td>Move to a purpose-built low-SWaP receiver</td><td>Phase 3</td></tr></tbody></table></div>
+      <p class="lib-lead">No single sensor finds every drone. Some listen for the drone's radio, some look for the drone itself. The right choice depends on what you protect and which drones worry you. This guide compares seven methods in plain words.</p><h2>Why it matters</h2><p>The <a class="lib-link" href="https://www.faa.gov/uas/resources/public_records/uas_sightings_report" rel="noopener">FAA</a> receives more than 100 reports of drones near airports every month. Power stations, prisons, stadiums and borders face the same problem: a small drone is hard to see, hard to hear and quick to arrive.</p><h2>First question: does the drone send a signal?</h2><p>Most everyday drones talk to their pilot by radio, and many broadcast an ID. Those can be found by listening. Some drones send nothing at all. They may fly a stored route by themselves or be steered through a <a href="/passive-drone-detection-radar/fiber-optic-drone-detection/" class="lib-link">thin fiber-optic cable</a>. To find those, a sensor has to notice the drone itself.</p><h2>Seven methods</h2><p><strong>1. Remote ID receivers.</strong> In the US, most drones that must be registered also have to <a class="lib-link" href="https://www.faa.gov/uas/getting_started/remote_id" rel="noopener">broadcast their identity and location</a>. A receiver picks that up at low cost. It only finds drones that follow the rules.</p><p><strong>2. Radio (RF) detectors.</strong> These listen for the link between drone and pilot, and can sometimes find the pilot too. They miss drones that send no radio signal.</p><p><strong>3. Active radar.</strong> It sends out radio waves and looks for reflections. It works day and night and sees silent drones. It transmits, so it may need a license and coordination, especially near airports.</p><p><strong>4. Passive radar.</strong> It also looks for the drone itself, but transmits nothing of its own. That avoids adding radio signals to a busy area.</p><p><strong>5. Cameras.</strong> Day and thermal cameras show what the object is and give evidence. They see a narrow area and lose range in fog and rain, so another sensor usually tells them where to look.</p><p><strong>6. Sound sensors.</strong> Microphones pick up propeller noise. They are cheap and passive. Wind, traffic and distance limit them.</p><p><strong>7. People.</strong> Trained staff understand what they see. Nobody can watch the whole sky, all day, in the dark.</p><h2>Side by side</h2><div class="lib-table"><table><thead><tr><th scope="col">Method</th><th scope="col">Finds drones with no radio</th><th scope="col">Night</th><th scope="col">Fog</th><th scope="col">Transmits</th><th scope="col">Best at</th></tr></thead><tbody><tr><th scope="row">Remote ID</th><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>Identifying lawful drones</td></tr><tr><th scope="row">Radio detector</th><td>No</td><td>Yes</td><td>Yes</td><td>No</td><td>Common drones, finding the pilot</td></tr><tr><th scope="row">Active radar</th><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Wide areas</td></tr><tr><th scope="row">Passive radar</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td><td>Sites where adding signals is a problem</td></tr><tr><th scope="row">Cameras</th><td>Yes, at short range</td><td>Thermal only</td><td>Weak</td><td>No</td><td>Confirming and recording</td></tr><tr><th scope="row">Sound</th><td>Yes, at short range</td><td>Yes</td><td>Yes</td><td>No</td><td>Quiet places, filling gaps</td></tr><tr><th scope="row">People</th><td>Sometimes</td><td>No</td><td>No</td><td>No</td><td>Judging what to do</td></tr></tbody></table></div><p>A simplified comparison of types of sensor, not of products.</p><h2>How to choose</h2><p>The US cyber and infrastructure agency publishes <a class="lib-link" href="https://www.cisa.gov/resources-tools/resources/unmanned-aircraft-system-detection-technology-guidance" rel="noopener">free guidance on choosing drone detection</a>. It advises starting with the threat and the site, and using layers. In practice:</p><ol><li>List the drones that worry you, including ones that send no signal.</li><li>Walk the site. Note hills, buildings, roads and busy radio areas.</li><li>Decide how much warning time you need.</li><li>Combine one sensor that covers a wide area with one that confirms.</li><li>Check what you may legally do. Detecting is different from stopping a drone, and stopping one is restricted.</li><li>Try it on your own site, with your own drones, in bad weather too.</li></ol><h2>Where ATSMUS PDDR fits</h2><p>PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing, and it only detects: it does not jam or touch the drone. <a href="/passive-drone-detection-radar/" class="lib-link">See PDDR</a>.</p><h2>Common questions</h2><ul><li><strong>What is the best way to detect drones?</strong> A mix. One sensor finds drones over a wide area and another confirms what they are.</li><li><strong>Can radio detectors find every drone?</strong> No. They only find drones that send a radio signal.</li><li><strong>Is drone detection legal?</strong> Detecting is treated differently from jamming or taking down a drone, which is restricted in many countries. Radio detectors can raise privacy rules, so ask your lawyer before you buy.</li><li><strong>Can radar tell a drone from a bird?</strong> Modern systems try to, using size, speed and movement. Ask for results from a site like yours.</li><li><strong>What is passive radar?</strong> Radar that does not transmit its own signal.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/passive-drone-detection-radar/airport-drone-detection/">Airport drone detection</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/how-it-works/">How it works</a><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/">Fiber-optic drone detection</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/passive-drone-detection-radar/fiber-optic-drone-detection/">Fiber-optic drones</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/passive-drone-detection-radar/airport-drone-detection/">Airport drone detection</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Offer a test site for the Phase 1 measurement program</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Talk to us about your site</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

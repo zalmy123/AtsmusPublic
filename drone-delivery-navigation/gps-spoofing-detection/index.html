@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>GPS Spoofing Detection for Delivery Drones: 4 Checks</title>
-  <meta name="description" content="Spoofing is the most dangerous GPS failure: the drone believes the wrong position with no alarm. ATSMUS AIR runs four independent checks to catch it." />
-  <meta property="og:title" content="GPS Spoofing Detection for Delivery Drones: 4 Checks" />
-  <meta property="og:description" content="Spoofing is the most dangerous GPS failure: the drone believes the wrong position with no alarm. ATSMUS AIR runs four independent checks to catch it." />
+  <title>GPS Spoofing and Jamming: How Drones Detect It | ATSMUS</title>
+  <meta name="description" content="GPS spoofing gives a drone a false position with no alarm. How it differs from jamming, the warning signs, five ways to detect it and what to do next." />
+  <meta property="og:title" content="GPS Spoofing and Jamming: How Drones Detect It | ATSMUS" />
+  <meta property="og:description" content="GPS spoofing gives a drone a false position with no alarm. How it differs from jamming, the warning signs, five ways to detect it and what to do next." />
   <link rel="canonical" href="https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/" />
   <meta property="og:url" content="https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/",
         "url": "https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/",
-        "headline": "GPS and GNSS spoofing detection for delivery drones: four independent checks",
-        "description": "Spoofing is the most dangerous GPS failure: the drone believes the wrong position with no alarm. ATSMUS AIR runs four independent checks to catch it.",
+        "headline": "GPS spoofing and jamming: how a drone can tell",
+        "description": "GPS spoofing gives a drone a false position with no alarm. How it differs from jamming, the warning signs, five ways to detect it and what to do next.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -76,7 +76,7 @@
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "GPS spoofing detection",
+            "name": "GPS spoofing",
             "item": "https://atsmus.com/drone-delivery-navigation/gps-spoofing-detection/"
           }
         ]
@@ -293,6 +293,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -359,18 +361,18 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/drone-delivery-navigation/">Drone delivery</a><span aria-hidden="true">›</span><span aria-current="page">GPS spoofing detection</span></nav>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/drone-delivery-navigation/">Drone delivery</a><span aria-hidden="true">›</span><span aria-current="page">GPS spoofing</span></nav>
     <div class="lib-eb">ATSMUS AIR · Drone delivery</div>
-    <h1>GPS and GNSS spoofing detection for delivery drones: four independent checks</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <h1>GPS spoofing and jamming: how a drone can tell</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">ATSMUS AIR catches GPS spoofing with four independent checks: an independent cellular position, cellular network timing, tower RF fingerprints and a watch on the GNSS band itself. A spoofer fakes one sky of satellites; faking dozens of towers consistently is far harder.</p><h2>Why spoofing is the most dangerous failure</h2><p>Spoofing is the most dangerous of the three ways GPS fails a delivery drone: fake signals pull the drone off course with no alarm. It simply believes the wrong position.</p><h2>Four independent checks catch spoofing</h2><div class="lib-table"><table><thead><tr><th scope="col">Check</th><th scope="col"><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></th></tr></thead><tbody><tr><th scope="row">Position and velocity</th><td>GPS and the ATSMUS AIR track drift apart, exposing slow "drag-off" attacks.</td></tr><tr><th scope="row">Time consistency</th><td>Cellular network timing is an independent clock a spoofer can't easily match.</td></tr><tr><th scope="row">Tower fingerprints</th><td>RF fingerprints reject fake base stations before they reach the solution.</td></tr><tr><th scope="row">GNSS band watch</th><td>The same receiver watches the GNSS bands (L1/L5, used by GPS and Galileo) for the power and signal anomalies spoofers leave.</td></tr></tbody></table></div><h2>What happens when a check fails</h2><ol><li><strong>Detect:</strong> checks GPS against an independent cellular position, all the time.</li><li><strong>Alert:</strong> flags jamming, degradation or spoofing to the autopilot.</li><li><strong>Continue:</strong> holds GPS-grade position long enough to finish, divert or abort safely.</li></ol><h2>Questions</h2><ul><li><strong>Can cameras detect spoofing?</strong> Partially. Vision backups help but fail at night, in fog, rain and smoke, and over featureless ground.</li><li><strong>Does an anti-jam antenna (CRPA) stop spoofing?</strong> Its spoofing detection is limited, and its position still comes from GNSS.</li><li><strong>Is the onboard C2 modem enough?</strong> It can detect problems, but its position is coarse and it fails with the C2 link. → <a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">C2 modem vs cellular receiver</a></li></ul>
+      <p class="lib-lead">Jamming takes GPS away. Spoofing replaces it with a lie. The second is more dangerous, because the drone keeps flying as if everything were fine.</p><h2>Jamming and spoofing side by side</h2><div class="lib-table"><table><thead><tr><th scope="col"></th><th scope="col">Jamming</th><th scope="col">Spoofing</th></tr></thead><tbody><tr><th scope="row">What happens</th><td>Noise drowns out the satellites</td><td>Fake signals imitate the satellites</td></tr><tr><th scope="row">What the drone sees</th><td>No position, or a poor one</td><td>A normal-looking position that is wrong</td></tr><tr><th scope="row">Is there a warning?</th><td>Usually</td><td>Often not</td></tr><tr><th scope="row">Main danger</th><td>The drone loses its way</td><td>The drone is led somewhere else</td></tr></tbody></table></div><h2>Is it common?</h2><p>It is rising. <a class="lib-link" href="https://www.iata.org/en/pressroom/2025-releases/2025-06-18-01/" rel="noopener">IATA</a> reports that GPS signal loss events on aircraft grew 220% between 2021 and 2024. Small plug-in jammers on ordinary roads add to the problem, although they are illegal in many countries.</p><h2>Warning signs</h2><ul><li>The position jumps, or slides while the drone is hovering</li><li>Speed from GPS does not match speed from the motion sensors</li><li>The clock or the height changes suddenly</li><li>All satellites seem equally strong</li><li>Several drones in one area report the same wrong place</li></ul><h2>Five general ways to detect it</h2><ol><li><strong>Compare with a second position.</strong> A source that does not use satellites will not follow the lie. This also catches slow spoofing that moves the drone a little at a time.</li><li><strong>Compare with motion sensors.</strong> Sudden jumps stand out.</li><li><strong>Look at the signal itself.</strong> Many modern GPS receivers flag unusual strength or patterns.</li><li><strong>Use signed signals.</strong> Some satellite services now add a digital signature that is hard to fake.</li><li><strong>Use a smarter antenna.</strong> Real satellites are spread across the sky. A spoofer usually comes from one direction.</li></ol><p>No single check catches everything. Using more than one is the safest approach.</p><h2>What the drone should do next</h2><ol><li>Stop trusting GPS.</li><li>Warn the operator.</li><li>Switch to the independent position.</li><li>Finish, turn back or land, according to a plan agreed before the flight.</li></ol><h2>Where ATSMUS AIR helps</h2><p><a href="/gps-denied-navigation/" class="lib-link">ATSMUS AIR</a> gives the drone a second position from cellular signals, independent of satellites. When the two disagree, the autopilot is warned and still has a position to fly with.</p><h2>Common questions</h2><ul><li><strong>Can a drone be spoofed without anyone noticing?</strong> Yes. A slow, careful spoof can look normal. A second position source is the clearest way to see it.</li><li><strong>Can cameras detect spoofing?</strong> They can help in daylight over ground with visible detail. They are weaker at night and in fog.</li><li><strong>Does an anti-jam antenna stop spoofing?</strong> It can reduce it, but the position still comes from satellites.</li><li><strong>Does using Galileo or GLONASS as well solve it?</strong> It raises the effort for the attacker. It does not remove the risk.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/drone-delivery-navigation/part-108-sora-requirements/">Part 108 and SORA</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/how-it-works/">How it works</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/drone-delivery-navigation/part-108-sora-requirements/">Part 108 and SORA</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/gps-denied-navigation/contested-pnt-comparison/">GPS alternatives compared</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
-  <section class="lib-cta"><div class="lib-wrap"><h2>Run spoof tests in shadow mode on your aircraft</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
+  <section class="lib-cta"><div class="lib-wrap"><h2>Talk to us about spoofing</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>
 
   <!-- ================================================================

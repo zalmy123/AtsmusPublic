@@ -4,10 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>How Passive Cellular Positioning Works: Assisted-TDOA</title>
-  <meta name="description" content="From raw I/Q samples to X, Y, Z: how ATSMUS AIR fuses RF fingerprinting with TDOA, using AIRT ray tracing, to keep TDOA accuracy with fewer cells." />
-  <meta property="og:title" content="How Passive Cellular Positioning Works: Assisted-TDOA" />
-  <meta property="og:description" content="From raw I/Q samples to X, Y, Z: how ATSMUS AIR fuses RF fingerprinting with TDOA, using AIRT ray tracing, to keep TDOA accuracy with fewer cells." />
+  <title>How a Drone Finds Its Position Without GPS | ATSMUS</title>
+  <meta name="description" content="How a drone knows where it is, what happens when GPS drops out, and how a second source of position keeps it on course. Explained in plain words." />
+  <meta property="og:title" content="How a Drone Finds Its Position Without GPS | ATSMUS" />
+  <meta property="og:description" content="How a drone knows where it is, what happens when GPS drops out, and how a second source of position keeps it on course. Explained in plain words." />
   <link rel="canonical" href="https://atsmus.com/gps-denied-navigation/how-it-works/" />
   <meta property="og:url" content="https://atsmus.com/gps-denied-navigation/how-it-works/" />
   <meta property="og:image" content="https://atsmus.com/atsmus-share-logo.png" />
@@ -25,8 +25,8 @@
         "@type": "TechArticle",
         "@id": "https://atsmus.com/gps-denied-navigation/how-it-works/",
         "url": "https://atsmus.com/gps-denied-navigation/how-it-works/",
-        "headline": "How passive cellular positioning works",
-        "description": "From raw I/Q samples to X, Y, Z: how ATSMUS AIR fuses RF fingerprinting with TDOA, using AIRT ray tracing, to keep TDOA accuracy with fewer cells.",
+        "headline": "How a drone finds its position without GPS",
+        "description": "How a drone knows where it is, what happens when GPS drops out, and how a second source of position keeps it on course. Explained in plain words.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://atsmus.com/#website"
@@ -41,7 +41,7 @@
           "@id": "https://atsmus.com/gps-denied-navigation/how-it-works/#breadcrumb"
         },
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2027-01-01",
         "author": {
           "@type": "Person",
           "name": "Dr. Moshe Levin",
@@ -70,7 +70,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "GNSS-denied navigation",
+            "name": "GPS-denied navigation",
             "item": "https://atsmus.com/gps-denied-navigation/"
           },
           {
@@ -293,6 +293,8 @@
     .lib-table thead th{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#00E5FF;background:rgba(0,229,255,.05)}
     .lib-table tbody th{color:#fff;font-weight:500}
     .lib-spec tbody th{color:#94A3B8;width:38%;font-weight:400}
+    .lib-fig{margin:8px 0 26px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:rgba(8,12,22,.9)}
+    .lib-fig svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}.lib-fig figcaption{margin-top:10px;font-size:14px;color:#94A3B8}
     .lib-side{display:flex;flex-direction:column;gap:18px}
     .lib-box{border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:18px;background:linear-gradient(180deg,rgba(16,24,42,.6),rgba(8,12,22,.9))}
     .lib-box h2{margin:0 0 10px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#94A3B8}
@@ -359,16 +361,16 @@
   <div class="h-16 sm:h-20" aria-hidden="true"></div>
   <main>
   <section class="lib-hero"><div class="lib-wrap py-10">
-    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/gps-denied-navigation/">GNSS-denied navigation</a><span aria-hidden="true">›</span><span aria-current="page">How it works</span></nav>
-    <div class="lib-eb">ATSMUS AIR · GNSS-denied PNT</div>
-    <h1>How passive cellular positioning works</h1>
-    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2026-12-18">December 18, 2026</time></p>
+    <nav class="lib-crumb" aria-label="Breadcrumb"><a href="https://atsmus.com/">ATSMUS</a><span aria-hidden="true">›</span><a href="https://atsmus.com/technology/">Technology</a><span aria-hidden="true">›</span><a href="https://atsmus.com/gps-denied-navigation/">GPS-denied navigation</a><span aria-hidden="true">›</span><span aria-current="page">How it works</span></nav>
+    <div class="lib-eb">ATSMUS AIR · GPS-denied navigation</div>
+    <h1>How a drone finds its position without GPS</h1>
+    <p class="lib-by">By <b>Dr. Moshe Levin, CTO</b> · Updated <time datetime="2027-01-01">January 1, 2027</time></p>
   </div></section>
   <div class="lib-wrap lib-body">
     <article class="lib-article">
-      <p class="lib-lead">ATSMUS AIR computes absolute position without GPS or any other GNSS, from public cellular broadcast signals by fusing two techniques, RF fingerprinting and TDOA, into one proprietary method: Assisted-TDOA. It listens only; it never transmits.</p><h2>Two techniques, each with a blind spot</h2><div class="lib-table"><table><thead><tr><th scope="col">Technique</th><th scope="col"><a href="/gps-denied-navigation/how-it-works/" class="lib-link">How it works</a></th><th scope="col">Strength</th><th scope="col">Blind spot</th></tr></thead><tbody><tr><th scope="row">RF fingerprinting</th><td>Matches measured signal levels against a precomputed coverage database</td><td>Wide coverage</td><td>Lower accuracy</td></tr><tr><th scope="row">TDOA (time difference of arrival)</th><td>Locks onto cellular sync signals and measures time differences of arrival</td><td>High accuracy</td><td>A 3D fix needs four or more separated cells</td></tr></tbody></table></div><h2>Assisted-TDOA keeps TDOA accuracy with fewer cells</h2><ul><li><strong>Wide coverage</strong> from RF fingerprinting</li><li><strong>High accuracy</strong> from CIR-based TDOA timing</li><li><strong>Fewer cells:</strong> AIRT ray-tracing predictions fill in for missing geometry (→ <a href="/technology/airt-ray-tracing/" class="lib-link">AIRT ray tracing</a>)</li></ul><p>Where the network's towers are unknown, MAP-SLAM-TDOA maps them in flight. → <a href="/gps-denied-navigation/non-cooperative-networks/" class="lib-link">Non-cooperative networks</a></p><h2>Under the hood: from raw I/Q samples to X, Y, Z</h2><ol><li><strong>SDR, receive-only:</strong> wideband, multi-band cellular capture.</li><li><strong>Grooming:</strong> I/Q balance, frequency and sample-rate offset correction.</li><li><strong>Cellular sync:</strong> PSS, SSS, Cell-ID, CRS.</li><li><strong>Channel estimation:</strong> CRS-based channel impulse response (CIR).</li><li><strong>Delay estimation:</strong> direct-path delay for each cell.</li><li><strong>AIRT RF modeler:</strong> 3D ray tracing over terrain and buildings.</li><li><strong>4D coverage database:</strong> a Kalman voxel per {X, Y, Z, cell}.</li><li><strong>Location engine:</strong> non-linear correlator, tracker, IMU fusion, differential delays.</li><li><strong>Output:</strong> X, Y, Z plus an integrity flag to the autopilot, GNSS-equivalent over MAVLink to PX4 and ArduPilot; raw measurements via API.</li></ol><p>Hardware path: RF front end → FPGA/DSP → applications processor.</p><p>ATSMUS AIR is receive-only. It uses the timing of publicly broadcast cellular network signals to estimate position. It never transmits, never connects to a network, and never decodes or stores user traffic, identities or communications content.</p><h2>Why CIR timing matters</h2><p>Among buildings, signals arrive by many paths. CIR-based timing picks the direct path out of the reflections, and the receiver measures at about 100 Hz, against 1–2 Hz for the coarse Timing Advance an onboard C2 modem reports. → <a href="/drone-delivery-navigation/c2-modem-vs-cellular-receiver/" class="lib-link">C2 modem vs cellular receiver</a></p>
+      <p class="lib-lead">A drone is always asking one question: where am I? GPS usually answers it. When GPS cannot, another source has to. Here is how that works, step by step.</p><h2>1. The autopilot needs a position many times a second</h2><p>The autopilot is the small computer that flies the drone. To hold still or follow a route, it keeps comparing where the drone is with where it should be, then corrects the motors.</p><h2>2. Several sensors share the work</h2><p>Motion sensors feel every tilt and push. A compass gives direction. An air-pressure sensor gives height. GPS gives a place on the map. Software blends them, trusting each one for what it does best. This blending is called sensor fusion.</p><h2>3. When GPS drops out, small errors grow</h2><p>The other sensors can carry on for a while, but they only know how the drone has moved. Each tiny mistake is added to the last one. After some minutes the drone may be far from where it believes it is.</p><h2>4. A second true position stops the growth</h2><p>What is missing is a source that says where the drone is on the map, without GPS. With one, the autopilot can correct itself again and again, and the errors stay small.</p><figure class="lib-fig"><svg viewBox="0 0 400 300" role="img" aria-label="Relative position drifts away from the true route. Absolute position stays close to it."><g fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M20 62C120 48 250 72 380 58" stroke="#94A3B8" stroke-dasharray="1 7"/><path d="M20 62C120 52 240 92 380 126" stroke="#FF7A45"/><path d="M20 232C120 218 250 242 380 228" stroke="#94A3B8" stroke-dasharray="1 7"/><path d="M20 232C60 218 90 238 130 222S200 246 250 238 330 240 380 226" stroke="#00E5FF"/></g><circle cx="380" cy="126" r="5" fill="#FF7A45"/><circle cx="380" cy="226" r="5" fill="#00E5FF"/><g font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="15" fill="#E2E8F0"><text x="20" y="24">Relative position: errors add up</text><text x="20" y="194">Absolute position: errors stay small</text></g></svg><figcaption>Dotted line: the real route. Colored line: where the drone thinks it is.</figcaption></figure><h2>5. The drone also has to know whom to trust</h2><p>If GPS and the second source disagree, something is wrong. That comparison is how a drone can notice <a href="/drone-delivery-navigation/gps-spoofing-detection/" class="lib-link">spoofing</a>, where GPS looks healthy but is false. The autopilot can then warn the operator, carry on with the good source, or land.</p><h2>What ATSMUS AIR does</h2><p><a href="/gps-denied-navigation/" class="lib-link">ATSMUS AIR</a> is that second source. It listens to the cellular signals already around the drone and gives the autopilot an absolute position. It transmits nothing, needs no SIM card, and works at night and in fog.</p><h2>Common questions</h2><ul><li><strong>How long can a drone fly on motion sensors alone?</strong> It depends on the sensors and on how much error you accept. For small drones it is usually a short time.</li><li><strong>Is a camera enough?</strong> Often, in daylight over ground with visible detail. At night, in fog or over water it may not be.</li><li><strong>Do we need to change our autopilot?</strong> ATSMUS AIR is an add-on that works with leading autopilots.</li><li><strong>Can we see technical details?</strong> Yes, under NDA. <a class="lib-link" href="/contact/">Request access</a>.</li></ul>
     </article>
-    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/gps-denied-navigation/flight-test-results/">Flight test results</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/glossary/">Glossary</a><a href="/technology/airt-ray-tracing/">AIRT ray tracing</a><a href="/gps-denied-navigation/contested-pnt-comparison/">Contested PNT comparison</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GNSS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Passive Drone Detection Radar</a><a href="/glossary/">Glossary</a></nav></aside>
+    <aside class="lib-side"><nav class="lib-box" aria-label="Next"><h2>Next</h2><a href="/gps-denied-navigation/contested-pnt-comparison/">GPS alternatives compared</a></nav><nav class="lib-box" aria-label="Related"><h2>Related</h2><a href="/drone-delivery-navigation/gps-spoofing-detection/">GPS spoofing</a><a href="/gps-denied-navigation/flight-test-results/">Flight tests</a><a href="/glossary/">Glossary</a></nav><nav class="lib-box" aria-label="Technology library"><h2>Technology library</h2><a href="/technology/">Technology</a><a href="/gps-denied-navigation/">GPS-denied navigation</a><a href="/drone-delivery-navigation/">Drone delivery</a><a href="/passive-drone-detection-radar/">Drone detection radar</a><a href="/glossary/">Glossary</a></nav></aside>
   </div>
   <section class="lib-cta"><div class="lib-wrap"><h2>Request a technical briefing</h2><a class="lib-pill" href="/contact/">Request access →</a></div></section>
   </main>

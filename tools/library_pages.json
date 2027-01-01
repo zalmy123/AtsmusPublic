@@ -7,262 +7,262 @@
   "wave": 1,
   "url": "/technology/",
   "source": "All three decks",
-  "title": "Technology Library: GPS-Denied PNT & Passive C-UAS | ATSMUS",
-  "meta": "How ATSMUS turns the cellular signals already on the air into UAS positioning that works without GPS, and zero-emission passive drone detection.",
-  "h1": "ATSMUS Technology Library",
+  "title": "Drone Navigation and Detection Library | ATSMUS",
+  "meta": "Plain guides to flying drones without GPS, GPS jamming and spoofing, drone rules and drone detection, from the ATSMUS team.",
+  "h1": "ATSMUS technology library",
   "blocks": [
    {
     "t": "lead",
-    "h": "ATSMUS uses the public cellular broadcast signals already on the air to navigate without GPS and to detect drones without emitting. POSITION / DETECT / PROTECT."
+    "h": "Plain guides to two questions: how does a drone stay on course when GPS fails, and how do you notice a drone that should not be there?"
    },
    {
-    "t": "p",
-    "h": "<strong>For UAS teams and OEMs operating in GNSS-denied airspace.</strong> ATSMUS AIR is a passive SDR that turns cellular signals into absolute position when GNSS is jammed, spoofed or denied. → <a href=\"#gps-denied-navigation\" data-pl>GPS-denied navigation for UAS</a> · <a href=\"#how-it-works\" data-pl>How it works</a> · <a href=\"#flight-test-results\" data-pl>Flight test results</a> · <a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a> · <a href=\"#contested-pnt-comparison\" data-pl>Contested PNT comparison</a>"
+    "t": "h3",
+    "h": "Flying without GPS"
    },
    {
-    "t": "p",
-    "h": "<strong>For drone delivery operators.</strong> GPS-grade positioning when GPS can't be trusted: passive cellular positioning and GNSS integrity monitoring. → <a href=\"#drone-delivery-navigation\" data-pl>Assured navigation for drone delivery</a> · <a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing detection</a> · <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a> · <a href=\"#c2-modem-vs-cellular-receiver\" data-pl>C2 modem vs cellular receiver</a> · <a href=\"#hub-coverage-study\" data-pl>Free hub coverage study</a>"
+    "t": "ul",
+    "items": [
+     {
+      "h": "<a href=\"#contested-pnt-comparison\" data-pl>GPS-denied drone navigation: every method compared</a>. Start here.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#how-it-works\" data-pl>How a drone finds its position without GPS</a>. The basics.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing and jamming</a>. What they are and how to notice them.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#non-cooperative-networks\" data-pl>Navigation on uncooperative networks</a>. Flying where no one has agreed to help.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#flight-test-results\" data-pl>Flight tests</a>. What has been flown, and how to judge a flight test.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a>. Our navigation backup for drones.",
+      "sub": []
+     }
+    ]
    },
    {
-    "t": "p",
-    "h": "<strong>For airspace, base and airport defense.</strong> PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing. → <a href=\"#passive-drone-detection-radar\" data-pl>Passive Drone Detection Radar</a> · <a href=\"#fiber-optic-drone-detection\" data-pl>Fiber-optic drone detection</a> · <a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a> · <a href=\"#airport-drone-detection\" data-pl>Airport drone detection</a>"
+    "t": "h3",
+    "h": "Drone delivery"
    },
    {
-    "t": "p",
-    "h": "<strong>For base counter-surveillance.</strong> <a href=\"#imsi-catcher-detection\" data-pl>SENTINEL</a>: perimeter detection of rogue cellular base stations. → <a href=\"#imsi-catcher-detection\" data-pl>SENTINEL</a>"
+    "t": "ul",
+    "items": [
+     {
+      "h": "<a href=\"#drone-delivery-navigation\" data-pl>Navigation for drone delivery</a>. Where GPS fails a delivery drone.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>. What the rules ask about GPS.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#c2-modem-vs-cellular-receiver\" data-pl>Modem or separate receiver?</a> Two ways to use cellular signals.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#hub-coverage-study\" data-pl>Free coverage study</a>. See coverage at flight height.",
+      "sub": []
+     }
+    ]
    },
    {
-    "t": "p",
-    "h": "<strong>Technology and resources.</strong> <a href=\"#airt-ray-tracing\" data-pl>AIRT ray tracing and the 4D coverage database</a> · <a href=\"#glossary\" data-pl>Glossary</a> · <a href=\"#news\" data-pl>News and coverage</a>"
+    "t": "h3",
+    "h": "Drone detection and site security"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<a href=\"#how-passive-radar-works\" data-pl>How drone detection works</a>. Seven methods compared.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#fiber-optic-drone-detection\" data-pl>Fiber-optic drones</a>. Why radio detectors miss them.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#airport-drone-detection\" data-pl>Airport drone detection</a>. Working close to runways.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#passive-drone-detection-radar\" data-pl>ATSMUS PDDR</a>. Our drone detection product.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#imsi-catcher-detection\" data-pl>ATSMUS SENTINEL</a>. Finding fake cell towers.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Reference"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<a href=\"#glossary\" data-pl>Glossary</a>. More than 50 terms in plain words.",
+      "sub": []
+     },
+     {
+      "h": "<a href=\"#airt-ray-tracing\" data-pl>Coverage planning</a>. Why coverage in the air differs from the street.",
+      "sub": []
+     }
+    ]
    }
   ],
   "next": "",
   "related": "",
-  "cta": "Request access to ATSMUS evaluation hardware"
+  "cta": "Request access to an ATSMUS evaluation unit"
  },
  {
   "n": 2,
   "id": "gps-denied-navigation",
-  "short": "GNSS-denied navigation",
+  "short": "GPS-denied navigation",
   "parent": "technology",
   "wave": 1,
   "url": "/gps-denied-navigation/",
   "source": "AIR deck p.1–4, 8, 12–14; Delivery deck p.8 (MAVLink output)",
-  "title": "GPS-Denied Navigation for UAS: Passive Cellular PNT | ATSMUS",
-  "meta": "ATSMUS AIR: a receive-only SDR that computes absolute position from cellular signals when GPS or any GNSS is jammed, spoofed or denied. Zero emissions.",
-  "h1": "Passive cellular positioning for UAS in GNSS-denied airspace",
+  "title": "GPS-Denied Navigation for Drones | ATSMUS AIR",
+  "meta": "ATSMUS AIR keeps drones on course when GPS is jammed, spoofed or unavailable. A compact, receive-only add-on that works with leading autopilots.",
+  "h1": "GPS-denied navigation for drones",
   "blocks": [
    {
     "t": "lead",
-    "h": "GPS-denied (more precisely, GNSS-denied) navigation means keeping an accurate position when GPS and the other satellite systems (Galileo, GLONASS, BeiDou) are jammed, spoofed or blocked. ATSMUS AIR does it with an independent source: the cellular signals already on the air. Zero emissions. Supports operations in non-cooperating telecom networks."
-   },
-   {
-    "t": "p",
-    "h": "ATSMUS AIR is an alternative PNT (alt-PNT) source for an assured PNT (A-PNT) architecture: it complements anti-jam GPS, inertial and vision navigation rather than replacing them. → <a href=\"#contested-pnt-comparison\" data-pl>Contested PNT comparison</a>"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "At a glance",
-      ""
-     ],
-     [
-      "RF emissions",
-      "None: receive-only SDR"
-     ],
-     [
-      "SIM / operator agreement",
-      "None needed"
-     ],
-     [
-      "Signals used",
-      "Public, unencrypted cellular broadcast signals (LTE/5G)"
-     ],
-     [
-      "Output",
-      "X, Y, Z plus integrity flag; GNSS-equivalent over MAVLink to PX4 and ArduPilot"
-     ],
-     [
-      "Flight result",
-      "8.9 m over active route sections; helicopter flight, 400–600 m"
-     ],
-     [
-      "Status",
-      "TRL 6 completed 10/2026; TRL 7 flight trials planned 05/2027"
-     ]
-    ]
+    "h": "ATSMUS keeps UAVs and autonomous vehicles on course when GPS is jammed, spoofed or unavailable. ATSMUS AIR is a compact onboard add-on that gives a drone a second source of position from the cellular signals around it."
    },
    {
     "t": "h3",
-    "h": "The need: UAS navigation breaks in real-world conditions"
+    "h": "What you get"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>GNSS:</strong> jammed or spoofed by hostile and friendly emitters. Degraded by multipath in dense urban terrain.",
+      "h": "<strong>Independent of GPS.</strong> A second source of position when satellite navigation cannot be trusted.",
       "sub": []
      },
      {
-      "h": "<strong>Vision and optical flow:</strong> fails in fog, smoke, dust and darkness, at transit altitude, and over water, snow, desert and canopy.",
+      "h": "<strong>Absolute position.</strong> It says where the drone is on the map, so errors do not keep growing with distance.",
+      "sub": []
+     },
+     {
+      "h": "<strong>No need to see the ground.</strong> Most GPS-free navigation relies on cameras. ATSMUS takes position from signals around you.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Works in poor visibility.</strong> It backs up camera-based navigation in fog, smoke, dust and darkness.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Receive-only.</strong> The unit transmits nothing, so it adds no radio emissions. It needs no SIM card.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Onboard add-on.</strong> A compact card mounted on the drone, prepared for the platform where needed.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Compatible.</strong> It works with leading autopilots.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Proven in the air.</strong> Flight-tested on helicopter and long-range routes.",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "The gap: connected drones carry cellular for commands, not for position"
+    "h": "When drones lose GPS"
    },
    {
     "t": "p",
-    "h": "Today the cellular modem is a datalink: command and control, telemetry and live video. Position still comes from GNSS fused with an IMU and optical flow. When GNSS is denied, the aircraft loses absolute position while surrounded by cellular signals."
-   },
-   {
-    "t": "p",
-    "h": "With ATSMUS AIR, the same public cellular broadcast signals become an independent positioning sensor. A receive-only SDR extracts timing and signal measurements and computes absolute position, without transmitting and without operator cooperation. ATSMUS AIR also works with drones that don't have modems and don't use cellular navigation."
+    "h": "GPS signals are weak by the time they reach the ground. Buildings and trees can block them, a cheap jammer can drown them out, and a spoofer can replace them with false ones. Cameras help, but they struggle at night, in fog, and over water, snow or sand. A drone that depends on only these two can lose its way."
    },
    {
     "t": "h3",
-    "h": "ATSMUS AIR: a passive SDR that turns cellular signals into absolute position"
+    "h": "Where it helps"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "Complements GNSS and vision navigation",
+      "h": "Long routes where small errors would add up",
       "sub": []
      },
      {
-      "h": "Receive-only: zero RF emissions, no SIM",
+      "h": "Flights at night or in bad weather",
       "sub": []
      },
      {
-      "h": "Fuses RF fingerprinting with TDOA (→ <a href=\"#how-it-works\" data-pl>How it works</a>)",
+      "h": "Cities, where buildings block and bounce satellite signals",
       "sub": []
      },
      {
-      "h": "Supports operations with non-cooperative networks (→ <a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a>)",
+      "h": "Areas where GPS interference is common",
       "sub": []
      },
      {
-      "h": "Drop-in alongside existing flight controllers",
+      "h": "Operators who have to show what happens when GPS fails",
       "sub": []
      }
     ]
    },
    {
+    "t": "p",
+    "h": "It complements GPS, cameras and inertial sensors instead of replacing them. See <a href=\"#contested-pnt-comparison\" data-pl>every method compared</a>."
+   },
+   {
     "t": "h3",
-    "h": "What this gives a UAS team"
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Passive and EMCON-compatible.</strong> Receive-only. Adds no electronic signature to the aircraft or the operator.",
+      "h": "<strong>What is GPS-denied navigation?</strong> Keeping a drone on course when GPS is blocked, jammed or spoofed. It is also called GNSS-denied navigation, because the same problem affects every satellite system.",
       "sub": []
      },
      {
-      "h": "<strong>Independent of visibility.</strong> Unaffected by darkness, smoke, fog or featureless ground, wherever cellular signals can be received.",
+      "h": "<strong>Does ATSMUS AIR transmit anything?</strong> No. It is receive-only.",
       "sub": []
      },
      {
-      "h": "<strong>Bounded error.</strong> Absolute fixes stop inertial and visual drift from growing over long transits.",
+      "h": "<strong>Does it need a SIM card or a contract with a mobile operator?</strong> No.",
       "sub": []
      },
      {
-      "h": "<strong>Works on foreign networks.</strong> No host-nation agreement, SIM card or verified tower list required.",
+      "h": "<strong>Which autopilots does it work with?</strong> It works with leading autopilots, such as PX4 and ArduPilot.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does it replace GPS?</strong> No. It is a second, independent source. The drone can compare the two and carry on when GPS cannot be trusted.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Where does it work?</strong> Where cellular signals can be received at flight height, by day or night.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can we test it on our drone?</strong> Yes. Evaluation units and technical material are provided under NDA to qualified organizations. <a class=\"lib-link\" href=\"/contact/\">Request access</a>.",
       "sub": []
      }
     ]
-   },
-   {
-    "t": "h3",
-    "h": "Flight-proven"
-   },
-   {
-    "t": "p",
-    "h": "8.9 m accuracy measured over active route sections on a helicopter flight at 400–600 m altitude, Collingwood, Ontario; and a 400 km MAP-SLAM flight over British Columbia at 4,000 m on an uncooperative network. → <a href=\"#flight-test-results\" data-pl>Flight test results</a>"
-   },
-   {
-    "t": "h3",
-    "h": "Status and roadmap: TRL 6 achieved; TRL 7 flight trials in 2027"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Stage",
-      "Date",
-      "Status"
-     ],
-     [
-      "TRL 5",
-      "06/2026",
-      "Demonstrated GPS-grade positioning in driving and flying tests. Paid pilot with a tier-one customer completed."
-     ],
-     [
-      "TRL 6",
-      "10/2026",
-      "Completed: real-time performance on an airborne platform."
-     ],
-     [
-      "TRL 7",
-      "05/2027 (planned)",
-      "Flight trials: low-SWaP pre-production module in operational flight trials."
-     ],
-     [
-      "TRL 8",
-      "02/2028 (planned)",
-      "Production: production-ready SDR module."
-     ]
-    ]
-   },
-   {
-    "t": "p",
-    "h": "What we're looking for: a government test sponsor for TRL 7 trials; SWaP, interface and band requirements; independent benchmarking of our flight data; UAS OEM integration partners."
-   },
-   {
-    "t": "h3",
-    "h": "Questions"
-   },
-   {
-    "t": "ul",
-    "items": [
-     {
-      "h": "<strong>What is GPS-denied navigation?</strong> Keeping an accurate position when GNSS (GPS, Galileo, GLONASS, BeiDou) is jammed, spoofed or blocked. ATSMUS AIR does it with an independent source: the cellular signals already on the air.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Does ATSMUS AIR transmit anything?</strong> No. It is receive-only, with zero RF emissions and no SIM, so it is EMCON-compatible.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Does it need the mobile operator's cooperation?</strong> No. It uses the timing of publicly broadcast cellular network signals, never connects to the network, and maps unknown towers in flight with MAP-SLAM-TDOA.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Which flight stacks does it work with?</strong> It drops in alongside existing flight controllers and outputs a GNSS-equivalent position to PX4 and ArduPilot over MAVLink.",
-      "sub": []
-     },
-     {
-      "h": "<strong>What does it depend on?</strong> Cellular coverage. It works wherever cellular signals can be received, and it complements GNSS and vision navigation rather than replacing them.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "h3",
-    "h": "Is GPS-denied the same as GNSS-denied?"
-   },
-   {
-    "t": "p",
-    "h": "In practice, yes. GPS is the US satellite system; GNSS covers all of them, including Galileo, GLONASS and BeiDou. Jammers usually hit every constellation at once, so switching to another one is not a fix. That is why ATSMUS AIR uses cellular signals, which are independent of every GNSS."
    }
   ],
   "next": "How it works",
-  "related": "Contested PNT comparison, Passive Drone Detection Radar, AIRT ray tracing",
-  "cta": "Discuss a TRL 7 test sponsorship or OEM integration"
+  "related": "GPS alternatives compared, Drone delivery, Flight tests",
+  "cta": "Talk to us about your drone"
  },
  {
   "n": 3,
@@ -272,218 +272,169 @@
   "wave": 2,
   "url": "/gps-denied-navigation/how-it-works/",
   "source": "AIR deck p.5, 6, 10; Delivery deck p.8, 11, 18",
-  "title": "How Passive Cellular Positioning Works: Assisted-TDOA",
-  "meta": "From raw I/Q samples to X, Y, Z: how ATSMUS AIR fuses RF fingerprinting with TDOA, using AIRT ray tracing, to keep TDOA accuracy with fewer cells.",
-  "h1": "How passive cellular positioning works",
+  "title": "How a Drone Finds Its Position Without GPS | ATSMUS",
+  "meta": "How a drone knows where it is, what happens when GPS drops out, and how a second source of position keeps it on course. Explained in plain words.",
+  "h1": "How a drone finds its position without GPS",
   "blocks": [
    {
     "t": "lead",
-    "h": "ATSMUS AIR computes absolute position without GPS or any other GNSS, from public cellular broadcast signals by fusing two techniques, RF fingerprinting and TDOA, into one proprietary method: Assisted-TDOA. It listens only; it never transmits."
+    "h": "A drone is always asking one question: where am I? GPS usually answers it. When GPS cannot, another source has to. Here is how that works, step by step."
    },
    {
     "t": "h3",
-    "h": "Two techniques, each with a blind spot"
+    "h": "1. The autopilot needs a position many times a second"
    },
    {
-    "t": "table",
-    "rows": [
-     [
-      "Technique",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>",
-      "Strength",
-      "Blind spot"
-     ],
-     [
-      "RF fingerprinting",
-      "Matches measured signal levels against a precomputed coverage database",
-      "Wide coverage",
-      "Lower accuracy"
-     ],
-     [
-      "TDOA (time difference of arrival)",
-      "Locks onto cellular sync signals and measures time differences of arrival",
-      "High accuracy",
-      "A 3D fix needs four or more separated cells"
-     ]
-    ]
+    "t": "p",
+    "h": "The autopilot is the small computer that flies the drone. To hold still or follow a route, it keeps comparing where the drone is with where it should be, then corrects the motors."
    },
    {
     "t": "h3",
-    "h": "Assisted-TDOA keeps TDOA accuracy with fewer cells"
+    "h": "2. Several sensors share the work"
+   },
+   {
+    "t": "p",
+    "h": "Motion sensors feel every tilt and push. A compass gives direction. An air-pressure sensor gives height. GPS gives a place on the map. Software blends them, trusting each one for what it does best. This blending is called sensor fusion."
+   },
+   {
+    "t": "h3",
+    "h": "3. When GPS drops out, small errors grow"
+   },
+   {
+    "t": "p",
+    "h": "The other sensors can carry on for a while, but they only know how the drone has moved. Each tiny mistake is added to the last one. After some minutes the drone may be far from where it believes it is."
+   },
+   {
+    "t": "h3",
+    "h": "4. A second true position stops the growth"
+   },
+   {
+    "t": "p",
+    "h": "What is missing is a source that says where the drone is on the map, without GPS. With one, the autopilot can correct itself again and again, and the errors stay small."
+   },
+   {
+    "t": "fig",
+    "h": "<figure class=\"lib-fig\"><svg viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Relative position drifts away from the true route. Absolute position stays close to it.\"><g fill=\"none\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M20 62C120 48 250 72 380 58\" stroke=\"#94A3B8\" stroke-dasharray=\"1 7\"/><path d=\"M20 62C120 52 240 92 380 126\" stroke=\"#FF7A45\"/><path d=\"M20 232C120 218 250 242 380 228\" stroke=\"#94A3B8\" stroke-dasharray=\"1 7\"/><path d=\"M20 232C60 218 90 238 130 222S200 246 250 238 330 240 380 226\" stroke=\"#00E5FF\"/></g><circle cx=\"380\" cy=\"126\" r=\"5\" fill=\"#FF7A45\"/><circle cx=\"380\" cy=\"226\" r=\"5\" fill=\"#00E5FF\"/><g font-family=\"Plus Jakarta Sans,Arial,sans-serif\" font-size=\"15\" fill=\"#E2E8F0\"><text x=\"20\" y=\"24\">Relative position: errors add up</text><text x=\"20\" y=\"194\">Absolute position: errors stay small</text></g></svg><figcaption>Dotted line: the real route. Colored line: where the drone thinks it is.</figcaption></figure>"
+   },
+   {
+    "t": "h3",
+    "h": "5. The drone also has to know whom to trust"
+   },
+   {
+    "t": "p",
+    "h": "If GPS and the second source disagree, something is wrong. That comparison is how a drone can notice <a href=\"#gps-spoofing-detection\" data-pl>spoofing</a>, where GPS looks healthy but is false. The autopilot can then warn the operator, carry on with the good source, or land."
+   },
+   {
+    "t": "h3",
+    "h": "What ATSMUS AIR does"
+   },
+   {
+    "t": "p",
+    "h": "<a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> is that second source. It listens to the cellular signals already around the drone and gives the autopilot an absolute position. It transmits nothing, needs no SIM card, and works at night and in fog."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Wide coverage</strong> from RF fingerprinting",
+      "h": "<strong>How long can a drone fly on motion sensors alone?</strong> It depends on the sensors and on how much error you accept. For small drones it is usually a short time.",
       "sub": []
      },
      {
-      "h": "<strong>High accuracy</strong> from CIR-based TDOA timing",
+      "h": "<strong>Is a camera enough?</strong> Often, in daylight over ground with visible detail. At night, in fog or over water it may not be.",
       "sub": []
      },
      {
-      "h": "<strong>Fewer cells:</strong> AIRT ray-tracing predictions fill in for missing geometry (→ <a href=\"#airt-ray-tracing\" data-pl>AIRT ray tracing</a>)",
+      "h": "<strong>Do we need to change our autopilot?</strong> ATSMUS AIR is an add-on that works with leading autopilots.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can we see technical details?</strong> Yes, under NDA. <a class=\"lib-link\" href=\"/contact/\">Request access</a>.",
       "sub": []
      }
     ]
-   },
-   {
-    "t": "p",
-    "h": "Where the network's towers are unknown, MAP-SLAM-TDOA maps them in flight. → <a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a>"
-   },
-   {
-    "t": "h3",
-    "h": "Under the hood: from raw I/Q samples to X, Y, Z"
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>SDR, receive-only:</strong> wideband, multi-band cellular capture.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Grooming:</strong> I/Q balance, frequency and sample-rate offset correction.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Cellular sync:</strong> PSS, SSS, Cell-ID, CRS.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Channel estimation:</strong> CRS-based channel impulse response (CIR).",
-      "sub": []
-     },
-     {
-      "h": "<strong>Delay estimation:</strong> direct-path delay for each cell.",
-      "sub": []
-     },
-     {
-      "h": "<strong>AIRT RF modeler:</strong> 3D ray tracing over terrain and buildings.",
-      "sub": []
-     },
-     {
-      "h": "<strong>4D coverage database:</strong> a Kalman voxel per {X, Y, Z, cell}.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Location engine:</strong> non-linear correlator, tracker, IMU fusion, differential delays.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Output:</strong> X, Y, Z plus an integrity flag to the autopilot, GNSS-equivalent over MAVLink to PX4 and ArduPilot; raw measurements via API.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "p",
-    "h": "Hardware path: RF front end → FPGA/DSP → applications processor."
-   },
-   {
-    "t": "p",
-    "h": "ATSMUS AIR is receive-only. It uses the timing of publicly broadcast cellular network signals to estimate position. It never transmits, never connects to a network, and never decodes or stores user traffic, identities or communications content."
-   },
-   {
-    "t": "h3",
-    "h": "Why CIR timing matters"
-   },
-   {
-    "t": "p",
-    "h": "Among buildings, signals arrive by many paths. CIR-based timing picks the direct path out of the reflections, and the receiver measures at about 100 Hz, against 1–2 Hz for the coarse Timing Advance an onboard C2 modem reports. → <a href=\"#c2-modem-vs-cellular-receiver\" data-pl>C2 modem vs cellular receiver</a>"
    }
   ],
-  "next": "Flight test results",
-  "related": "Glossary, AIRT ray tracing, Contested PNT comparison",
+  "next": "GPS alternatives compared",
+  "related": "GPS spoofing, Flight tests, Glossary",
   "cta": "Request a technical briefing"
  },
  {
   "n": 4,
   "id": "flight-test-results",
-  "short": "Flight test results",
+  "short": "Flight tests",
   "parent": "gps-denied-navigation",
   "wave": 1,
   "url": "/gps-denied-navigation/flight-test-results/",
   "source": "AIR deck p.8, 13; PDDR deck p.17; Delivery deck p.15",
-  "title": "GPS-Denied Navigation Flight Test Results | ATSMUS AIR",
-  "meta": "ATSMUS AIR flight results: 8.9 m over active route sections on a helicopter flight at 400–600 m, plus a 400 km MAP-SLAM flight.",
-  "h1": "ATSMUS AIR flight test results",
+  "title": "GPS-Denied Navigation Flight Tests | ATSMUS AIR",
+  "meta": "ATSMUS AIR has been flight-tested on helicopter and long-range routes. Plus seven questions to ask about any GPS-denied navigation flight test.",
+  "h1": "Flight tests: proven in live flight",
   "blocks": [
    {
     "t": "lead",
-    "h": "ATSMUS AIR measured 8.9 m accuracy in real time over active route sections on a helicopter flight at 400–600 m altitude in Collingwood, Ontario, computing position independently of GPS and every other GNSS."
-   },
-   {
-    "t": "h3",
-    "h": "Flight test 1: Collingwood, Ontario"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Measure",
-      "Result"
-     ],
-     [
-      "Platform",
-      "Helicopter"
-     ],
-     [
-      "Altitude",
-      "400–600 m above ground"
-     ],
-     [
-      "Accuracy",
-      "8.9 m, measured over active route sections"
-     ],
-     [
-      "Position source",
-      "Cellular signals, independent of GNSS"
-     ]
-    ]
-   },
-   {
-    "t": "h3",
-    "h": "Flight test 2: British Columbia, unknown network"
+    "h": "ATSMUS AIR has been flight-tested on helicopter and long-range routes."
    },
    {
     "t": "p",
-    "h": "A 400 km MAP-SLAM flight at 4,000 m on an unknown, uncooperative network, locating towers on the fly. → <a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a>"
+    "h": "We share results with qualified organizations under NDA. <a class=\"lib-link\" href=\"/contact/\">Request access</a>."
    },
    {
     "t": "h3",
-    "h": "What has been shown, and what is next"
+    "h": "How to judge any GPS-denied flight test"
    },
    {
-    "t": "ul",
+    "t": "p",
+    "h": "A single accuracy number says little by itself. These questions tell you more:"
+   },
+   {
+    "t": "ol",
     "items": [
      {
-      "h": "<strong>TRL 5 (06/2026):</strong> GPS-grade positioning demonstrated in driving and flying tests; paid pilot with a tier-one customer completed.",
+      "h": "<strong>Was it a real flight?</strong> Simulation and road tests are useful, but flying is different.",
       "sub": []
      },
      {
-      "h": "<strong>TRL 6 (10/2026):</strong> real-time performance on an airborne platform.",
+      "h": "<strong>Was GPS really out of the solution?</strong> Ask how the test made sure that it was not used.",
       "sub": []
      },
      {
-      "h": "<strong>Next for military users and UAS OEMs:</strong> TRL 7 flight trials of the low-SWaP pre-production module, planned 05/2027.",
+      "h": "<strong>What was the result compared with?</strong> There has to be a trusted reference to measure against.",
       "sub": []
      },
      {
-      "h": "<strong>Next for delivery users:</strong> shadow-mode flights at 50–120 m above ground over a real delivery route.",
+      "h": "<strong>How long and how far?</strong> Drift hides in short flights.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Is the figure for the whole flight or for part of it?</strong> Both can be fair, if the report says which.",
+      "sub": []
+     },
+     {
+      "h": "<strong>What were the height, speed, ground and weather?</strong> Compare them with your own flights.",
+      "sub": []
+     },
+     {
+      "h": "<strong>What went wrong?</strong> Good test reports say so.",
       "sub": []
      }
     ]
    },
    {
+    "t": "h3",
+    "h": "Then test it on your own route"
+   },
+   {
     "t": "p",
-    "h": "We invite independent benchmarking of our flight data."
+    "h": "Fly the system in the background first, with GPS still in control, and compare the two afterward. The full steps are in our guide, <a href=\"#contested-pnt-comparison\" data-pl>every method compared</a>."
    }
   ],
-  "next": "Non-cooperative networks",
-  "related": "Assured navigation for drone delivery, How it works, Passive Drone Detection Radar",
-  "cta": "Request the flight data for independent benchmarking"
+  "next": "GPS alternatives compared",
+  "related": "GPS-denied navigation, How it works, Drone delivery",
+  "cta": "Ask us about our flight tests"
  },
  {
   "n": 5,
@@ -493,840 +444,569 @@
   "wave": 1,
   "url": "/drone-delivery-navigation/",
   "source": "Delivery deck p.1–4, 6–9, 12, 15, 17",
-  "title": "GPS Integrity & Backup Navigation for Drone Delivery",
-  "meta": "GPS-grade positioning when GPS can't be trusted: passive cellular positioning and GNSS integrity monitoring for delivery drones. No carrier, no SIM.",
-  "h1": "Assured navigation for drone delivery",
+  "title": "Backup Navigation for Drone Delivery | ATSMUS AIR",
+  "meta": "GPS can be blocked, jammed or spoofed along a delivery route. ATSMUS AIR gives delivery drones a backup position and a warning when GPS cannot be trusted.",
+  "h1": "Navigation for drone delivery",
   "blocks": [
    {
     "t": "lead",
-    "h": "GPS-grade positioning when GPS can't be trusted. ATSMUS AIR adds passive cellular positioning and GNSS integrity monitoring to a delivery drone. It transmits nothing and needs no carrier and no SIM. This also gives greater accuracy for item delivery, with or without fully functional GPS."
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "At a glance",
-      ""
-     ],
-     [
-      "Function",
-      "GNSS integrity monitor and fallback positioning"
-     ],
-     [
-      "RF emissions",
-      "None: receive-only"
-     ],
-     [
-      "SIM / carrier",
-      "None needed; hears every carrier at once"
-     ],
-     [
-      "Measurement rate",
-      "~100 Hz"
-     ],
-     [
-      "Output",
-      "Position and trust flag to PX4 and ArduPilot over MAVLink; raw measurements via API"
-     ],
-     [
-      "Evaluation pod install",
-      "Under 30 minutes, listen-only"
-     ],
-     [
-      "First step",
-      "<a href=\"#hub-coverage-study\" data-pl>Free hub coverage study</a>, 1–2 weeks"
-     ]
-    ]
+    "h": "Delivery drones depend on GPS where it is weakest: between buildings, close to the ground, next to busy roads. ATSMUS AIR adds a backup position and a warning when GPS cannot be trusted."
    },
    {
     "t": "h3",
-    "h": "Drone delivery is scaling from a few test sites to hundreds of hubs"
+    "h": "Drone delivery is growing fast"
+   },
+   {
+    "t": "p",
+    "h": "Every new hub is a new place with its own buildings, interference and neighbors. Operators have to show, again and again, that flights stay safe even when navigation gets worse."
+   },
+   {
+    "t": "h3",
+    "h": "Three ways GPS fails a delivery drone"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>A new safety case:</strong> show regulators that every new area is safe to fly, including when navigation degrades.",
+      "h": "<strong>Blocked.</strong> Buildings and trees hide satellites and bounce signals, often right at the drop zone.",
       "sub": []
      },
      {
-      "h": "<strong>A new coverage check:</strong> prove the control link works across the area at flight altitude, not just on the street.",
+      "h": "<strong>Jammed.</strong> A cheap plug-in jammer in a passing vehicle can disturb GPS nearby.",
       "sub": []
      },
      {
-      "h": "<strong>A new local approval:</strong> win over cities, neighbors and insurers, one site at a time.",
+      "h": "<strong>Spoofed.</strong> False signals pull the drone off course with no alarm. <a href=\"#gps-spoofing-detection\" data-pl>More about spoofing</a>.",
       "sub": []
      }
     ]
    },
    {
     "t": "p",
-    "h": "Every new hub is a new radio environment, and navigation has to be proven again."
+    "h": "Cameras help, but they struggle at night, in fog, rain and smoke, and over plain ground."
    },
    {
     "t": "h3",
-    "h": "The weak link: GPS reaches the ground weaker than background noise"
-   },
-   {
-    "t": "p",
-    "h": "GNSS from space arrives at about −130 dBm. Cellular signals arrive at −80 to −110 dBm: 100 to 100,000 times stronger, and denser where buildings are."
-   },
-   {
-    "t": "p",
-    "h": "Three ways GPS fails a delivery drone:"
+    "h": "The moments that matter"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Blocked:</strong> buildings and trees hide satellites and bounce signals, adding large position errors right at the drop zone.",
+      "h": "<strong>At the hub:</strong> vehicles, warehouses and radio noise, where every flight starts and ends.",
       "sub": []
      },
      {
-      "h": "<strong>Jammed:</strong> a cheap plug-in jammer in a passing vehicle can wipe out GPS across a neighborhood.",
+      "h": "<strong>On the way:</strong> long stretches where a small error has time to grow.",
       "sub": []
      },
      {
-      "h": "<strong>Spoofed (most dangerous):</strong> fake signals pull the drone off course with no alarm. It simply believes the wrong position. → <a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing detection</a>",
+      "h": "<strong>At the drop zone:</strong> roofs, trees and walls block the sky.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "What ATSMUS AIR adds"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Detect.</strong> It gives a second position, so a false or failing GPS stands out.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Alert.</strong> It warns the autopilot.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Continue.</strong> It keeps giving position, so the drone can finish, turn back or land safely.",
       "sub": []
      }
     ]
    },
    {
     "t": "p",
-    "h": "Cameras help, but they fail too: at night, in fog, rain and smoke, and over featureless ground."
+    "h": "It is receive-only and needs no SIM card. It works alongside GPS and cameras, and with leading autopilots."
    },
    {
     "t": "h3",
-    "h": "Every delivery has GPS-critical moments"
+    "h": "An easy way to start"
    },
    {
     "t": "ol",
     "items": [
      {
-      "h": "<strong>Hub:</strong> dense RF, vehicles and warehouses, right where every flight starts and ends.",
+      "h": "<strong><a href=\"#hub-coverage-study\" data-pl>Free coverage study</a>.</strong> We map cellular coverage at flight height around one hub.",
       "sub": []
      },
      {
-      "h": "<strong>Cruise (100–400 ft above ground):</strong> corridors near airports and military test ranges, where interference clusters.",
+      "h": "<strong>Background flights.</strong> The unit only listens while your drone flies as usual. You compare the results.",
       "sub": []
      },
      {
-      "h": "<strong>Drop zone:</strong> rooftops, trees and walls block the sky and bounce GPS signals.",
+      "h": "<strong>Integration.</strong> The position and the warning go to your autopilot.",
       "sub": []
      }
     ]
    },
    {
-    "t": "p",
-    "h": "Also new markets: regions abroad where GPS spoofing spillover is well documented. This applies to lowering, landing and hover-drop delivery designs alike."
-   },
-   {
     "t": "h3",
-    "h": "Our solution: a second, independent, robust measurement of where the drone is"
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>Detect:</strong> checks GPS against an independent cellular position, all the time.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Alert:</strong> flags jamming, degradation or spoofing to the autopilot.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Continue:</strong> holds GPS-grade position long enough to finish, divert or abort safely.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "p",
-    "h": "An integrity monitor and fallback positioning. Works alongside GNSS, RTK and cameras. Starts in listen-only shadow mode."
-   },
-   {
-    "t": "h3",
-    "h": "How ATSMUS AIR finds position"
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Listen:</strong> hears cellular broadcasts from every carrier at once. Receive-only radio. No SIM, no subscription, no carrier cooperation. Transmits nothing.",
+      "h": "<strong>Does it replace GPS?</strong> No. It checks GPS and takes over when GPS fails.",
       "sub": []
      },
      {
-      "h": "<strong>Measure:</strong> times the direct path from each tower, using differential time-of-arrival (TDOA) timing plus RF fingerprints from our 3D ray-tracing model (Assisted-TDOA). Unknown towers are mapped in flight (MAP-SLAM). → <a href=\"#how-it-works\" data-pl>How it works</a>",
+      "h": "<strong>Does it need a data plan?</strong> No. It has no SIM card.",
       "sub": []
      },
      {
-      "h": "<strong>Deliver:</strong> sends position and a trust flag to the autopilot: GNSS-equivalent output to PX4 and ArduPilot over MAVLink; raw measurements via API.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "p",
-    "h": "Anchorless out of the box: no surveyed towers and no ground equipment needed. An optional hub reference receiver tightens timing further at permanent sites."
-   },
-   {
-    "t": "h3",
-    "h": "Built for the places where GPS accuracy breaks down"
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>Cellular is strongest where GPS is weakest.</strong> Towers get denser as buildings do, and their signals arrive far stronger than satellite signals.",
+      "h": "<strong>Do we have to change the drone to try it?</strong> No. In the first two steps, nothing about how the drone flies changes.",
       "sub": []
      },
      {
-      "h": "<strong>3D ray tracing plus direct-path timing.</strong> Our AIRT model maps the buildings; CIR-based timing picks the direct path out of the reflections.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Every flight sharpens the map.</strong> Drones repeat the same routes. Flights with healthy GPS learn and cancel repeatable errors, at no extra flight cost.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "p",
-    "h": "Accuracy at 50–120 m above ground will be measured in pilot Phase 2. Flight-tested at altitude so far: 8.9 m on a helicopter flight at 400–600 m above ground. → <a href=\"#flight-test-results\" data-pl>Flight test results</a>"
-   },
-   {
-    "t": "h3",
-    "h": "Where ATSMUS fits among GPS backups"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Approach",
-      "Night and fog",
-      "Detects spoofing",
-      "Independent of GNSS",
-      "No extra service",
-      "Absolute position"
-     ],
-     [
-      "Camera / vision backup",
-      "Limited",
-      "Partial",
-      "Yes",
-      "Yes",
-      "Needs map"
-     ],
-     [
-      "Anti-jam antenna (CRPA)",
-      "Yes",
-      "Limited",
-      "No",
-      "Yes",
-      "Via GNSS"
-     ],
-     [
-      "Low-orbit satellite PNT",
-      "Yes",
-      "Partial",
-      "Yes",
-      "Subscription",
-      "Yes"
-     ],
-     [
-      "C2-modem cellular",
-      "Yes",
-      "Yes",
-      "Yes",
-      "Uses C2 SIM",
-      "Coarse"
-     ],
-     [
-      "ATSMUS AIR",
-      "Yes",
-      "Yes, 4 checks",
-      "Yes",
-      "Yes",
-      "GPS-grade"
-     ]
-    ]
-   },
-   {
-    "t": "p",
-    "h": "Simplified comparison of approach categories. ATSMUS adds an independent signal source; it complements cameras and anti-jam antennas rather than replacing them."
-   },
-   {
-    "t": "h3",
-    "h": "Start with one hub and one drone, with no change to your flight stack"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Phase",
-      "Length",
-      "What you get"
-     ],
-     [
-      "1. Hub coverage study",
-      "1–2 weeks, free",
-      "3D cellular coverage and geometry map of one hub at 50–120 m. Doubles as control-link (C2) coverage evidence for the area."
-     ],
-     [
-      "2. Shadow-mode flights",
-      "2–4 weeks",
-      "Evaluation pod (under 30 min to install) listens only. You get accuracy against your truth data and spoof-test results."
-     ],
-     [
-      "3. Integration",
-      "Paid",
-      "Trust flag and position feed into your autopilot, then the path to an embedded OEM module."
-     ]
-    ]
-   },
-   {
-    "t": "p",
-    "h": "One hub, one test aircraft, one engineering contact. Shadow mode first, then integrity monitor, then backup navigation."
-   },
-   {
-    "t": "h3",
-    "h": "Questions"
-   },
-   {
-    "t": "ul",
-    "items": [
-     {
-      "h": "<strong>Does it replace GPS?</strong> No. It is an integrity monitor and fallback that works alongside GNSS, RTK and cameras.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Does it need a data plan or carrier agreement?</strong> No. It is receive-only, needs no SIM, and hears every carrier at once.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Does it change our flight stack?</strong> Phases 1 and 2 change nothing; the pod only listens. Integration uses MAVLink to PX4 and ArduPilot.",
-      "sub": []
-     },
-     {
-      "h": "<strong>How does it help with <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>?</strong> It monitors GNSS in flight and provides 3D cellular coverage maps at flight altitude. → <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>",
+      "h": "<strong>Does it help with the rules?</strong> It helps you show what happens when GPS fails. See <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>.",
       "sub": []
      }
     ]
    }
   ],
-  "next": "GPS spoofing detection",
-  "related": "Free hub coverage study, C2 modem vs cellular receiver, Flight test results",
-  "cta": "Book a free hub coverage study"
+  "next": "GPS spoofing",
+  "related": "Free coverage study, Modem or receiver, Part 108 and SORA",
+  "cta": "Book a free coverage study"
  },
  {
   "n": 6,
   "id": "gps-spoofing-detection",
-  "short": "GPS spoofing detection",
+  "short": "GPS spoofing",
   "parent": "drone-delivery-navigation",
   "wave": 2,
   "url": "/drone-delivery-navigation/gps-spoofing-detection/",
   "source": "Delivery deck p.4, 7, 10–12",
-  "title": "GPS Spoofing Detection for Delivery Drones: 4 Checks",
-  "meta": "Spoofing is the most dangerous GPS failure: the drone believes the wrong position with no alarm. ATSMUS AIR runs four independent checks to catch it.",
-  "h1": "GPS and GNSS spoofing detection for delivery drones: four independent checks",
+  "title": "GPS Spoofing and Jamming: How Drones Detect It | ATSMUS",
+  "meta": "GPS spoofing gives a drone a false position with no alarm. How it differs from jamming, the warning signs, five ways to detect it and what to do next.",
+  "h1": "GPS spoofing and jamming: how a drone can tell",
   "blocks": [
    {
     "t": "lead",
-    "h": "ATSMUS AIR catches GPS spoofing with four independent checks: an independent cellular position, cellular network timing, tower RF fingerprints and a watch on the GNSS band itself. A spoofer fakes one sky of satellites; faking dozens of towers consistently is far harder."
+    "h": "Jamming takes GPS away. Spoofing replaces it with a lie. The second is more dangerous, because the drone keeps flying as if everything were fine."
    },
    {
     "t": "h3",
-    "h": "Why spoofing is the most dangerous failure"
-   },
-   {
-    "t": "p",
-    "h": "Spoofing is the most dangerous of the three ways GPS fails a delivery drone: fake signals pull the drone off course with no alarm. It simply believes the wrong position."
-   },
-   {
-    "t": "h3",
-    "h": "Four independent checks catch spoofing"
+    "h": "Jamming and spoofing side by side"
    },
    {
     "t": "table",
     "rows": [
      [
-      "Check",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
+      "",
+      "Jamming",
+      "Spoofing"
      ],
      [
-      "Position and velocity",
-      "GPS and the ATSMUS AIR track drift apart, exposing slow \"drag-off\" attacks."
+      "What happens",
+      "Noise drowns out the satellites",
+      "Fake signals imitate the satellites"
      ],
      [
-      "Time consistency",
-      "Cellular network timing is an independent clock a spoofer can't easily match."
+      "What the drone sees",
+      "No position, or a poor one",
+      "A normal-looking position that is wrong"
      ],
      [
-      "Tower fingerprints",
-      "RF fingerprints reject fake base stations before they reach the solution."
+      "Is there a warning?",
+      "Usually",
+      "Often not"
      ],
      [
-      "GNSS band watch",
-      "The same receiver watches the GNSS bands (L1/L5, used by GPS and Galileo) for the power and signal anomalies spoofers leave."
+      "Main danger",
+      "The drone loses its way",
+      "The drone is led somewhere else"
      ]
     ]
    },
    {
     "t": "h3",
-    "h": "What happens when a check fails"
+    "h": "Is it common?"
    },
    {
-    "t": "ol",
+    "t": "p",
+    "h": "It is rising. <a class=\"lib-link\" href=\"https://www.iata.org/en/pressroom/2025-releases/2025-06-18-01/\" rel=\"noopener\">IATA</a> reports that GPS signal loss events on aircraft grew 220% between 2021 and 2024. Small plug-in jammers on ordinary roads add to the problem, although they are illegal in many countries."
+   },
+   {
+    "t": "h3",
+    "h": "Warning signs"
+   },
+   {
+    "t": "ul",
     "items": [
      {
-      "h": "<strong>Detect:</strong> checks GPS against an independent cellular position, all the time.",
+      "h": "The position jumps, or slides while the drone is hovering",
       "sub": []
      },
      {
-      "h": "<strong>Alert:</strong> flags jamming, degradation or spoofing to the autopilot.",
+      "h": "Speed from GPS does not match speed from the motion sensors",
       "sub": []
      },
      {
-      "h": "<strong>Continue:</strong> holds GPS-grade position long enough to finish, divert or abort safely.",
+      "h": "The clock or the height changes suddenly",
+      "sub": []
+     },
+     {
+      "h": "All satellites seem equally strong",
+      "sub": []
+     },
+     {
+      "h": "Several drones in one area report the same wrong place",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "Questions"
+    "h": "Five general ways to detect it"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "<strong>Compare with a second position.</strong> A source that does not use satellites will not follow the lie. This also catches slow spoofing that moves the drone a little at a time.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Compare with motion sensors.</strong> Sudden jumps stand out.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Look at the signal itself.</strong> Many modern GPS receivers flag unusual strength or patterns.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Use signed signals.</strong> Some satellite services now add a digital signature that is hard to fake.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Use a smarter antenna.</strong> Real satellites are spread across the sky. A spoofer usually comes from one direction.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "No single check catches everything. Using more than one is the safest approach."
+   },
+   {
+    "t": "h3",
+    "h": "What the drone should do next"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "Stop trusting GPS.",
+      "sub": []
+     },
+     {
+      "h": "Warn the operator.",
+      "sub": []
+     },
+     {
+      "h": "Switch to the independent position.",
+      "sub": []
+     },
+     {
+      "h": "Finish, turn back or land, according to a plan agreed before the flight.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Where ATSMUS AIR helps"
+   },
+   {
+    "t": "p",
+    "h": "<a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> gives the drone a second position from cellular signals, independent of satellites. When the two disagree, the autopilot is warned and still has a position to fly with."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Can cameras detect spoofing?</strong> Partially. Vision backups help but fail at night, in fog, rain and smoke, and over featureless ground.",
+      "h": "<strong>Can a drone be spoofed without anyone noticing?</strong> Yes. A slow, careful spoof can look normal. A second position source is the clearest way to see it.",
       "sub": []
      },
      {
-      "h": "<strong>Does an anti-jam antenna (CRPA) stop spoofing?</strong> Its spoofing detection is limited, and its position still comes from GNSS.",
+      "h": "<strong>Can cameras detect spoofing?</strong> They can help in daylight over ground with visible detail. They are weaker at night and in fog.",
       "sub": []
      },
      {
-      "h": "<strong>Is the onboard C2 modem enough?</strong> It can detect problems, but its position is coarse and it fails with the C2 link. → <a href=\"#c2-modem-vs-cellular-receiver\" data-pl>C2 modem vs cellular receiver</a>",
+      "h": "<strong>Does an anti-jam antenna stop spoofing?</strong> It can reduce it, but the position still comes from satellites.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does using Galileo or GLONASS as well solve it?</strong> It raises the effort for the attacker. It does not remove the risk.",
       "sub": []
      }
     ]
    }
   ],
   "next": "Part 108 and SORA",
-  "related": "How it works, Glossary, Assured navigation for drone delivery",
-  "cta": "Run spoof tests in shadow mode on your aircraft"
+  "related": "GPS alternatives compared, Drone delivery, Glossary",
+  "cta": "Talk to us about spoofing"
  },
  {
   "n": 7,
   "id": "passive-drone-detection-radar",
-  "short": "Passive Drone Detection Radar",
+  "short": "Drone detection radar",
   "parent": "technology",
   "wave": 1,
   "url": "/passive-drone-detection-radar/",
   "source": "PDDR deck p.1, 5–9, 12–14, 16, 17, 21, 23, 25",
-  "title": "Passive Drone Detection Radar (LTE/5G) | ATSMUS PDDR",
-  "meta": "PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and catches drones RF detectors miss, like fiber-optic drones.",
-  "h1": "Passive Drone Detection Radar: detects the drones RF detectors miss",
+  "title": "Passive Drone Detection Radar | ATSMUS PDDR",
+  "meta": "ATSMUS PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing. For airports, substations and borders.",
+  "h1": "Passive drone detection radar",
   "blocks": [
    {
     "t": "lead",
-    "h": "PDDR detects drones by their echo of ordinary cell tower signals. It transmits nothing and detects drones that RF detectors miss, including fiber-optic and autonomous drones that send no radio signal. POSITION / DETECT / PROTECT."
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "At a glance",
-      ""
-     ],
-     [
-      "RF emissions",
-      "None: receive-only"
-     ],
-     [
-      "Signals used",
-      "Ordinary commercial cellular tower signals"
-     ],
-     [
-      "Detection",
-      "Range-Doppler map (cross-ambiguity function) and adaptive threshold"
-     ],
-     [
-      "Classification",
-      "Micro-Doppler classifier: drone, bird, vehicle (drone-vs-bird classification is a Phase 2 milestone)"
-     ],
-     [
-      "Form factors",
-      "Fence node (fixed), soldier kit (portable); battery-powered"
-     ],
-     [
-      "Mission",
-      "Detection-only"
-     ],
-     [
-      "Status",
-      "Phase 1: 2-channel X310 demonstrator"
-     ]
-    ]
+    "h": "ATSMUS PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing."
    },
    {
     "t": "h3",
-    "h": "What a defender needs, in seconds"
+    "h": "The problem"
+   },
+   {
+    "t": "p",
+    "h": "A small drone is hard to see and hard to hear. Many detectors listen for its radio, but some drones send no signal at all. Others fly a stored route by themselves. For those, you need to notice the drone, not its radio."
+   },
+   {
+    "t": "h3",
+    "h": "What PDDR gives you"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Detect early:</strong> find small, low-flying drones that broadcast no ID or flight plan, before they reach protected airspace.",
+      "h": "<strong>Finds quiet drones.</strong> It does not depend on the drone sending a radio signal.",
       "sub": []
      },
      {
-      "h": "<strong>Track continuously:</strong> hold the target through clutter, darkness, smoke, weather and urban terrain.",
+      "h": "<strong>Transmits nothing.</strong> It adds no signal to busy areas such as airports.",
       "sub": []
      },
      {
-      "h": "<strong>Respond decisively:</strong> give operators real-time position, heading, confidence and a classification cue.",
+      "h": "<strong>Day and night.</strong> It does not rely on light.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Detection only.</strong> It does not jam, touch or take over a drone.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Fits beside what you have.</strong> It can cue the cameras and people already on site.",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "The catch: an active radar sees silent drones, and gives itself away"
-   },
-   {
-    "t": "p",
-    "h": "Radar is the track backbone that cues cameras, classification and response. But a radar that transmits can be found and targeted. Loitering munitions have destroyed Western radars in Ukraine, including an IRIS-T battery's radar. A radar-homing seeker found on a downed Shahed drone in March 2026 cost $3,200: cheap enough to send at any radar that transmits.  PDDR makes that backbone silent, battery-powered and mobile."
-   },
-   {
-    "t": "h3",
-    "h": "What if the radar didn't need a transmitter?"
-   },
-   {
-    "t": "p",
-    "h": "Cell towers light up the sky all the time. PDDR listens to the tower directly and to the faint echo off a drone, then compares the two to get distance and speed. Nothing transmitted. No radar beam. It sees the drone, not its radio. → <a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
-   },
-   {
-    "t": "h3",
-    "h": "Why passive SDR radar"
+    "h": "Where it is used"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Passive operation:</strong> no transmitter, low power draw, runs on batteries, nothing to home on.",
+      "h": "<strong>Airports.</strong> Watching approaches without adding radio signals. <a href=\"#airport-drone-detection\" data-pl>More</a>.",
       "sub": []
      },
      {
-      "h": "<strong>Existing infrastructure:</strong> cellular base stations already cover the places where people, bases and fences are.",
+      "h": "<strong>Substations and power plants.</strong> Large sites with long fences.",
       "sub": []
      },
      {
-      "h": "<strong>Modular SDR platform:</strong> waveform, antennas, cancellation and tracking evolve in software, not by redesigning RF hardware.",
+      "h": "<strong>Borders.</strong> Long distances and few people.",
       "sub": []
      },
      {
-      "h": "<strong>Grows with the mission:</strong> start with one receiver. Add antennas for direction, towers for accuracy, nodes for wider coverage.",
+      "h": "<strong>Public sites.</strong> Places where many people gather.",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "Two ways to deploy"
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Form factor",
-      "Where",
-      "For"
-     ],
-     [
-      "Fence node (fixed)",
-      "On fences, masts and rooftops. Many low-cost nodes network into one picture of the perimeter.",
-      "Borders, bases, substations, airports"
-     ],
-     [
-      "Soldier kit (portable)",
-      "Backpack or tripod, battery-powered, set up in minutes. Emits nothing, so it draws no fire.",
-      "Outposts, squads, special forces"
-     ]
-    ]
-   },
-   {
-    "t": "p",
-    "h": "Runs on batteries. No power outlet, no generator, no cables. Working in minutes."
-   },
-   {
-    "t": "h3",
-    "h": "Status and roadmap"
-   },
-   {
-    "t": "p",
-    "h": "PDDR is in Phase 1: a 2-channel X310 demonstrator, building its measured detection dataset now."
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "Phase",
-      "What it delivers"
-     ],
-     [
-      "Phase 1, now",
-      "2-channel X310 demonstrator: several cellular towers at once, measured PD/PFA dataset, direct-path cancellation (4 methods), micro-Doppler characterization"
-     ],
-     [
-      "Phase 2, next",
-      "4-channel array + field pilot: bearing from the antenna array, perimeter pilot on a real fence line, drone vs bird classification"
-     ],
-     [
-      "Phase 3, then",
-      "Networked low-SWaP product: multi-site node network, fence and backpack versions"
-     ]
-    ]
-   },
-   {
-    "t": "h3",
-    "h": "Let's start with one perimeter"
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>Joint demonstration:</strong> PDDR on live cellular signals at your site, against your drones.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Perimeter pilot:</strong> networked fence nodes on a real perimeter, compared side by side with your existing sensors.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Deploy:</strong> fence networks and portable soldier kits on low-SWaP hardware.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "p",
-    "h": "We are looking for pilot partners, test sites and investors to move fast together."
-   },
-   {
-    "t": "h3",
-    "h": "Questions"
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Does PDDR jam or take down drones?</strong> No. It is detection-only: it senses and alerts, with nothing that touches the drone or the airspace.",
+      "h": "<strong>Does PDDR jam or take down drones?</strong> No. It only detects and alerts.",
       "sub": []
      },
      {
-      "h": "<strong>Which signals does it use?</strong> Ordinary commercial cellular carriers, several towers at once, not a design built around one special network like LTE450.",
+      "h": "<strong>Can it find a drone that sends no radio signal?</strong> That is what it is for. See <a href=\"#fiber-optic-drone-detection\" data-pl>fiber-optic drones</a>.",
       "sub": []
      },
      {
-      "h": "<strong>What if towers go dark in a war zone?</strong> PDDR can use towers across the border, several bands, and AIRT planning.",
+      "h": "<strong>How does it compare with other detectors?</strong> See <a href=\"#how-passive-radar-works\" data-pl>seven methods compared</a>.",
       "sub": []
      },
      {
-      "h": "<strong>Can it tell a drone from a bird?</strong> A micro-Doppler classifier separates drone, bird and vehicle; drone-vs-bird classification is a Phase 2 milestone.",
+      "h": "<strong>Can we see it at our site?</strong> <a class=\"lib-link\" href=\"/contact/\">Contact us</a> to discuss a demonstration.",
       "sub": []
      }
     ]
    }
   ],
-  "next": "Fiber-optic drone detection",
-  "related": "Airport drone detection, GNSS-denied navigation, AIRT ray tracing",
-  "cta": "Request a joint demonstration at your site"
+  "next": "Ways to detect drones",
+  "related": "Airport drone detection, Fiber-optic drones, GPS-denied navigation",
+  "cta": "Talk to us about your site"
  },
  {
   "n": 8,
   "id": "fiber-optic-drone-detection",
-  "short": "Fiber-optic drone detection",
+  "short": "Fiber-optic drones",
   "parent": "passive-drone-detection-radar",
   "wave": 1,
   "url": "/passive-drone-detection-radar/fiber-optic-drone-detection/",
   "source": "PDDR deck p.2, 3, 6, 8, 13, 25",
-  "title": "How to Detect Fiber-Optic Drones With No Radio Link",
-  "meta": "Fiber-optic FPV drones have no radio link to detect or jam. Passive radar sees the drone itself from the echo of cell tower signals, emitting nothing.",
-  "h1": "How to detect fiber-optic drones that send no radio signal",
+  "title": "How to Detect Fiber-Optic Drones | ATSMUS",
+  "meta": "Fiber-optic drones send no radio signal, so radio detectors miss them. What they are, why they are hard to find and which sensors can still see them.",
+  "h1": "How to detect fiber-optic drones",
   "blocks": [
    {
     "t": "lead",
-    "h": "Radar sees a fiber-optic drone's airframe, not its radio. PDDR is a passive radar: it sees the drone by its echo of ordinary cell tower signals and transmits nothing, so it gives an adversary nothing to home on."
+    "h": "A fiber-optic drone is steered through a hair-thin glass cable instead of a radio link. It sends no radio signal, so a radio detector has nothing to hear. You have to detect the drone itself."
    },
    {
     "t": "h3",
-    "h": "The deadliest drones send no radio signal"
+    "h": "What is a fiber-optic drone?"
    },
    {
     "t": "p",
-    "h": "Fiber-optic FPV drones are steered through a hair-thin glass cable. No radio link means nothing to detect and nothing to jam."
+    "h": "The drone carries a spool of very thin optical fiber and lets it out as it flies. Video and commands travel through the fiber. The link cannot be jammed, and the picture stays clear behind hills and buildings. The fiber limits how far it flies, adds weight and can snag or break."
    },
    {
     "t": "h3",
-    "h": "Silent drones went from niche to normal in two years"
+    "h": "Why common detectors miss it"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "24–32% of daily strike drones on Ukraine's whole front line are fiber-optic, by both sides (Ukrainian officials, April 2026).",
+      "h": "<strong>Radio detectors</strong> listen for a link that is not there.",
       "sub": []
      },
      {
-      "h": "374,000 fiber-optic drones were delivered to Ukraine's army in 2025 alone.",
+      "h": "<strong>Remote ID receivers</strong> only find drones that broadcast an ID.",
       "sub": []
      },
      {
-      "h": "Drone sightings over US military bases rose 82%, to 420 (DoD Inspector General).",
-      "sub": []
-     },
-     {
-      "h": "Copenhagen airport was closed by drones for about 4 hours in September 2025; Munich closed twice.",
+      "h": "<strong>Jammers</strong> have no control link to block.",
       "sub": []
      }
     ]
    },
    {
-    "t": "p",
-    "h": "Sources: RBC-Ukraine; Euromaidan Press; DoD IG via DefenseScoop (Jan 2026); AP; Atlantic Council (Feb 2026)."
-   },
-   {
     "t": "h3",
-    "h": "Every sensor today gives something up"
+    "h": "What can still find it"
    },
    {
     "t": "table",
     "rows": [
      [
       "Sensor",
-      "Sees silent drones",
-      "Night, fog, smoke",
-      "Hidden from enemy",
-      "Cost to cover a perimeter"
+      "Can it notice a fiber-optic drone?",
+      "Limits"
      ],
      [
-      "RF detector",
+      "Radio detector",
       "No",
-      "Yes",
-      "Yes",
-      "Low"
-     ],
-     [
-      "Jamming / EW",
-      "No effect",
-      "Yes",
-      "No, emits",
-      "Medium"
-     ],
-     [
-      "Camera / EO-IR",
-      "Short range",
-      "Weak",
-      "Yes",
-      "Medium"
-     ],
-     [
-      "Acoustic",
-      "Short range",
-      "Wind-masked",
-      "Yes",
-      "Low"
-     ],
-     [
-      "Human observer",
-      "Partly",
-      "No",
-      "Yes",
-      "High, not scalable"
+      "Nothing to hear"
      ],
      [
       "Active radar",
       "Yes",
-      "Yes",
-      "No, emits",
-      "High"
+      "It transmits, which may need a license and coordination"
      ],
      [
-      "PDDR passive radar",
+      "Passive radar",
       "Yes",
-      "Yes",
-      "Yes",
-      "Low (target)"
+      "Needs suitable signals in the area"
+     ],
+     [
+      "Camera",
+      "Yes, at short range",
+      "Fog, darkness and a narrow view"
+     ],
+     [
+      "Sound",
+      "Yes, at short range",
+      "Wind and traffic noise"
+     ],
+     [
+      "People",
+      "Sometimes",
+      "Cannot watch all the time"
      ]
     ]
    },
    {
     "t": "p",
-    "h": "Simplified comparison of sensor categories. Sources: Atsmus engineering review; FAA; DHS S&T."
+    "h": "A simplified comparison of types of sensor. <a href=\"#how-passive-radar-works\" data-pl>See the full guide</a>."
    },
    {
     "t": "h3",
-    "h": "How PDDR sees a drone with no radio"
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>Reference:</strong> PDDR listens to the cell tower directly.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Echo:</strong> it listens for the faint echo of the same signal off the drone.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Range and speed:</strong> comparing the two gives distance and speed on a range-Doppler map.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Classification:</strong> the propellers give the drone away: a micro-Doppler classifier separates drone, bird and vehicle.",
-      "sub": []
-     }
-    ]
+    "h": "The same goes for drones that fly themselves"
    },
    {
     "t": "p",
-    "h": "→ <a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
-   },
-   {
-    "t": "p",
-    "h": "PDDR is in Phase 1 (2-channel X310 demonstrator). Measuring FPV and Mavic-class targets early is part of that phase."
+    "h": "A drone on a stored route can also be silent. A site that relies only on radio detection has the same gap for both."
    },
    {
     "t": "h3",
-    "h": "Questions"
+    "h": "Where ATSMUS PDDR fits"
+   },
+   {
+    "t": "p",
+    "h": "<a href=\"#passive-drone-detection-radar\" data-pl>PDDR</a> detects small, low-flying drones, including ones that other detectors miss. It transmits nothing."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>What is a fiber-optic drone?</strong> An FPV drone steered through a hair-thin glass cable instead of a radio link.",
+      "h": "<strong>Can a fiber-optic drone be jammed?</strong> Its control link cannot, because it does not use radio.",
       "sub": []
      },
      {
-      "h": "<strong>Why can't RF detectors or jammers stop it?</strong> It sends no radio signal to detect, and jamming has no effect on it.",
+      "h": "<strong>Can radar see one?</strong> Yes. Radar looks for the drone, not for its signal.",
       "sub": []
      },
      {
-      "h": "<strong>Can radar detect it?</strong> Yes. Active radar can, but it emits and can be targeted. Passive radar sees it without emitting.",
+      "h": "<strong>Can you see the cable?</strong> Rarely. It is about as thin as a hair or fishing line.",
       "sub": []
      }
     ]
    }
   ],
-  "next": "How passive radar works",
-  "related": "Passive Drone Detection Radar, Airport drone detection, Glossary",
-  "cta": "Request a joint demonstration against your drones"
+  "next": "Ways to detect drones",
+  "related": "Drone detection radar, Airport drone detection, Glossary",
+  "cta": "Talk to us about drone detection"
  },
  {
   "n": 9,
@@ -1336,405 +1016,822 @@
   "wave": 2,
   "url": "/glossary/",
   "source": "All three decks; general industry definitions [REVIEW: Moshe checks every definition]",
-  "title": "GNSS-Denied PNT & Passive Radar Glossary | ATSMUS",
-  "meta": "Plain definitions for GNSS-denied navigation and passive drone detection: TDOA, Assisted-TDOA, MAP-SLAM, CIR, EMCON, bistatic radar, micro-Doppler.",
-  "h1": "Glossary: GNSS-denied navigation and passive drone detection",
+  "title": "Drone Navigation and Drone Detection Glossary | ATSMUS",
+  "meta": "54 drone terms in plain words: GPS-denied, GNSS, spoofing, PNT, BVLOS, Remote ID, Blue UAS, NDAA-compliant, SLAM, counter-UAS and more.",
+  "h1": "Glossary: drone navigation and drone detection",
   "blocks": [
    {
     "t": "lead",
-    "h": "Plain definitions of the terms behind GPS-denied (GNSS-denied) navigation, cellular positioning and passive drone detection. Each term links to the page that explains it."
+    "h": "54 terms in plain words, from A to Z."
    },
    {
     "t": "table",
     "rows": [
      [
       "Term",
-      "Definition",
-      "Links to"
+      "What it means",
+      "Read more"
      ],
      [
-      "GNSS",
-      "Global navigation satellite systems, including GPS, Galileo, GLONASS and BeiDou. Signals reach the ground at about −130 dBm, weaker than background noise.",
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>"
+      "Absolute position",
+      "A position on the map, such as latitude and longitude, that does not depend on where the drone started.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
      ],
      [
-      "PNT; A-PNT; alt-PNT",
-      "Positioning, navigation and timing; assured PNT keeps it trustworthy when GNSS is degraded; alternative PNT uses sources other than GNSS.",
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>"
+      "Acoustic detection",
+      "Finding drones by the sound of their propellers.",
+      "<a href=\"#how-passive-radar-works\" data-pl>Ways to detect drones</a>"
      ],
      [
-      "GNSS-denied",
-      "Airspace where GNSS is jammed, spoofed or blocked.",
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>"
+      "Assured PNT (A-PNT)",
+      "Positioning, navigation and timing that stay trustworthy even when satellite signals are attacked or lost.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
      ],
      [
-      "GPS-denied",
-      "Common US and DoD term for GNSS-denied. GPS is the US constellation; GNSS covers all of them. The two are used interchangeably in solicitations and requirements.",
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>"
-     ],
-     [
-      "Jamming",
-      "Overpowering GNSS signals so the receiver loses position.",
-      "<a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing detection</a>"
-     ],
-     [
-      "Spoofing",
-      "Fake signals that pull a receiver off course with no alarm: it simply believes the wrong position.",
-      "<a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing detection</a>"
-     ],
-     [
-      "Signals of opportunity (SoP)",
-      "Signals transmitted for another purpose, such as cellular broadcasts, used for positioning.",
+      "Autopilot",
+      "The onboard computer that keeps a drone steady and on its route. PX4 and ArduPilot are common open-source examples.",
       "<a href=\"#how-it-works\" data-pl>How it works</a>"
      ],
      [
-      "SDR",
-      "Software-defined radio: a radio whose signal processing runs in software. ATSMUS AIR is a receive-only SDR.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
+      "Blue UAS",
+      "A US government list of drones and parts that have been checked and approved for government buyers. It was started by the <a class=\"lib-link\" href=\"https://www.diu.mil/blue-uas\" rel=\"noopener\">Defense Innovation Unit</a>.",
+      "&nbsp;"
      ],
      [
-      "TDOA",
-      "Time difference of arrival: locks onto cellular sync signals and measures time differences of arrival. A 3D fix needs four or more separated cells.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "RF fingerprinting",
-      "Matches measured signal levels against a precomputed coverage database.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "Assisted-TDOA",
-      "ATSMUS's proprietary method: wide coverage from RF fingerprinting, high accuracy from CIR-based TDOA timing, and AIRT predictions that fill in for missing geometry, keeping TDOA accuracy with fewer cells.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "MAP-SLAM-TDOA",
-      "Simultaneously positioning the drone and mapping unknown cell sites, enhanced by MAP estimation.",
-      "<a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a>"
-     ],
-     [
-      "Non-cooperative network",
-      "A cellular network used with no host-nation agreement, SIM card or verified tower list.",
-      "<a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a>"
-     ],
-     [
-      "PSS / SSS",
-      "LTE primary and secondary synchronization signals, used to detect cells and their Cell-ID.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "CRS",
-      "LTE cell-specific reference signals, used for channel estimation.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "CIR",
-      "Channel impulse response: how a signal arrives over its direct and reflected paths; CIR-based timing picks the direct path out of the reflections.",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "AIRT",
-      "Atsmus AI Ray Tracing: ATSMUS's own RF propagation model over terrain and 3D buildings.",
-      "<a href=\"#airt-ray-tracing\" data-pl>AIRT ray tracing</a>"
-     ],
-     [
-      "4D coverage database",
-      "Every {X, Y, Z, cell} entry is its own Kalman filter, blending predictions with live measurements.",
-      "<a href=\"#airt-ray-tracing\" data-pl>AIRT ray tracing</a>"
-     ],
-     [
-      "Kalman filter",
-      "An estimator that blends predictions with measurements over time.",
-      "<a href=\"#airt-ray-tracing\" data-pl>AIRT ray tracing</a>"
-     ],
-     [
-      "EMCON",
-      "Emission control: limiting electronic emissions. Receive-only sensors add no electronic signature.",
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>"
-     ],
-     [
-      "CRPA",
-      "Controlled reception pattern antenna: an anti-jam GNSS antenna that nulls up to N-1 interferers.",
-      "<a href=\"#contested-pnt-comparison\" data-pl>Contested PNT comparison</a>"
-     ],
-     [
-      "INS / IMU",
-      "Inertial navigation system / inertial measurement unit; inertial error grows over time.",
-      "<a href=\"#contested-pnt-comparison\" data-pl>Contested PNT comparison</a>"
-     ],
-     [
-      "VIO / optical flow",
-      "Visual-inertial odometry: position from cameras and inertial sensors; error grows with distance.",
-      "<a href=\"#contested-pnt-comparison\" data-pl>Contested PNT comparison</a>"
-     ],
-     [
-      "SWaP",
-      "Size, weight and power.",
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>"
-     ],
-     [
-      "TRL",
-      "Technology readiness level, from 1 to 9.",
-      "<a href=\"#flight-test-results\" data-pl>Flight test results</a>"
-     ],
-     [
-      "C2 link",
-      "The command-and-control link between drone and operator.",
-      "<a href=\"#c2-modem-vs-cellular-receiver\" data-pl>C2 modem vs cellular receiver</a>"
+      "Bonded cellular",
+      "Joining several cellular connections into one, so video and commands keep flowing if one of them drops.",
+      "<a href=\"#c2-modem-vs-cellular-receiver\" data-pl>Modem or receiver</a>"
      ],
      [
       "BVLOS",
-      "Beyond visual line of sight.",
+      "Beyond visual line of sight: flying a drone farther than the pilot can see it.",
       "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>"
      ],
      [
-      "Part 108",
-      "The FAA's proposed rule for beyond-visual-line-of-sight drone operations.",
-      "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>"
+      "C2 link",
+      "Command and control link: the connection a pilot uses to steer and monitor a drone.",
+      "<a href=\"#c2-modem-vs-cellular-receiver\" data-pl>Modem or receiver</a>"
      ],
      [
-      "SORA / OSO #13",
-      "EASA's Specific Operations Risk Assessment; OSO #13 asks operators to identify outside services such as GNSS and monitor them in flight.",
-      "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>"
+      "Counter-UAS (C-UAS)",
+      "Systems that detect, track or stop unwanted drones.",
+      "<a href=\"#how-passive-radar-works\" data-pl>Ways to detect drones</a>"
      ],
      [
-      "Integrity monitoring",
-      "Continuously checking whether a navigation source can be trusted.",
-      "Drone delivery hub"
+      "CRPA",
+      "Controlled reception pattern antenna: an anti-jam GPS antenna that reduces signals from the direction of a jammer.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
      ],
      [
-      "C-UAS / counter-UAS",
-      "Systems that detect, track, classify or defeat unmanned aircraft.",
-      "<a href=\"#passive-drone-detection-radar\" data-pl>Passive Drone Detection Radar</a>"
+      "Dead reckoning",
+      "Estimating position from a known starting point using speed, direction and time. Errors grow as you go.",
+      "<a href=\"#how-it-works\" data-pl>How it works</a>"
      ],
      [
-      "Passive radar / passive bistatic radar",
-      "Radar that uses existing transmitters, such as cell towers, instead of its own; transmitter and receiver are in different places.",
-      "<a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
+      "Drift",
+      "The slow growth of position error when a system only measures movement.",
+      "<a href=\"#how-it-works\" data-pl>How it works</a>"
      ],
      [
-      "Range-Doppler map",
-      "A map of echoes by distance and speed.",
-      "<a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
-     ],
-     [
-      "Cross-ambiguity function",
-      "The computation that compares the direct signal with its echoes to build the range-Doppler map.",
-      "<a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
-     ],
-     [
-      "Direct-path cancellation",
-      "Removing the very strong direct cellular signal while keeping the far weaker drone echo.",
-      "<a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
-     ],
-     [
-      "Micro-Doppler",
-      "Small Doppler shifts from moving parts such as propellers, used to classify drone, bird and vehicle.",
-      "<a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
-     ],
-     [
-      "PD / PFA",
-      "Probability of detection / probability of false alarm.",
-      "<a href=\"#how-passive-radar-works\" data-pl>How passive radar works</a>"
+      "eLoran",
+      "A ground-based radio navigation system that uses strong, low-frequency signals. It can serve as a backup to GPS where stations exist.",
+      "&nbsp;"
      ],
      [
       "Fiber-optic drone",
-      "An FPV drone steered through a hair-thin glass cable instead of a radio link.",
-      "<a href=\"#fiber-optic-drone-detection\" data-pl>Fiber-optic drone detection</a>"
+      "A drone steered through a thin glass cable instead of a radio link.",
+      "<a href=\"#fiber-optic-drone-detection\" data-pl>Fiber-optic drones</a>"
+     ],
+     [
+      "FPV drone",
+      "First-person-view drone: the pilot flies by watching live video from the drone.",
+      "<a href=\"#fiber-optic-drone-detection\" data-pl>Fiber-optic drones</a>"
+     ],
+     [
+      "Geofencing",
+      "A virtual boundary that a drone is programmed not to cross.",
+      "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>"
+     ],
+     [
+      "GNSS",
+      "Global navigation satellite system: the general name for GPS, Galileo, GLONASS and BeiDou.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "GNSS-denied",
+      "A place or time where satellite navigation is blocked, jammed or cannot be trusted. Also called GPS-denied.",
+      "<a href=\"#gps-denied-navigation\" data-pl>GPS-denied navigation</a>"
+     ],
+     [
+      "GPS",
+      "Global Positioning System: the satellite navigation system run by the United States.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "GPS-denied",
+      "The everyday term for GNSS-denied. GPS is one of several satellite systems, and all of them can be affected at once.",
+      "<a href=\"#gps-denied-navigation\" data-pl>GPS-denied navigation</a>"
+     ],
+     [
+      "Ground control station",
+      "The computer, tablet or console used to plan and supervise a drone flight.",
+      "&nbsp;"
+     ],
+     [
+      "Group 3 UAS",
+      "A US size class for mid-size drones: under 1,320 pounds, flying below 18,000 feet and slower than 250 knots. Groups 1 and 2 are smaller, 4 and 5 larger.",
+      "&nbsp;"
      ],
      [
       "IMSI-catcher",
-      "A rogue cellular base station that imitates a real tower (also called a Stingray).",
+      "A fake cell tower that imitates a real one so that phones connect to it. Also called a Stingray.",
       "<a href=\"#imsi-catcher-detection\" data-pl>SENTINEL</a>"
+     ],
+     [
+      "IMU",
+      "Inertial measurement unit: the motion sensors that measure acceleration and rotation.",
+      "<a href=\"#how-it-works\" data-pl>How it works</a>"
+     ],
+     [
+      "INS",
+      "Inertial navigation system: works out position from motion sensors alone. Its error grows with time.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "Integrity monitoring",
+      "Checking all the time whether a source of position can be trusted, and warning when it cannot.",
+      "<a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing</a>"
+     ],
+     [
+      "ISR",
+      "Intelligence, surveillance and reconnaissance: gathering information about an area, often with cameras on drones.",
+      "&nbsp;"
+     ],
+     [
+      "Jamming",
+      "Radio noise that drowns out a signal, so the receiver loses it.",
+      "<a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing</a>"
+     ],
+     [
+      "LEO PNT",
+      "Navigation signals from satellites in low Earth orbit. They fly closer than GPS satellites, so their signals arrive stronger.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "LiDAR",
+      "A sensor that measures distance with laser light and builds a 3D picture of what is around it.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "Magnetic navigation",
+      "Finding position by matching small differences in the Earth's magnetic field to a map.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "MANET",
+      "Mobile ad hoc network: radios that connect directly to each other and pass messages along, with no fixed towers.",
+      "&nbsp;"
+     ],
+     [
+      "Multipath",
+      "When a signal bounces off buildings or ground and arrives by more than one path, which confuses the receiver.",
+      "<a href=\"#drone-delivery-navigation\" data-pl>Drone delivery</a>"
+     ],
+     [
+      "NDAA-compliant",
+      "A drone or part that meets US defense purchasing law, which restricts key components from certain countries, including China.",
+      "&nbsp;"
+     ],
+     [
+      "Optical flow",
+      "Estimating movement by watching how the ground shifts in a downward-facing camera.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "Part 108",
+      "The US aviation rule, proposed by the FAA in August 2025, for flying drones beyond visual line of sight.",
+      "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>"
+     ],
+     [
+      "Passive radar",
+      "Radar that detects objects without transmitting its own signal.",
+      "<a href=\"#how-passive-radar-works\" data-pl>Ways to detect drones</a>"
+     ],
+     [
+      "PNT",
+      "Positioning, navigation and timing: where you are, how to get where you are going, and what time it is.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "Receive-only",
+      "A device that listens but never transmits.",
+      "<a href=\"#gps-denied-navigation\" data-pl>GPS-denied navigation</a>"
+     ],
+     [
+      "Relative position",
+      "A position measured from the starting point. It drifts unless something corrects it.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "Remote ID",
+      "A kind of digital license plate: the drone broadcasts its identity and location while it flies. <a class=\"lib-link\" href=\"https://www.faa.gov/uas/getting_started/remote_id\" rel=\"noopener\">The FAA requires it</a> for most registered drones in the US.",
+      "<a href=\"#how-passive-radar-works\" data-pl>Ways to detect drones</a>"
+     ],
+     [
+      "RF detector",
+      "A sensor that finds drones by listening for their radio signals.",
+      "<a href=\"#how-passive-radar-works\" data-pl>Ways to detect drones</a>"
+     ],
+     [
+      "RTK",
+      "Real-time kinematic: a method that uses a nearby reference station to make satellite positions accurate to a few centimeters. It still needs satellites.",
+      "&nbsp;"
+     ],
+     [
+      "SATCOM",
+      "Satellite communication: sending commands, video or data through satellites. It is a data link, not a source of position.",
+      "&nbsp;"
+     ],
+     [
+      "Sensor fusion",
+      "Blending several sensors so that each covers the weak points of the others.",
+      "<a href=\"#how-it-works\" data-pl>How it works</a>"
+     ],
+     [
+      "SLAM",
+      "Simultaneous localization and mapping: building a map and finding your place in it at the same time.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "SORA",
+      "Specific Operations Risk Assessment: the method European authorities use to judge the risk of a drone operation.",
+      "<a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>"
+     ],
+     [
+      "Spoofing",
+      "False signals that make a receiver report the wrong position, often with no warning.",
+      "<a href=\"#gps-spoofing-detection\" data-pl>GPS spoofing</a>"
+     ],
+     [
+      "SWaP",
+      "Size, weight and power: what a piece of equipment costs a drone in space, load and battery.",
+      "&nbsp;"
+     ],
+     [
+      "Terrain-relative navigation",
+      "Finding position by matching the ground below to a stored map.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
+     ],
+     [
+      "UAV, UAS and drone",
+      "A UAV is the aircraft. A UAS is the whole system: aircraft, controller and links. \"Drone\" is the everyday word for either.",
+      "&nbsp;"
+     ],
+     [
+      "UGV",
+      "Unmanned ground vehicle: a robot vehicle that drives on land.",
+      "&nbsp;"
+     ],
+     [
+      "USV",
+      "Unmanned surface vessel: a robot boat.",
+      "&nbsp;"
+     ],
+     [
+      "Visual-inertial odometry (VIO)",
+      "Working out movement by combining a camera with motion sensors.",
+      "<a href=\"#contested-pnt-comparison\" data-pl>GPS alternatives compared</a>"
      ]
     ]
    }
   ],
   "next": "",
   "related": "",
-  "cta": "Request a technical briefing"
+  "cta": "Have a question? Talk to us"
  },
  {
   "n": 10,
   "id": "non-cooperative-networks",
-  "short": "Non-cooperative networks",
+  "short": "Uncooperative networks",
   "parent": "gps-denied-navigation",
   "wave": 3,
   "url": "/gps-denied-navigation/non-cooperative-networks/",
   "source": "AIR deck p.7; PDDR deck p.17; Delivery deck p.19",
-  "title": "Navigation on Non-Cooperative Networks: MAP-SLAM-TDOA",
-  "meta": "ATSMUS AIR maps unknown cell towers in flight with MAP-SLAM-TDOA, so it navigates on foreign networks with no host-nation agreement, SIM or tower list.",
-  "h1": "No tower database? MAP-SLAM-TDOA maps the towers in flight",
+  "title": "Navigation on Uncooperative Cellular Networks | ATSMUS",
+  "meta": "Can a drone navigate with cellular signals when the network owner is not involved? What an uncooperative network is, why it matters and what to ask.",
+  "h1": "Navigation on uncooperative networks",
   "blocks": [
    {
     "t": "lead",
-    "h": "ATSMUS AIR navigates without GPS on cellular networks it has no agreement with and no tower database for. It positions the drone and maps the unknown cell sites at the same time, so it works on foreign networks with no host-nation agreement, SIM card or verified tower list."
+    "h": "An uncooperative network is one whose owner has not agreed to help you, and may not know you are there. ATSMUS AIR works on uncooperative networks. No support from the network owner is needed, and performance improves further when network data is available."
    },
    {
     "t": "h3",
-    "h": "Three parts"
+    "h": "Why it matters"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>SLAM:</strong> simultaneously position the drone and map the unknown cell sites.",
+      "h": "<strong>Borders.</strong> A route may cross areas served by different operators, or different countries.",
       "sub": []
      },
      {
-      "h": "<strong>MAP estimation:</strong> enhances SLAM with a tower-likelihood prior from GridMapper.",
+      "h": "<strong>Speed.</strong> There is no contract to negotiate before the first flight.",
       "sub": []
      },
      {
-      "h": "<strong>GridMapper:</strong> uses AIRT to reverse-engineer operator network planning into a tower-likelihood prior.",
+      "h": "<strong>Independence.</strong> Your navigation does not stop because an account or a subscription does.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Privacy.</strong> A receive-only unit does not register with the network.",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "Proven at range"
+    "h": "Connecting is different from listening"
    },
    {
     "t": "p",
-    "h": "A 400 km MAP-SLAM flight over British Columbia at 4,000 m on an uncooperative network, locating towers on the fly. → <a href=\"#flight-test-results\" data-pl>Flight test results</a>"
+    "h": "A phone or modem has to be accepted by the network: it needs a SIM, an account and a connection. A receive-only unit does not connect. It never joins the network, and it does not read calls, messages or user data."
    },
    {
     "t": "h3",
-    "h": "Why it matters to operators"
+    "h": "What to ask a supplier"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "Does it need a SIM card or an account?",
+      "sub": []
+     },
+     {
+      "h": "Does it need the operator's help or data?",
+      "sub": []
+     },
+     {
+      "h": "Does it transmit?",
+      "sub": []
+     },
+     {
+      "h": "What happens when you fly into an area with a different operator?",
+      "sub": []
+     },
+     {
+      "h": "How do you check coverage at flight height before you go?",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Works on foreign networks:</strong> no host-nation agreement, SIM card or verified tower list required.",
+      "h": "<strong>Does ATSMUS AIR connect to the network?</strong> No. It is receive-only.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does it listen to calls or messages?</strong> No. It does not read or store user communications.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does it work without any cellular signal?</strong> No. It needs cellular signals along the route. <a href=\"#airt-ray-tracing\" data-pl>Coverage can be checked before the flight</a>.",
       "sub": []
      }
     ]
    }
   ],
-  "next": "Contested PNT comparison",
-  "related": "How it works, SENTINEL, AIRT ray tracing",
-  "cta": "Discuss operations on foreign networks"
+  "next": "GPS alternatives compared",
+  "related": "How it works, Modem or receiver, Coverage planning",
+  "cta": "Talk to us about where you fly"
  },
  {
   "n": 11,
   "id": "contested-pnt-comparison",
-  "short": "Contested PNT comparison",
+  "short": "GPS alternatives compared",
   "parent": "gps-denied-navigation",
   "wave": 2,
   "url": "/gps-denied-navigation/contested-pnt-comparison/",
   "source": "AIR deck p.9",
-  "title": "CRPA vs INS vs Vision vs Cellular for GPS-Denied UAS",
-  "meta": "Where passive cellular positioning fits beside anti-jam GPS (CRPA), tactical INS, optical flow/VIO and cellular TDOA, and the main dependency of each.",
-  "h1": "Where ATSMUS AIR fits alongside existing contested-PNT options",
+  "title": "GPS-Denied Drone Navigation: Every Method Compared",
+  "meta": "How drones navigate when GPS is jammed or spoofed: nine methods compared, which one fits which job, how to test a system and a buyer checklist.",
+  "h1": "GPS-denied drone navigation: every method compared",
   "blocks": [
    {
     "t": "lead",
-    "h": "Each contested-PNT option has a main dependency. ATSMUS AIR adds a bounded-error, absolute position from cellular signals that complements anti-jam GPS, inertial and vision navigation rather than replacing them."
+    "h": "A drone without GPS can still know where it is. It needs a second source of position that does not come from satellites. This guide compares nine ways to get one, shows which fits which job, and explains how to test a system before you rely on it."
+   },
+   {
+    "t": "h3",
+    "h": "The short answer"
+   },
+   {
+    "t": "p",
+    "h": "No single method covers every flight. Most reliable designs pair two kinds. One tracks movement from moment to moment, such as inertial sensors or cameras. The other gives a true position on the map, such as cellular signals or terrain matching. The first keeps the flight smooth. The second stops small errors from growing."
+   },
+   {
+    "t": "h3",
+    "h": "What does GPS-denied mean?"
+   },
+   {
+    "t": "p",
+    "h": "GPS-denied means that a drone cannot get a satellite position, or cannot trust the one it has. GPS is the American system. GNSS is the general name that also covers Galileo, GLONASS and BeiDou, so people say GNSS-denied for the same problem. There are three causes:"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Blocked.</strong> Buildings, trees, hills or a roof hide the satellites, or bounce their signals so the position is off.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Jammed.</strong> Radio noise drowns out the satellite signals. The receiver loses its position, and the pilot usually sees a warning.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Spoofed.</strong> Fake signals give the receiver a wrong position. Often nothing looks wrong, which makes this the most dangerous case. <a href=\"#gps-spoofing-detection\" data-pl>More about GPS spoofing</a>.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "This is no longer rare. <a class=\"lib-link\" href=\"https://www.iata.org/en/pressroom/2025-releases/2025-06-18-01/\" rel=\"noopener\">IATA</a> reports that GPS signal loss events on aircraft rose 220% between 2021 and 2024. Switching to another satellite system seldom solves it, because a jammer often covers several of them at once."
+   },
+   {
+    "t": "h3",
+    "h": "Absolute and relative position: the difference that matters most"
+   },
+   {
+    "t": "p",
+    "h": "<strong>Relative position</strong> answers the question \"how far have I moved since I started?\" It is like walking through a dark house and counting steps. It works for a while, but every small mistake is carried into the next step."
+   },
+   {
+    "t": "p",
+    "h": "<strong>Absolute position</strong> answers the question \"where am I on the map?\" It is like reading a street sign. Each reading stands on its own, so an old mistake does not follow you."
+   },
+   {
+    "t": "fig",
+    "h": "<figure class=\"lib-fig\"><svg viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Relative position drifts away from the true route. Absolute position stays close to it.\"><g fill=\"none\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M20 62C120 48 250 72 380 58\" stroke=\"#94A3B8\" stroke-dasharray=\"1 7\"/><path d=\"M20 62C120 52 240 92 380 126\" stroke=\"#FF7A45\"/><path d=\"M20 232C120 218 250 242 380 228\" stroke=\"#94A3B8\" stroke-dasharray=\"1 7\"/><path d=\"M20 232C60 218 90 238 130 222S200 246 250 238 330 240 380 226\" stroke=\"#00E5FF\"/></g><circle cx=\"380\" cy=\"126\" r=\"5\" fill=\"#FF7A45\"/><circle cx=\"380\" cy=\"226\" r=\"5\" fill=\"#00E5FF\"/><g font-family=\"Plus Jakarta Sans,Arial,sans-serif\" font-size=\"15\" fill=\"#E2E8F0\"><text x=\"20\" y=\"24\">Relative position: errors add up</text><text x=\"20\" y=\"194\">Absolute position: errors stay small</text></g></svg><figcaption>Dotted line: the real route. Colored line: where the drone thinks it is.</figcaption></figure>"
+   },
+   {
+    "t": "p",
+    "h": "A long flight without GPS needs an absolute source somewhere in the design. Without one, the error keeps growing until the drone lands or finds a landmark."
+   },
+   {
+    "t": "h3",
+    "h": "Nine ways to navigate without trusting GPS"
+   },
+   {
+    "t": "p",
+    "h": "<strong>1. Inertial navigation (INS).</strong> Motion sensors measure acceleration and rotation, and software adds them up into a position. It needs no light and no outside signal, so nothing can jam it. The weakness is drift: tiny sensor errors are added up too. This <a class=\"lib-link\" href=\"https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-696.html\" rel=\"noopener\">Cambridge introduction to inertial navigation</a> explains why. Small, low-cost sensors drift quickly. Better ones cost and weigh more."
+   },
+   {
+    "t": "p",
+    "h": "<strong>2. Cameras and optical flow (visual-inertial odometry).</strong> The drone watches how the ground moves beneath it and combines that with its motion sensors. It is light, cheap and accurate over short distances. It struggles at night, in fog, smoke and dust, and over water, snow or sand, where there is little to track."
+   },
+   {
+    "t": "p",
+    "h": "<strong>3. SLAM, building a map while flying.</strong> The drone maps what its camera or laser scanner sees and finds itself in that map. <a class=\"lib-link\" href=\"https://arxiv.org/abs/2007.11898\" rel=\"noopener\">ORB-SLAM3</a> is a well-known open-source example. SLAM is strong indoors and around structures. Laser scanners work in the dark, but <a class=\"lib-link\" href=\"https://arxiv.org/abs/2305.16129\" rel=\"noopener\">rain, snow and fog add noise</a> to what they measure."
+   },
+   {
+    "t": "p",
+    "h": "<strong>4. Terrain and image matching.</strong> The drone compares what it sees, or the height of the ground below, with a map it already carries. This gives an absolute position. It needs an up-to-date map and ground with recognizable features."
+   },
+   {
+    "t": "p",
+    "h": "<strong>5. Cellular signals.</strong> Cell towers already cover most of the places where people live and work. A drone can use their signals as a position source that has nothing to do with satellites. It gives an absolute position, by day or night and in fog or smoke. It depends on having cellular signals along the route."
+   },
+   {
+    "t": "p",
+    "h": "<strong>6. Anti-jam antennas (CRPA).</strong> These special antennas reduce noise from the direction of a jammer so the GPS receiver can keep working. They protect GPS and do not replace it. They need a view of the sky, and they add size, power and cost."
+   },
+   {
+    "t": "p",
+    "h": "<strong>7. Low-orbit navigation satellites.</strong> New satellites fly much closer to Earth, so their signals arrive stronger and are harder to drown out. Several companies are launching them now. Check what coverage and which receivers are available before you plan around them."
+   },
+   {
+    "t": "p",
+    "h": "<strong>8. Magnetic navigation.</strong> The Earth's magnetic field differs slightly from place to place. A sensitive magnetometer can match those differences to a map. It cannot be jammed from far away. It needs good magnetic maps and careful shielding from the drone's own motors."
+   },
+   {
+    "t": "p",
+    "h": "<strong>9. Star navigation.</strong> A camera finds known stars and works out direction, and with other sensors, position. It is proven on spacecraft and high-flying aircraft. Clouds and daylight limit it, so it is rare on small drones."
+   },
+   {
+    "t": "h3",
+    "h": "All nine compared"
    },
    {
     "t": "table",
     "rows": [
      [
-      "",
-      "Anti-jam GPS (CRPA)",
-      "Tactical INS",
-      "Optical flow / VIO",
-      "Standard cellular TDOA (needs dense cellular coverage: 4+ cells)",
-      "ATSMUS AIR"
+      "Method",
+      "Position",
+      "Night",
+      "Fog or smoke",
+      "Does GPS jamming stop it?",
+      "Error grows with distance?",
+      "Main limit"
      ],
      [
-      "Resists GNSS jamming / spoofing",
-      "Partial: nulls up to N-1 interferers",
+      "Inertial (INS)",
+      "Relative",
       "Yes",
       "Yes",
+      "No",
       "Yes",
-      "Yes"
+      "Drift"
      ],
      [
-      "Night, smoke, fog",
+      "Cameras (VIO)",
+      "Relative",
+      "Limited",
+      "Poor",
+      "No",
       "Yes",
-      "Yes",
-      "Degrades",
-      "Yes",
-      "Yes"
+      "Needs light and visible detail"
      ],
      [
-      "Water, snow, desert, altitude",
-      "Yes",
-      "Yes",
-      "Degrades",
-      "Needs 4+ cells",
-      "Yes, in cellular coverage"
+      "SLAM",
+      "Relative, local map",
+      "Laser: yes",
+      "Weaker",
+      "No",
+      "Less when it revisits places",
+      "Needs structure around it"
      ],
      [
-      "Long-range error",
-      "Bounded",
-      "Grows over time",
-      "Grows with distance",
-      "Bounded",
-      "Bounded"
+      "Terrain matching",
+      "Absolute",
+      "Depends on sensor",
+      "Depends on sensor",
+      "No",
+      "No",
+      "Needs a map and varied ground"
      ],
      [
-      "Emits RF",
+      "Cellular signals",
+      "Absolute",
+      "Yes",
+      "Yes",
+      "No",
+      "No",
+      "Needs cellular signals on the route"
+     ],
+     [
+      "Anti-jam antenna",
+      "Absolute, from GPS",
+      "Yes",
+      "Yes",
+      "Resists it, up to a point",
+      "No",
+      "Still depends on GPS; size and cost"
+     ],
+     [
+      "Low-orbit satellites",
+      "Absolute",
+      "Yes",
+      "Yes",
+      "Harder to jam",
+      "No",
+      "Still being deployed"
+     ],
+     [
+      "Magnetic",
+      "Absolute, with a map",
+      "Yes",
+      "Yes",
+      "No",
+      "No",
+      "Maps and motor noise"
+     ],
+     [
+      "Stars",
+      "Direction, position with other sensors",
+      "Clear sky",
       "No",
       "No",
       "No",
-      "No",
-      "No"
-     ],
-     [
-      "Fewer than 4 cells or unknown towers",
-      "n/a",
-      "n/a",
-      "n/a",
-      "Under 4 cells: fails (SLAM-TDOA: limited)",
-      "Yes"
-     ],
-     [
-      "Main dependency",
-      "Sky view, larger SWaP",
-      "High cost",
-      "Visible texture",
-      "Tower database",
-      "Cellular coverage"
+      "Clouds and daylight"
      ]
     ]
    },
    {
     "t": "p",
-    "h": "Simplified comparison of approach categories, from ATSMUS engineering review."
+    "h": "This is a simplified comparison of types of technology, not of specific products. Real results depend on the equipment, the route and the way the parts are combined."
    },
    {
     "t": "h3",
-    "h": "Reading the table"
+    "h": "Which method fits which job?"
+   },
+   {
+    "t": "table",
+    "rows": [
+     [
+      "Job",
+      "What usually goes wrong",
+      "A sensible mix"
+     ],
+     [
+      "Drone delivery in towns",
+      "GPS bounces off buildings and is weakest at the drop zone",
+      "GPS, cameras for landing, cellular as an independent check"
+     ],
+     [
+      "Power line and pipeline inspection",
+      "Long routes over plain ground, sometimes near interference",
+      "Inertial for smooth flight, cellular or terrain matching to stop drift"
+     ],
+     [
+      "Borders and coastlines",
+      "Long distances, darkness, and water with nothing to look at",
+      "Inertial with an absolute source that does not need light"
+     ],
+     [
+      "Airfields and critical sites",
+      "Interference has to be noticed at once",
+      "GPS with an independent position that raises an alarm when they disagree"
+     ],
+     [
+      "Emergency response",
+      "Smoke, dust and darkness",
+      "Inertial and laser close in, cellular for position in the wider area"
+     ],
+     [
+      "Inside buildings and tunnels",
+      "No satellites, and weak outside signals",
+      "SLAM with inertial"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "h": "For delivery, see <a href=\"#drone-delivery-navigation\" data-pl>navigation for drone delivery</a>. For the rules, see <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>."
+   },
+   {
+    "t": "h3",
+    "h": "A buyer's checklist"
+   },
+   {
+    "t": "p",
+    "h": "Ask these questions of any supplier, including us:"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "Does it give an absolute position, a relative one, or both?",
+      "sub": []
+     },
+     {
+      "h": "What does it depend on, and what happens when that is missing?",
+      "sub": []
+     },
+     {
+      "h": "Does it work at night, in fog, in smoke and over water?",
+      "sub": []
+     },
+     {
+      "h": "How does it tell the autopilot that its own position is getting worse?",
+      "sub": []
+     },
+     {
+      "h": "How does it notice spoofing, and what does the drone do next?",
+      "sub": []
+     },
+     {
+      "h": "Does it transmit anything?",
+      "sub": []
+     },
+     {
+      "h": "Does it need a SIM card, a subscription, a map or a survey first?",
+      "sub": []
+     },
+     {
+      "h": "How much weight and power does it add?",
+      "sub": []
+     },
+     {
+      "h": "Which autopilots does it work with, and what has to change?",
+      "sub": []
+     },
+     {
+      "h": "Has it flown on a real aircraft? Can you test it on yours?",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "How to test a system before you rely on it"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "<strong>Set the target first.</strong> Decide how far off is acceptable for your job, and for how long.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Fly in the background.</strong> Record the new position next to GPS while GPS still flies the drone. Nothing about the flight changes.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Cover the real route.</strong> Include the lowest, darkest, foggiest and emptiest parts, not only the test field.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Take GPS away in software.</strong> Cut the GPS input to the autopilot instead of jamming the air. In the US, using a jammer is <a class=\"lib-link\" href=\"https://www.fcc.gov/general/jammer-enforcement\" rel=\"noopener\">generally illegal</a>.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Test the changeover.</strong> Problems often appear at the moment the drone switches from one source to the other.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Fake a slow error.</strong> Shift the GPS input a few meters at a time in simulation and see how soon the system notices.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Write down the limits.</strong> A supplier who can say where a system does not work is easier to trust.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Where ATSMUS AIR fits"
+   },
+   {
+    "t": "p",
+    "h": "ATSMUS AIR is a compact onboard add-on that gives a drone an absolute position from cellular signals. It is receive-only: it transmits nothing and needs no SIM card. It works at night and in fog, smoke and dust, and it works with leading autopilots. It complements cameras and inertial sensors instead of replacing them. It has been flight-tested on helicopter and long-range routes. <a href=\"#gps-denied-navigation\" data-pl>See ATSMUS AIR</a>."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>INS and VIO drift.</strong> Their error grows; absolute fixes stop inertial and visual drift from growing over long transits.",
+      "h": "<strong>Can a drone fly without GPS?</strong> Yes. It needs another source of position, such as inertial sensors, cameras, maps or cellular signals. Longer flights need at least one absolute source.",
       "sub": []
      },
      {
-      "h": "<strong>CRPA still depends on GNSS.</strong> It nulls up to N-1 interferers, and its main dependencies are sky view and larger SWaP.",
+      "h": "<strong>What is the best alternative to GPS for drones?</strong> It depends on the job. Cameras are good for landing and close work. Inertial sensors keep flight smooth. Cellular signals and terrain matching give a true position over distance. Most good designs combine two or more.",
       "sub": []
      },
      {
-      "h": "<strong>Standard cellular TDOA needs four or more cells and a tower database.</strong> Assisted-TDOA keeps TDOA accuracy with fewer cells; MAP-SLAM-TDOA maps unknown towers in flight. → <a href=\"#how-it-works\" data-pl>How it works</a>",
+      "h": "<strong>What is the difference between jamming and spoofing?</strong> Jamming blocks the signal, so the receiver loses its position. Spoofing sends a false signal, so the receiver reports a wrong position as if it were right.",
       "sub": []
      },
      {
-      "h": "<strong>ATSMUS AIR depends on cellular coverage.</strong> It complements the other layers rather than replacing them.",
+      "h": "<strong>Does another satellite system fix the problem?</strong> Not usually. Galileo, GLONASS and BeiDou use similar weak signals on nearby frequencies, so one jammer can affect several systems.",
+      "sub": []
+     },
+     {
+      "h": "<strong>What is assured PNT?</strong> PNT means positioning, navigation and timing. Assured PNT means those stay trustworthy even when satellite signals are attacked or lost, usually by using more than one source and checking them against each other.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does cellular navigation need a SIM card or internet?</strong> ATSMUS AIR needs neither. It only receives. Products built on a cellular modem usually do need a SIM.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does cellular navigation work everywhere?</strong> No. It works where cellular signals can be received at flight height. A coverage check before the first flight shows where that is.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can cellular signals be jammed too?</strong> Any radio signal can be blocked at close range. Cellular signals reach the ground much stronger than satellite signals and come from many towers, so blocking all of them is harder. This is one more reason to combine methods.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Will inertial sensors alone be enough?</strong> For seconds or a few minutes, often yes. For a long flight the error keeps growing, so another source has to correct it.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Do anti-jam antennas replace a backup?</strong> No. They help GPS survive, but the position still comes from GPS. A backup gives a position when GPS is gone.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Do drone rules require a backup to GPS?</strong> The proposed US rule, Part 108, asks operators not to lose control when an outside signal such as GPS gets worse. <a href=\"#part-108-sora-requirements\" data-pl>See what it asks</a>.",
       "sub": []
      }
     ]
    }
   ],
-  "next": "GNSS-denied navigation hub",
-  "related": "C2 modem vs cellular receiver, GPS spoofing detection, Glossary",
-  "cta": "Share your SWaP, interface and band requirements"
+  "next": "GPS spoofing",
+  "related": "GPS-denied navigation, Part 108 and SORA, Glossary",
+  "cta": "Talk to us about your platform"
  },
  {
   "n": 12,
@@ -1744,13 +1841,13 @@
   "wave": 1,
   "url": "/drone-delivery-navigation/part-108-sora-requirements/",
   "source": "Delivery deck p.5, 13, 14; Part 108 status from UAV Coach (17 Nov 2026) and the Federal Register NPRM (7 Aug 2025)",
-  "title": "Part 108 & SORA GNSS Requirements for Drone Delivery",
-  "meta": "What proposed FAA Part 108 and EASA SORA 2.5 ask about navigation and C2 coverage when GNSS degrades, and how passive cellular positioning helps.",
+  "title": "Part 108 and SORA: GPS Rules for Drone Delivery | ATSMUS",
+  "meta": "What the proposed FAA Part 108 and EASA SORA 2.5 ask about GPS failure and control links for drones, in plain words, with the current status.",
   "h1": "New rules ask: what happens when GPS fails?",
   "blocks": [
    {
     "t": "p",
-    "h": "<strong>Last updated:</strong> December 30, 2026. <strong>Status:</strong> The FAA proposed Part 108 in August 2025. White House (OIRA) review of the final rule concluded on December 22, 2026. The final rule had not been published as of December 24, 2026. This page describes the proposal and is updated the day the final rule is published."
+    "h": "<strong>Last updated:</strong> January 1, 2027. <strong>Status:</strong> The FAA proposed Part 108 in August 2025. White House (OIRA) review of the final rule concluded on December 22, 2026. The final rule had not been published as of December 24, 2026. This page describes the proposal and is updated the day the final rule is published."
    },
    {
     "t": "h3",
@@ -1767,17 +1864,17 @@
      [
       "US · Part 108 · navigation",
       "Hold position, keep control: keep accurate position, and don't lose control when an outside signal like GPS degrades.",
-      "Detects the fault and holds a safe track."
+      "A backup position and a warning when GPS cannot be trusted."
      ],
      [
       "US · Part 108 · C2 coverage",
       "Check the link first: confirm the control link works across an area before flying there.",
-      "3D cellular coverage maps at flight altitude."
+      "Coverage maps at flight height."
      ],
      [
       "Europe · SORA 2.5 · OSO #13",
       "Monitor outside services: identify services like GNSS and monitor them for problems in flight.",
-      "Continuous GPS integrity monitoring."
+      "Compares GPS with a second position in flight."
      ]
     ]
    },
@@ -1828,7 +1925,7 @@
    },
    {
     "t": "p",
-    "h": "Tower antennas tilt down toward streets and phones. At drone height, a drone rides weak side lobes and hears many towers interfering at once. AIRT maps coverage in 3D, at any altitude, before you fly. → <a href=\"#hub-coverage-study\" data-pl>Free hub coverage study</a>"
+    "h": "Tower antennas point down toward streets and phones, so coverage in the air is different. AIRT, our planning tool, shows coverage at flight height before you fly. → <a href=\"#hub-coverage-study\" data-pl>Free coverage study</a>"
    },
    {
     "t": "h3",
@@ -1852,103 +1949,143 @@
     ]
    }
   ],
-  "next": "C2 modem vs cellular receiver",
-  "related": "GPS spoofing detection, Free hub coverage study, Glossary",
+  "next": "Modem or receiver",
+  "related": "GPS spoofing, Free coverage study, Glossary",
   "cta": "Book a free hub coverage study for your safety case"
  },
  {
   "n": 13,
   "id": "c2-modem-vs-cellular-receiver",
-  "short": "C2 modem vs cellular receiver",
+  "short": "Modem or receiver",
   "parent": "drone-delivery-navigation",
   "wave": 3,
   "url": "/drone-delivery-navigation/c2-modem-vs-cellular-receiver/",
   "source": "Delivery deck p.11",
-  "title": "C2 Modem vs Dedicated Cellular Receiver for Drones | ATSMUS",
-  "meta": "Why not use the onboard C2 cellular modem for positioning? Carriers, SIM, emissions, timing, measurement rate, GNSS monitoring and failure coupling compared.",
-  "h1": "Why not just use the onboard C2 modem?",
+  "title": "Cellular Modem or Separate Receiver for Drones? | ATSMUS",
+  "meta": "Many drones already carry a cellular modem. Can it also give position when GPS fails? The difference between a modem and a receive-only unit.",
+  "h1": "Why not just use the modem already on the drone?",
   "blocks": [
    {
     "t": "lead",
-    "h": "The onboard C2 modem is attached to one carrier, needs a SIM, transmits, reports coarse Timing Advance at 1–2 Hz and fails with the C2 link. The ATSMUS AIR receiver hears all carriers at once, is receive-only, measures raw direct-path timing at about 100 Hz and stays independent of the C2 link."
+    "h": "Many drones carry a cellular modem for video and commands. It is fair to ask whether it could also give position when GPS fails. It can help, but it does a different job, and it puts two critical functions into one part."
+   },
+   {
+    "t": "h3",
+    "h": "Two parts, two jobs"
    },
    {
     "t": "table",
     "rows": [
      [
       "",
-      "Onboard C2 cellular modem",
-      "ATSMUS AIR receiver"
+      "Cellular modem",
+      "ATSMUS AIR"
      ],
      [
-      "Carriers",
-      "The one it's attached to",
-      "All carriers at once"
+      "Main job",
+      "Carries video, commands and data",
+      "Gives position"
      ],
      [
-      "SIM / data plan",
-      "Required",
-      "None"
+      "SIM card and data plan",
+      "Needed",
+      "Not needed"
      ],
      [
-      "RF emissions",
       "Transmits",
-      "Receive-only, zero emissions"
+      "Yes",
+      "No, receive-only"
      ],
      [
-      "Timing measurement",
-      "Coarse (Timing Advance)",
-      "Raw CIR, direct-path timing"
+      "Has to join a network",
+      "Yes",
+      "No"
      ],
      [
-      "Measurement rate",
-      "1–2 Hz",
-      "~100 Hz"
+      "If the control link fails",
+      "Position from the modem is lost too",
+      "Keeps working on its own"
      ],
      [
-      "GNSS band monitoring",
-      "No",
-      "L1/L5 RF monitoring"
-     ],
-     [
-      "Failure coupling",
-      "Fails with the C2 link",
-      "Independent of the C2 link"
+      "Works when GPS is gone",
+      "Usually only a rough location",
+      "That is what it is for"
      ]
     ]
    },
    {
+    "t": "h3",
+    "h": "Why keeping them apart is safer"
+   },
+   {
     "t": "p",
-    "h": "Modem-based cellular positioning is starting to appear, which shows the need is real. ATSMUS is the independent, higher-precision layer."
+    "h": "Losing the control link and losing position at the same moment is the worst case. If one part does both jobs, one fault can cause it. Separate parts fail separately. Safety reviewers call this avoiding a common point of failure."
+   },
+   {
+    "t": "h3",
+    "h": "When a modem is enough"
+   },
+   {
+    "t": "p",
+    "h": "If you only need a rough idea of where a drone is, for example to find it after it lands, a modem may be enough. If the drone has to keep flying a route, it needs a source built for navigation."
+   },
+   {
+    "t": "h3",
+    "h": "What about bonded cellular?"
+   },
+   {
+    "t": "p",
+    "h": "Bonding joins several cellular links so that video and commands do not drop. It makes the connection stronger. By itself it does not tell the drone where it is."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Can we use both?</strong> Yes. They work side by side.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does ATSMUS AIR use our data plan?</strong> No. It has no SIM card.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does the drone need a modem for ATSMUS AIR to work?</strong> No.",
+      "sub": []
+     }
+    ]
    }
   ],
-  "next": "Free hub coverage study",
-  "related": "How it works, Contested PNT comparison, Glossary",
-  "cta": "Compare both on your aircraft in shadow mode"
+  "next": "Free coverage study",
+  "related": "Uncooperative networks, How it works, Glossary",
+  "cta": "Compare both on your drone"
  },
  {
   "n": 14,
   "id": "hub-coverage-study",
-  "short": "Free hub coverage study",
+  "short": "Free coverage study",
   "parent": "drone-delivery-navigation",
   "wave": 2,
   "url": "/drone-delivery-navigation/hub-coverage-study/",
   "source": "Delivery deck p.2, 14, 17",
-  "title": "Free Drone Delivery Hub Coverage Study at 50–120 m | ATSMUS",
-  "meta": "A free 1–2 week study of one delivery hub: a 3D cellular coverage and geometry map at 50–120 m that doubles as C2 control-link coverage evidence.",
-  "h1": "Free hub coverage study: see what your drones will hear at 50–120 m",
+  "title": "Free Drone Delivery Coverage Study | ATSMUS",
+  "meta": "A free study of one delivery hub, in 1 to 2 weeks: a map of cellular coverage at flight height, for your control link and for backup navigation.",
+  "h1": "Free coverage study: what your drones will hear at flight height",
   "blocks": [
    {
     "t": "lead",
-    "h": "In 1–2 weeks, free, ATSMUS maps one delivery hub's 3D cellular coverage and geometry at 50–120 m above ground. The map doubles as control-link (C2) coverage evidence for the area and shows where ATSMUS AIR can navigate."
+    "h": "In one to two weeks, at no cost, ATSMUS maps cellular coverage around one delivery hub at the height your drones fly."
    },
    {
     "t": "h3",
-    "h": "Street-level maps miss what drones see"
+    "h": "Why street-level maps are not enough"
    },
    {
     "t": "p",
-    "h": "Tower antennas tilt down toward streets and phones. At drone height, a drone rides weak side lobes and hears many towers interfering at once. AIRT maps coverage in 3D, at any altitude, before you fly. → <a href=\"#airt-ray-tracing\" data-pl>AIRT ray tracing</a>"
+    "h": "Cell towers are built for people on the ground, so their antennas point down. In the air, coverage looks different: it can be weaker in some places and more crowded in others. A map made for phones will not show that."
    },
    {
     "t": "h3",
@@ -1958,183 +2095,280 @@
     "t": "ul",
     "items": [
      {
-      "h": "A 3D cellular coverage and geometry map of one hub at 50–120 m.",
+      "h": "A coverage map of one hub at flight height",
       "sub": []
      },
      {
-      "h": "The control-link (C2) coverage check the rules ask for, as evidence for the area. → <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>",
+      "h": "A clear view of strong, weak and doubtful areas on your routes",
       "sub": []
      },
      {
-      "h": "Where ATSMUS AIR can navigate.",
+      "h": "Material you can use when a regulator asks how you checked the control link. See <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>.",
+      "sub": []
+     },
+     {
+      "h": "The areas where <a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> can act as a backup to GPS",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "Start with one hub and one drone, with no change to your flight stack"
-   },
-   {
-    "t": "p",
-    "h": "One hub · one test aircraft · one engineering contact."
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>Hub coverage study (1–2 weeks, free):</strong> the map above.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Shadow-mode flights (2–4 weeks):</strong> an evaluation pod, under 30 minutes to install, listens only; you get accuracy against your truth data and spoof-test results.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Integration (paid):</strong> trust flag and position feed into your autopilot, then the path to an embedded OEM module.",
-      "sub": []
-     }
-    ]
-   }
-  ],
-  "next": "",
-  "related": "Assured navigation for drone delivery, GPS spoofing detection, C2 modem vs cellular receiver",
-  "cta": "Book your free hub coverage study"
- },
- {
-  "n": 15,
-  "id": "how-passive-radar-works",
-  "short": "How passive radar works",
-  "parent": "passive-drone-detection-radar",
-  "wave": 2,
-  "url": "/passive-drone-detection-radar/how-passive-radar-works/",
-  "source": "PDDR deck p.8, 11–13, 17, 19, 25",
-  "title": "How Cellular Passive Radar Detects Drones | ATSMUS PDDR",
-  "meta": "How PDDR compares a cell tower's direct signal with its faint echo off a drone to get distance and speed, then classifies it by micro-Doppler.",
-  "h1": "How cellular passive radar detects drones",
-  "blocks": [
-   {
-    "t": "lead",
-    "h": "PDDR listens to a cell tower directly and to the faint echo of the same signal off a drone, then compares the two to get distance and speed. Nothing transmitted. No radar beam. Nothing to home on."
-   },
-   {
-    "t": "h3",
-    "h": "From raw radio to a drone track"
-   },
-   {
-    "t": "ol",
-    "items": [
-     {
-      "h": "<strong>Reference:</strong> a clean reference copy of the tower's signal; rebuilt from its cellular sync and reference signals.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Echo:</strong> the far weaker drone echo.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Detection:</strong> a range-Doppler map (cross-ambiguity function) plus an adaptive threshold.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Track:</strong> detections become a target track.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Classification:</strong> a micro-Doppler classifier separates drone, bird and vehicle; the propellers give the drone away.",
-      "sub": []
-     }
-    ]
-   },
-   {
-    "t": "h3",
-    "h": "The hard part: hearing a whisper next to a shout"
-   },
-   {
-    "t": "p",
-    "h": "Computing the range-Doppler map is the easy part. The real challenge is removing a very strong direct cellular signal while keeping the far weaker drone echo. ATSMUS tests four methods side by side, each scored by the drone-echo SNR it recovers; the winner shapes the product."
-   },
-   {
-    "t": "h3",
-    "h": "More towers, more certainty"
+    "h": "What we need from you"
    },
    {
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Multi-frequency:</strong> ordinary commercial cellular carriers, not a design built around one special network like LTE450.",
+      "h": "The hub location",
       "sub": []
      },
      {
-      "h": "<strong>Several towers at once:</strong> multiple bistatic geometries: better location, steadier tracks, a fused 3D estimate.",
+      "h": "The usual routes or the delivery area",
       "sub": []
      },
      {
-      "h": "<strong>Array surveillance:</strong> a multi-element search antenna adds angle of arrival (bearing) to delay and Doppler.",
+      "h": "The usual flight height",
+      "sub": []
+     },
+     {
+      "h": "One person we can ask questions",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "How we validate: others say \"it works\"; we measure how well"
+    "h": "What happens next"
    },
    {
     "t": "p",
-    "h": "Headline ranges without test conditions mean little. ATSMUS's validation program measures detection and false-alarm rates across drone size, distance, altitude, cellular bandwidth, direct-signal strength, bistatic angle, integration time, clutter and drone speed. Detection probability is reported as PD(R, RCS, h, B, CPI, geometry), always with the false-alarm probability alongside."
-   },
+    "h": "If the map looks useful, the next step is background flights: our unit only listens while your drone flies as usual."
+   }
+  ],
+  "next": "Part 108 and SORA",
+  "related": "Drone delivery, Coverage planning, Modem or receiver",
+  "cta": "Book your free coverage study"
+ },
+ {
+  "n": 15,
+  "id": "how-passive-radar-works",
+  "short": "Ways to detect drones",
+  "parent": "passive-drone-detection-radar",
+  "wave": 2,
+  "url": "/passive-drone-detection-radar/how-passive-radar-works/",
+  "source": "PDDR deck p.8, 11–13, 17, 19, 25",
+  "title": "How Drone Detection Works: 7 Methods Compared | ATSMUS",
+  "meta": "Seven ways to detect drones compared: radio detectors, Remote ID, radar, passive radar, cameras, sound and people. What each sees, misses and costs you.",
+  "h1": "How drone detection works: every method compared",
+  "blocks": [
    {
-    "t": "p",
-    "h": "Published reference point (third-party, not an ATSMUS result): Fraunhofer FKIE, using the same X310 SDR family on LTE450, detected a large DJI Matrice 210 every time at ~500 m, and out to ~1.6 km at a false-alarm rate of 10⁻⁴ (Demissie & Steffes, IET Radar, Sonar & Navigation, 2025)."
+    "t": "lead",
+    "h": "No single sensor finds every drone. Some listen for the drone's radio, some look for the drone itself. The right choice depends on what you protect and which drones worry you. This guide compares seven methods in plain words."
    },
    {
     "t": "h3",
-    "h": "Risks we know, and how we address them"
+    "h": "Why it matters"
+   },
+   {
+    "t": "p",
+    "h": "The <a class=\"lib-link\" href=\"https://www.faa.gov/uas/resources/public_records/uas_sightings_report\" rel=\"noopener\">FAA</a> receives more than 100 reports of drones near airports every month. Power stations, prisons, stadiums and borders face the same problem: a small drone is hard to see, hard to hear and quick to arrive."
+   },
+   {
+    "t": "h3",
+    "h": "First question: does the drone send a signal?"
+   },
+   {
+    "t": "p",
+    "h": "Most everyday drones talk to their pilot by radio, and many broadcast an ID. Those can be found by listening. Some drones send nothing at all. They may fly a stored route by themselves or be steered through a <a href=\"#fiber-optic-drone-detection\" data-pl>thin fiber-optic cable</a>. To find those, a sensor has to notice the drone itself."
+   },
+   {
+    "t": "h3",
+    "h": "Seven methods"
+   },
+   {
+    "t": "p",
+    "h": "<strong>1. Remote ID receivers.</strong> In the US, most drones that must be registered also have to <a class=\"lib-link\" href=\"https://www.faa.gov/uas/getting_started/remote_id\" rel=\"noopener\">broadcast their identity and location</a>. A receiver picks that up at low cost. It only finds drones that follow the rules."
+   },
+   {
+    "t": "p",
+    "h": "<strong>2. Radio (RF) detectors.</strong> These listen for the link between drone and pilot, and can sometimes find the pilot too. They miss drones that send no radio signal."
+   },
+   {
+    "t": "p",
+    "h": "<strong>3. Active radar.</strong> It sends out radio waves and looks for reflections. It works day and night and sees silent drones. It transmits, so it may need a license and coordination, especially near airports."
+   },
+   {
+    "t": "p",
+    "h": "<strong>4. Passive radar.</strong> It also looks for the drone itself, but transmits nothing of its own. That avoids adding radio signals to a busy area."
+   },
+   {
+    "t": "p",
+    "h": "<strong>5. Cameras.</strong> Day and thermal cameras show what the object is and give evidence. They see a narrow area and lose range in fog and rain, so another sensor usually tells them where to look."
+   },
+   {
+    "t": "p",
+    "h": "<strong>6. Sound sensors.</strong> Microphones pick up propeller noise. They are cheap and passive. Wind, traffic and distance limit them."
+   },
+   {
+    "t": "p",
+    "h": "<strong>7. People.</strong> Trained staff understand what they see. Nobody can watch the whole sky, all day, in the dark."
+   },
+   {
+    "t": "h3",
+    "h": "Side by side"
    },
    {
     "t": "table",
     "rows": [
      [
-      "Risk",
-      "Mitigation",
-      "Tested in"
+      "Method",
+      "Finds drones with no radio",
+      "Night",
+      "Fog",
+      "Transmits",
+      "Best at"
      ],
      [
-      "Short range against small FPVs",
-      "Measure FPV and Mavic-class targets early; dense, cheap node networks",
-      "Phase 1"
+      "Remote ID",
+      "No",
+      "Yes",
+      "Yes",
+      "No",
+      "Identifying lawful drones"
      ],
      [
-      "Low-flying drones in clutter",
-      "Strong cancellation, Doppler filtering, elevated nodes",
-      "Phase 1–2"
+      "Radio detector",
+      "No",
+      "Yes",
+      "Yes",
+      "No",
+      "Common drones, finding the pilot"
      ],
      [
-      "Towers dark in war zones",
-      "Use towers across the border, several bands, AIRT planning",
-      "Phase 2"
+      "Active radar",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Wide areas"
      ],
      [
-      "5G sends less always-on signal",
-      "Start on LTE, still everywhere; add 5G where traffic is high",
-      "Phase 1"
+      "Passive radar",
+      "Yes",
+      "Yes",
+      "Yes",
+      "No",
+      "Sites where adding signals is a problem"
      ],
      [
-      "Bistatic blind zones",
-      "Several towers at once; several networked nodes",
-      "Phase 1–2"
+      "Cameras",
+      "Yes, at short range",
+      "Thermal only",
+      "Weak",
+      "No",
+      "Confirming and recording"
      ],
      [
-      "Lab-grade SDR today",
-      "Move to a purpose-built low-SWaP receiver",
-      "Phase 3"
+      "Sound",
+      "Yes, at short range",
+      "Yes",
+      "Yes",
+      "No",
+      "Quiet places, filling gaps"
+     ],
+     [
+      "People",
+      "Sometimes",
+      "No",
+      "No",
+      "No",
+      "Judging what to do"
      ]
+    ]
+   },
+   {
+    "t": "p",
+    "h": "A simplified comparison of types of sensor, not of products."
+   },
+   {
+    "t": "h3",
+    "h": "How to choose"
+   },
+   {
+    "t": "p",
+    "h": "The US cyber and infrastructure agency publishes <a class=\"lib-link\" href=\"https://www.cisa.gov/resources-tools/resources/unmanned-aircraft-system-detection-technology-guidance\" rel=\"noopener\">free guidance on choosing drone detection</a>. It advises starting with the threat and the site, and using layers. In practice:"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "List the drones that worry you, including ones that send no signal.",
+      "sub": []
+     },
+     {
+      "h": "Walk the site. Note hills, buildings, roads and busy radio areas.",
+      "sub": []
+     },
+     {
+      "h": "Decide how much warning time you need.",
+      "sub": []
+     },
+     {
+      "h": "Combine one sensor that covers a wide area with one that confirms.",
+      "sub": []
+     },
+     {
+      "h": "Check what you may legally do. Detecting is different from stopping a drone, and stopping one is restricted.",
+      "sub": []
+     },
+     {
+      "h": "Try it on your own site, with your own drones, in bad weather too.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Where ATSMUS PDDR fits"
+   },
+   {
+    "t": "p",
+    "h": "PDDR detects small, low-flying drones, including ones that other detectors miss. It transmits nothing, and it only detects: it does not jam or touch the drone. <a href=\"#passive-drone-detection-radar\" data-pl>See PDDR</a>."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>What is the best way to detect drones?</strong> A mix. One sensor finds drones over a wide area and another confirms what they are.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can radio detectors find every drone?</strong> No. They only find drones that send a radio signal.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Is drone detection legal?</strong> Detecting is treated differently from jamming or taking down a drone, which is restricted in many countries. Radio detectors can raise privacy rules, so ask your lawyer before you buy.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can radar tell a drone from a bird?</strong> Modern systems try to, using size, speed and movement. Ask for results from a site like yours.",
+      "sub": []
+     },
+     {
+      "h": "<strong>What is passive radar?</strong> Radar that does not transmit its own signal.",
+      "sub": []
+     }
     ]
    }
   ],
-  "next": "Airport drone detection",
-  "related": "How it works, Fiber-optic drone detection, Glossary",
-  "cta": "Offer a test site for the Phase 1 measurement program"
+  "next": "Fiber-optic drones",
+  "related": "Drone detection radar, Airport drone detection, Glossary",
+  "cta": "Talk to us about your site"
  },
  {
   "n": 16,
@@ -2144,42 +2378,25 @@
   "wave": 3,
   "url": "/passive-drone-detection-radar/airport-drone-detection/",
   "source": "PDDR deck p.4, 15, 16",
-  "title": "Airport Drone Detection With No RF Emissions | ATSMUS PDDR",
-  "meta": "PDDR detects drones near runways and flight paths without transmitting: no radar beam, no jamming, no GPS interference, no emissions to coordinate.",
-  "h1": "Safe next to runways and flight paths",
+  "title": "Airport Drone Detection Without Radio Emissions | ATSMUS",
+  "meta": "How to detect drones near runways without disturbing aircraft systems: what airports should ask, and how a receive-only detector helps.",
+  "h1": "Airport drone detection: safe next to runways",
   "blocks": [
    {
     "t": "lead",
-    "h": "PDDR detects drones without transmitting: no radar beam, no jamming, no GPS interference, nothing that can set off cockpit alerts or disturb navigation aids. It is detection-only. Normal FCC equipment compliance and FAA airport coordination still apply."
+    "h": "An airport needs to notice drones early without adding risk of its own. ATSMUS PDDR detects small, low-flying drones and transmits nothing: no radar beam, no jamming, no interference with GPS."
    },
    {
     "t": "h3",
-    "h": "Why emissions matter at airports"
-   },
-   {
-    "t": "ul",
-    "items": [
-     {
-      "h": "<strong>Nothing transmitted:</strong> no radar beam, no jamming, no GPS interference.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Built for crowded spectrum:</strong> federal counter-drone spectrum rules focus on systems that emit radio waves. PDDR emits none, so it adds no signal near airport radars and radios.",
-      "sub": []
-     },
-     {
-      "h": "<strong>Coverage that scales:</strong> silent, battery-powered nodes line the runway, final approach and departure corridors. Add nodes to extend coverage.",
-      "sub": []
-     }
-    ]
+    "h": "Why airports are different"
    },
    {
     "t": "p",
-    "h": "Recent US disruptions came from systems that emit: in March 2025, counter-drone testing near Reagan National caused false cockpit collision alerts on at least a dozen flights; in February 2026, a sudden El Paso airspace closure was reportedly tied to a counter-drone laser used without FAA coordination. The FAA alone gets 100+ reports a month of drones near airports. Sources: FAA/DOJ/FCC/DHS Interagency Advisory (2020); FAA Detection & Mitigation ARC (2024); Reuters; CNN; AP."
+    "h": "The <a class=\"lib-link\" href=\"https://www.faa.gov/uas/resources/public_records/uas_sightings_report\" rel=\"noopener\">FAA</a> receives more than 100 reports of drones near airports every month. At the same time, an airport is full of radars, radios and landing aids that must not be disturbed. Any new equipment that transmits has to be checked against them."
    },
    {
     "t": "h3",
-    "h": "Easy to test and demo, even around Washington, DC"
+    "h": "Detecting without adding signals"
    },
    {
     "t": "table",
@@ -2195,14 +2412,9 @@
       "No"
      ],
      [
-      "Emissions to coordinate near DCA, IAD, BWI",
+      "Radio emissions to coordinate",
       "Yes",
       "None"
-     ],
-     [
-      "Federal spectrum evaluation for RF-emitting C-UAS",
-      "Applies",
-      "No emissions to evaluate"
      ],
      [
       "Risk of interfering with aircraft systems",
@@ -2213,87 +2425,183 @@
    },
    {
     "t": "p",
-    "h": "Detection-only: senses and alerts, with nothing that touches the drone or the airspace. Demo-friendly: PDDR can watch drone flights that are already authorized, or join agency exercises such as the National Capital Region's. Flying a test drone inside the DC Flight Restricted Zone still needs FAA and TSA authorization. Sources: FAA/DOJ/FCC/DHS Interagency Advisory (2020); DOJ/DHS interim final rule (Jul 2026); 14 CFR Part 93."
-   }
-  ],
-  "next": "Passive Drone Detection Radar",
-  "related": "Fiber-optic drone detection, How passive radar works, AIRT ray tracing (where to place each node)",
-  "cta": "Arrange a detection-only demonstration at your airport"
- },
- {
-  "n": 17,
-  "id": "airt-ray-tracing",
-  "short": "AIRT ray tracing",
-  "parent": "technology",
-  "wave": 3,
-  "url": "/technology/airt-ray-tracing/",
-  "source": "AIR deck p.11, 12; Delivery deck p.9, 14, 19; current website (0 to 500 m+)",
-  "title": "AIRT: AI Ray Tracing & 4D Cellular Coverage Database",
-  "meta": "AIRT, ATSMUS's AI ray-tracing RF model: 3D propagation over terrain and buildings, ~25 cardinal rays from ~30,000, and a 4D coverage database.",
-  "h1": "AIRT ray tracing and the 4D coverage database",
-  "blocks": [
-   {
-    "t": "lead",
-    "h": "AIRT (Atsmus AI Ray Tracing) is ATSMUS's own RF propagation model, computed over terrain and 3D building outlines and heights. It feeds a self-correcting 4D coverage database used for navigation, hub coverage studies and radar node placement, and maps coverage in 3D at any altitude before you fly."
+    "h": "Normal equipment rules and coordination with the airport and aviation authority still apply."
    },
    {
     "t": "h3",
-    "h": "Three parts"
+    "h": "What an airport should ask"
    },
    {
-    "t": "ul",
+    "t": "ol",
     "items": [
      {
-      "h": "<strong>Physical 3D model:</strong> our own RF propagation model, computed over terrain and 3D building outlines and heights.",
+      "h": "Does it transmit? If so, who has to approve it?",
       "sub": []
      },
      {
-      "h": "<strong>AI ray selection:</strong> an AI module keeps the ~25 cardinal rays that carry most of the energy out of ~30,000 candidates.",
+      "h": "Does it find drones that send no radio signal?",
       "sub": []
      },
      {
-      "h": "<strong>4D coverage database:</strong> every {X, Y, Z, cell} entry is its own Kalman filter, blending predictions with live measurements; a consistency analyzer corrects network-database errors.",
+      "h": "How does it cover the approaches as well as the fence?",
+      "sub": []
+     },
+     {
+      "h": "Who receives the alert, and how quickly?",
+      "sub": []
+     },
+     {
+      "h": "How often does it raise a false alarm on a site like ours?",
+      "sub": []
+     },
+     {
+      "h": "How does it work with our cameras and security team?",
+      "sub": []
+     },
+     {
+      "h": "What are we legally allowed to do after an alert?",
       "sub": []
      }
     ]
    },
    {
-    "t": "p",
-    "h": "<strong>Built on AIRT:</strong> GridMapper is a separate tool that uses AIRT. It reverse-engineers the network's planning to seed unknown tower positions for MAP-SLAM. → <a href=\"#non-cooperative-networks\" data-pl>Non-cooperative networks</a>"
-   },
-   {
     "t": "h3",
-    "h": "One model, three uses"
+    "h": "Common questions"
    },
    {
-    "t": "table",
-    "rows": [
-     [
-      "Use",
-      "What AIRT provides",
-      "Page"
-     ],
-     [
-      "<a href=\"#gps-denied-navigation\" data-pl>GNSS-denied navigation</a>",
-      "Ray-tracing predictions that fill in for missing geometry in Assisted-TDOA",
-      "<a href=\"#how-it-works\" data-pl>How it works</a>"
-     ],
-     [
-      "Drone delivery",
-      "3D coverage maps at flight altitude, before you fly",
-      "<a href=\"#hub-coverage-study\" data-pl>Free hub coverage study</a>"
-     ],
-     [
-      "Passive drone detection",
-      "Predicted 3D coverage: where to place each PDDR node",
-      "<a href=\"#passive-drone-detection-radar\" data-pl>Passive Drone Detection Radar</a>"
-     ]
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Can an airport jam a drone?</strong> In the US, using a jammer is <a class=\"lib-link\" href=\"https://www.fcc.gov/general/jammer-enforcement\" rel=\"noopener\">generally illegal</a> outside the federal government. Other countries have their own rules.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does PDDR touch the drone?</strong> No. It only detects and alerts.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can it be demonstrated without flying a test drone?</strong> Yes. It can watch flights that are already authorized.",
+      "sub": []
+     }
     ]
    }
   ],
-  "next": "",
-  "related": "",
-  "cta": "Request a coverage model of your area"
+  "next": "Drone detection radar",
+  "related": "Ways to detect drones, Fiber-optic drones, Coverage planning",
+  "cta": "Talk to us about your airport"
+ },
+ {
+  "n": 17,
+  "id": "airt-ray-tracing",
+  "short": "Coverage planning",
+  "parent": "technology",
+  "wave": 3,
+  "url": "/technology/airt-ray-tracing/",
+  "source": "AIR deck p.11, 12; Delivery deck p.9, 14, 19; current website (0 to 500 m+)",
+  "title": "Cellular Coverage Planning for Drone Flights | ATSMUS AIRT",
+  "meta": "Cellular coverage in the air is not the same as on the street. Why it differs, what to check before a drone flight and how ATSMUS AIRT helps you plan.",
+  "h1": "Coverage planning for drone flights",
+  "blocks": [
+   {
+    "t": "lead",
+    "h": "AIRT is the ATSMUS planning tool. It shows where cellular coverage is strong or weak at flight height, so routes can be planned before take-off."
+   },
+   {
+    "t": "h3",
+    "h": "Why coverage in the air is different"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Antennas point down.</strong> Towers are aimed at streets and homes, not at the sky.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Drones see farther.</strong> With no buildings in the way, a drone can hear many towers at once, and they can interfere with each other.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Height changes everything.</strong> Coverage at rooftop height can differ from coverage a little higher.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Hills and buildings cast shadows.</strong> A valley or a tall block can leave a gap.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "What to check before a flight"
+   },
+   {
+    "t": "ol",
+    "items": [
+     {
+      "h": "Coverage along the whole route, not only at each end",
+      "sub": []
+     },
+     {
+      "h": "The lowest and highest parts of the flight",
+      "sub": []
+     },
+     {
+      "h": "Take-off and landing areas",
+      "sub": []
+     },
+     {
+      "h": "Gaps, and how long the drone will be inside them",
+      "sub": []
+     },
+     {
+      "h": "What the drone will do in a gap",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Three uses"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Navigation.</strong> See where <a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> can back up GPS.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Control link.</strong> Check the connection along the route. The proposed US rule asks for this: <a href=\"#part-108-sora-requirements\" data-pl>Part 108 and SORA</a>.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Drone detection.</strong> Choose good places for <a href=\"#passive-drone-detection-radar\" data-pl>PDDR</a> units.",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Can we use the operator's public coverage map?</strong> It is a start, but it is made for phones on the ground.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Can you map our area?</strong> Yes. Delivery operators can start with a <a href=\"#hub-coverage-study\" data-pl>free coverage study</a>.",
+      "sub": []
+     }
+    ]
+   }
+  ],
+  "next": "Free coverage study",
+  "related": "Drone delivery, Uncooperative networks, Part 108 and SORA",
+  "cta": "Request a coverage map of your area"
  },
  {
   "n": 18,
@@ -2304,34 +2612,13 @@
   "url": "/imsi-catcher-detection/",
   "source": "Website text",
   "byline": false,
-  "title": "IMSI-Catcher Detection for Military Bases | ATSMUS SENTINEL",
-  "meta": "ATSMUS SENTINEL detects, geolocates and alerts on rogue cellular base stations (IMSI-catchers or Stingrays) around military installations.",
-  "h1": "SENTINEL: perimeter detection of rogue cellular base stations",
+  "title": "Fake Cell Tower (IMSI-Catcher) Detection | ATSMUS SENTINEL",
+  "meta": "An IMSI-catcher is a fake cell tower that can expose phones nearby. What it is, the warning signs, and how ATSMUS SENTINEL helps protect a site.",
+  "h1": "SENTINEL: finding fake cell towers near your site",
   "blocks": [
    {
     "t": "lead",
-    "h": "ATSMUS SENTINEL provides automated perimeter detection, geolocation and alerting of hostile rogue cellular base stations (IMSI-catchers, also called Stingrays) and electronic-warfare spoofing devices that target military installations and tactical command links."
-   },
-   {
-    "t": "table",
-    "rows": [
-     [
-      "At a glance",
-      ""
-     ],
-     [
-      "What it finds",
-      "Rogue cellular base stations (IMSI-catchers) and electronic-warfare spoofing devices"
-     ],
-     [
-      "What it does",
-      "Detects, geolocates and alerts, automatically"
-     ],
-     [
-      "Where it is used",
-      "The perimeter of military installations; tactical command links"
-     ]
-    ]
+    "h": "ATSMUS SENTINEL finds fake cell towers operating near a site, shows where they are and alerts your security team."
    },
    {
     "t": "h3",
@@ -2339,7 +2626,32 @@
    },
    {
     "t": "p",
-    "h": "An IMSI-catcher is a rogue cellular base station that imitates a real tower. Phones and other cellular devices nearby can connect to it as if it were the real network. That can expose who is present and where they are. Near a base, that is a security problem for people, units and command links."
+    "h": "An IMSI-catcher, also called a Stingray, is a device that imitates a real cell tower. Phones nearby may connect to it as if it were the real network. That can reveal who is present and where they are. For a sensitive site, this is a security problem."
+   },
+   {
+    "t": "h3",
+    "h": "Possible warning signs"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "Phones drop to an older, slower network for no clear reason",
+      "sub": []
+     },
+     {
+      "h": "Several people lose service in the same spot",
+      "sub": []
+     },
+     {
+      "h": "A new tower appears that the operator does not know",
+      "sub": []
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "h": "None of these proves that a fake tower is there. Ordinary network faults look similar, which is why dedicated detection helps."
    },
    {
     "t": "h3",
@@ -2349,30 +2661,47 @@
     "t": "ul",
     "items": [
      {
-      "h": "<strong>Detect:</strong> find rogue base stations and spoofing devices operating around the perimeter.",
+      "h": "<strong>Detect.</strong> It finds fake towers operating around the site.",
       "sub": []
      },
      {
-      "h": "<strong>Geolocate:</strong> show where the rogue transmitter is.",
+      "h": "<strong>Locate.</strong> It shows where the device is.",
       "sub": []
      },
      {
-      "h": "<strong>Alert:</strong> notify security teams automatically, so they can decide how to respond.",
+      "h": "<strong>Alert.</strong> It tells the security team, so they can decide what to do.",
       "sub": []
      }
     ]
    },
    {
     "t": "h3",
-    "h": "Part of the ATSMUS platform family"
+    "h": "Who it is for"
    },
    {
     "t": "p",
-    "h": "ATSMUS works with the cellular signals already on the air. <a href=\"#gps-denied-navigation\" data-pl>ATSMUS AIR</a> uses them to navigate when GPS is jammed or spoofed. <a href=\"#passive-drone-detection-radar\" data-pl>PDDR</a> uses them to detect drones. SENTINEL looks for the transmitters that do not belong."
+    "h": "Critical infrastructure, airfields and government sites where people and communications need protection."
+   },
+   {
+    "t": "h3",
+    "h": "Common questions"
+   },
+   {
+    "t": "ul",
+    "items": [
+     {
+      "h": "<strong>Can a phone protect itself?</strong> Partly. Some newer phones can turn off old, weaker networks, which helps. They cannot protect everyone on a site.",
+      "sub": []
+     },
+     {
+      "h": "<strong>Does SENTINEL block the device?</strong> No. It detects, locates and alerts.",
+      "sub": []
+     }
+    ]
    }
   ],
-  "next": "Passive Drone Detection Radar",
-  "related": "GNSS-denied navigation, AIRT ray tracing, Glossary",
+  "next": "Drone detection radar",
+  "related": "GPS-denied navigation, Coverage planning, Glossary",
   "cta": "Request a SENTINEL briefing"
  }
 ]
