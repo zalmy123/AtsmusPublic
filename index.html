@@ -571,8 +571,8 @@
 
             <div class="relative z-20 p-6 xl:p-8 pt-0">
               <span class="text-[10px] font-mono text-aero-cyan uppercase tracking-wider">02 / Border and public safety</span>
-              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-cyan transition-colors">See drones others miss</h3>
-              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Quiet detection of small, low-flying drones, including ones that other detectors miss.</p>
+              <h3 class="font-display text-xl xl:text-2xl text-white font-medium mt-2 mb-3 group-hover:text-aero-cyan transition-colors">Passive drone detection</h3>
+              <p class="text-slate-300 text-sm font-light leading-relaxed mb-6">Detects small, low-flying drones, including ones that other detectors miss. It transmits nothing.</p>
               <a href="#platform" onclick="explorePlatform(1)" class="text-xs font-mono uppercase tracking-wider text-white group-hover:text-aero-cyan font-semibold inline-flex items-center space-x-2 transition-colors">
                 <span>Explore PDDR</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform"></i>
@@ -1220,11 +1220,6 @@
             <div>
               <label class="block text-[11px] font-mono text-aero-muted mb-1.5 uppercase">Platform &amp; Application</label>
               <textarea name="Platform &amp; Application" rows="2" placeholder="Drone type, autopilot, or timeline for a demonstration..." class="w-full px-4 py-3 rounded-xl bg-aero-void border border-white/10 text-white text-sm focus:border-aero-orange focus:outline-none transition-colors"></textarea>
-            </div>
-
-            <div class="flex items-center space-x-3 text-xs font-mono text-slate-400">
-              <input type="checkbox" name="Compliance confirmation" value="Confirmed" required id="complianceCheck" class="rounded bg-aero-void border-white/20 text-aero-orange focus:ring-0 cursor-pointer" />
-              <label for="complianceCheck" class="cursor-pointer">I confirm this request is submitted on behalf of a government or commercial organization.</label>
             </div>
 
             <button type="submit" class="w-full py-4 rounded-full bg-aero-orange text-white font-bold text-xs sm:text-sm font-mono uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center space-x-2 cursor-pointer">
